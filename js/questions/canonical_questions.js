@@ -62944,52 +62944,29 @@ window.QUESTIONS = [
   },
   {
     "id": 464,
-    "specialty": "General Surgery",
-    "topic": "Surgery essence by pritesh conv.docx",
-    "question": "A 35-years old woman has had recurrent episodes of headache and sweating. Her mother had renal calculi and died of thyroid cancer. Physical observations revealed a thyroid nodule and ipsilateral enlarged cervical lymph nodes. Before performing thyroid surgery the woman’s physician should order:(All India 2002)",
+    "specialty": "Endocrine",
+    "topic": "MEN-2A Syndrome",
+    "question": "A 35-years old woman has had recurrent episodes of headache and sweating. Her mother had renal calculi and died of thyroid cancer. Physical observations revealed a thyroid nodule and ipsilateral enlarged cervical lymph nodes. Before performing thyroid surgery the woman’s physician should order:",
     "options": {
       "A": "Thyroid scan",
       "B": "Estimation of hydroxyl indole acetic acid in urine",
       "C": "Estimation of urinary metanephrines, VMA and catecholamines",
       "D": "Estimation of TSH, and TRH levels in serum"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": {
-      "correct": "The best choice is option A, because it fits the source text and the clinical context.",
-      "A": "",
-      "B": "",
-      "C": "",
-      "D": "",
-      "E": ""
+      "correct": "MEN-2A management priority: Rule out Pheochromocytoma FIRST to prevent hypertensive crisis.",
+      "A": "Thyroid scan is secondary.",
+      "B": "5-HIAA is for carcinoid.",
+      "C": "Essential screening for catecholamines/metanephrines.",
+      "D": "TSH is for function, not screening."
     },
-    "sharp": {
-      "set_the_stage": "Focus on the clue from Surgery essence by pritesh conv.docx.",
-      "highlight_excellence": "The best choice is option A, because it fits the source text and the clinical context.",
-      "address_gaps": "Each distractor fails on the clue, anatomy, or guideline principles for general surgery.",
-      "review_learning_points": "Board review point: Surgery essence by pritesh conv.docx.",
-      "plan": "Take-home: identify the clue, reject distractors, and anchor the answer to the core principle.",
-      "plan_for_improvement": "Take-home: identify the clue, reject distractors, and anchor the answer to the core principle.",
-      "guideline": "Relevant surgical guideline family",
-      "takeaway": "Thyroid scan",
-      "visualization": "Picture the defining clinical, radiological, or operative pattern.",
-      "source_reference": "Surgery essence by pritesh conv.docx",
-      "discrepancy": "No discrepancy detected"
-    },
-    "guideline": "Relevant surgical guideline family",
-    "takeaway": "Thyroid scan",
-    "visualization": "Picture the defining clinical, radiological, or operative pattern.",
-    "source_reference": "Surgery essence by pritesh conv.docx",
-    "source_tag": "Surgery essence by pritesh conv",
-    "discrepancy": "No discrepancy detected",
-    "source_file": "Surgery essence by pritesh conv.docx",
-    "source_page": null,
-    "source_question_number": null,
     "sharp_metadata": {
-      "S": "A 35-years old woman has had recurrent episodes of headache and sweating. Her mother had renal calculi and died of thyro",
-      "H": "Best answer: A Thyroid scan",
-      "A": "Discard distractors that do not fit the stem.",
-      "R": "Focus on the main exam pearl behind the answer.",
-      "P": "Memorize the key takeaway for revision."
+      "S": "Patient with MTC signs and sympathetic symptoms (headache/sweating).",
+      "H": "Excellence in sequencing: Always treat Pheo before MTC surgery.",
+      "A": "Address the risk of lethal hypertensive crisis from undiagnosed pheo.",
+      "R": "MEN-2A components: MTC, Pheochromocytoma, Parathyroid hyperplasia.",
+      "P": "Pheo First! Screen metanephrines in all MEN-2 suspected cases."
     },
     "_src_file": "canonical_questions_final.json",
     "research_insight": {
