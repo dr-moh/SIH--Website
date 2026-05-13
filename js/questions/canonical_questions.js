@@ -1,4 +1,4 @@
-/** Consolidated MCQ Bank - 4125 questions **/
+/** Consolidated MCQ Bank - 4153 questions **/
 window.QUESTIONS = [
   {
     "specialty": "Orthopedic Surgery",
@@ -174162,6 +174162,933 @@ window.QUESTIONS = [
         "Robotic QoL: RT patients report superior social function and vitality due to scar avoidance.",
         "Single-Port (SP): Transoral and transaxillary SP platforms reducing invasiveness.",
         "Signal Loss (LOS): Staged thyroidectomy recommended for unexplained LOS in bilateral cases."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "Which of the following statement(s) about pancreatic embryonic malformations is/are correct?",
+    "options": {
+      "B": "The uncinate process of the pancreas extends posterior to the inferior vena cava.",
+      "D": "The head of the pancreas is jointly supplied by arterial blood from the celiac axis and the superior mesenteric artery."
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "CD",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: CD",
+    "id": 75,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "Which of the following parameters is/are not included in the Ranson's prognostic signs useful in the early evaluation of a patient with acute pancreatitis?",
+    "options": {
+      "A": "Elevated blood glucose.",
+      "D": "Serum lactic dehydrogenase (LDH) greater than 350 IU per dl.",
+      "E": "Alanine aminotransferase greater than 250 U per dl."
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "E",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: E",
+    "id": 76,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "Standard supportive measures for patients with mild pancreatitis include the following:",
+    "options": {
+      "B": "Withholding of analgesics to allow serial abdominal examinations.",
+      "D": "Nasogastric decompression.",
+      "E": "Prophylactic antibiotics."
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 77,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "Which of the following statements about chronic pancreatitis is/are correct?",
+    "options": {
+      "A": "Chronic pancreatitis is the inevitable result after repeated episodes of acute pancreatitis.",
+      "C": "Mesenteric angiography is useful in the evaluation of many patients with chronic pancreatitis.",
+      "E": "For patients with disabling chronic pancreatitis and a dilated pancreatic duct with associated stricture formation, a longitudinal pancreaticojejunostomy (Peustow procedure) is an appropriate surgical option."
+    },
+    "answer": "E",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 78,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "As the functional anatomy of the spleen is divided into red pulp, white pulp, and marginal zone, what function is incorporated into the anatomy of the cortical zone that relates to infection control?",
+    "options": {
+      "A": "Filtration of red cells, encapsulated bacteria, and other foreign material.",
+      "D": "Gray areas, so formed because of the production of platelets.",
+      "E": "Fibrous trabeculae."
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 79,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "Hodgkin's disease is a malignant lymphoma with four histologic subtypes. Which of the following is not one of the subtypes?",
+    "options": {
+      "A": "Lymphocyte predominance.",
+      "E": "Leukocyte-lymphocyte dominance."
+    },
+    "answer": "E",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 81,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "Which of the following statements about lymphatic capillaries are true?",
+    "options": {
+      "B": "Lymphatic capillaries are more permeable than blood capillaries.",
+      "D": "Lymphatic capillaries contain gaps large enough to admit particles as large as lymphocytes."
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "D",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: D",
+    "id": 82,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "Which of the following forces do not promote the formation of interstitial fluid?",
+    "options": {
+      "B": "Constrictive pericarditis.",
+      "D": "Hypoproteinemia."
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 83,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "The most frequent cause of primary lymphedema is:",
+    "options": {
+      "C": "Obstruction or removal of regional lymph nodes.",
+      "D": "Thrombosis of lymphatic channels."
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 84,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "Which statements about lymphangiomas are true?",
+    "options": {
+      "B": "These lesions frequently respond to small doses of radiation therapy.",
+      "D": "Malignant transformation is frequent."
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 86,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "The most ominous sign or symptom of urinary system disease is:",
+    "options": {
+      "C": "Pneumaturia.",
+      "E": "Hematuria."
+    },
+    "answer": "E",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 87,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "A patient with acute urinary tract infection (UTI) usually presents with:",
+    "options": {
+      "D": "5 to 10 white blood cells per high-power field (hpf) in the uncentrifuged urine specimen.",
+      "E": "Painful urination."
+    },
+    "answer": "E",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 88,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "The major blood supply to the testes comes through the:",
+    "options": {
+      "C": "External spermatic arteries.",
+      "D": "Internal spermatic arteries."
+    },
+    "answer": "D",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 91,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "Patients who have undergone operations for benign prostatic hypertrophy or hyperplasia:",
+    "options": {
+      "A": "Require routine rectal examinations to detect the development of carcinoma of the prostate.",
+      "C": "Have a lesser incidence of carcinoma of the prostate.",
+      "D": "Have a greater incidence of carcinoma of the prostate."
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 92,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "The male contribution to a couple's infertility is approximately:",
+    "options": {
+      "B": "25%.",
+      "C": "50%.",
+      "D": "75%."
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 93,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "General Surgery",
+    "topic": "Comprhensive Surgery Revision conv.docx",
+    "question": "To maximize fertility potential, orchidopexy for cryptorchidism should be done before:",
+    "options": {
+      "B": "Age 12 years.",
+      "D": "Age 2 years."
+    },
+    "answer": "D",
+    "explanation": {
+      "correct": "Standard board review concept.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: Comprhensive Surgery Revision conv.docx",
+    "takeaway": "Key Concept: ",
+    "id": 94,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "specialty": "Orthopedic",
+    "topic": "good ortho mcq exam_2 conv.docx",
+    "question": "The following statements about multiple myeloma are true except that it::",
+    "options": {
+      "A": "Is a primary malignant tumor of bone marrow",
+      "B": "Occurs between the ages of 40 and 60 years",
+      "C": "Usually presents with bone pain especially in the back",
+      "D": "Is rarely associated with fever and anemia",
+      "E": "May cause paraplegia with girdle pains"
+    },
+    "answer": "B",
+    "explanation": {
+      "correct": "Detailed concept reviewed in standard orthopedic textbooks.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: good ortho mcq exam_2 conv.docx",
+    "takeaway": "Key Concept: Detailed concept reviewed in standard orthopedic textbooks.",
+    "id": 338,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "EAST 2025 Guidelines & DCL",
+      "summary": "New 2025 EAST guidelines show a major shift away from routine endovascular temporization.",
+      "points": [
+        "REBOA Restriction: EAST 2025 recommends AGAINST routine REBOA due to higher mortality in pelvic trauma.",
+        "Definitive Control: Guidelines prioritize 'Bridge-to-OR' speed over endovascular adjuncts.",
+        "Cardiac Arrest: REBOA remains conditional for traumatic cardiac arrest vs thoracotomy.",
+        "Ischemia Risk: 2025 data highlights severe limb ischemia and AKI risks with REBOA."
+      ]
+    }
+  },
+  {
+    "specialty": "Orthopedic",
+    "topic": "good ortho mcq exam_2 conv.docx",
+    "question": "The following statements about bone sarcoma are true except that it:",
+    "options": {
+      "A": "Arises from osteoblasts of the periosteum or bone cortex",
+      "B": "Forms a fusiform mass ensheathing the bone",
+      "D": "Produces characteristic new bone formation in the X-ray",
+      "E": "Disseminates rapidly by the blood stream"
+    },
+    "answer": "E",
+    "explanation": {
+      "correct": "Detailed concept reviewed in standard orthopedic textbooks.",
+      "A": "",
+      "B": "",
+      "C": "",
+      "D": "",
+      "E": ""
+    },
+    "guideline": "Source: good ortho mcq exam_2 conv.docx",
+    "takeaway": "Key Concept: Detailed concept reviewed in standard orthopedic textbooks.",
+    "id": 339,
+    "_src_file": "balanced_draft.json",
+    "research_insight": {
+      "topic": "EAST 2025 Guidelines & DCL",
+      "summary": "New 2025 EAST guidelines show a major shift away from routine endovascular temporization.",
+      "points": [
+        "REBOA Restriction: EAST 2025 recommends AGAINST routine REBOA due to higher mortality in pelvic trauma.",
+        "Definitive Control: Guidelines prioritize 'Bridge-to-OR' speed over endovascular adjuncts.",
+        "Cardiac Arrest: REBOA remains conditional for traumatic cardiac arrest vs thoracotomy.",
+        "Ischemia Risk: 2025 data highlights severe limb ischemia and AKI risks with REBOA."
+      ]
+    }
+  },
+  {
+    "id": 10003,
+    "specialty": "Urology",
+    "topic": "Bladder Cancer",
+    "question": "What percentage of patients with bladder tumor present with non-muscle invasive disease (NMIBC)?",
+    "options": {
+      "A": "20%",
+      "B": "40%",
+      "C": "60%",
+      "D": "80%"
+    },
+    "answer": "D",
+    "explanation": {
+      "correct": "Approximately 75-80% of patients with bladder cancer present with disease confined to the mucosa (Ta, CIS) or submucosa (T1).",
+      "A": "Incorrect. This is the proportion of muscle-invasive disease.",
+      "B": "Underestimate.",
+      "C": "Underestimate.",
+      "D": "Correct. The vast majority of initial presentations are NMIBC.",
+      "E": ""
+    },
+    "guideline": "EAU Guidelines 2026",
+    "takeaway": "NMIBC is the most common presentation but has a high rate of recurrence.",
+    "_src_file": "urology_qs.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "id": 10004,
+    "specialty": "Urology",
+    "topic": "Renal Cyst",
+    "question": "A hyperdense renal cyst on CT (>20 HU) is classified as:",
+    "options": {
+      "A": "Bosniak II",
+      "B": "Bosniak III",
+      "C": "Bosniak IV",
+      "D": "Malignant tumor"
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "A hyperdense (>20 HU), well-marginated, non-enhancing renal cyst <3cm is classified as Bosniak II (benign). If >3cm, it is IIF.",
+      "A": "Correct. Simple hyperdense cysts are Bosniak II.",
+      "B": "Incorrect. Bosniak III requires thick walls or septations.",
+      "C": "Incorrect. Bosniak IV requires enhancing soft tissue components.",
+      "D": "Incorrect. Hyperdensity alone does not mean malignancy (often hemorrhage or protein).",
+      "E": ""
+    },
+    "guideline": "Bosniak Classification 2019",
+    "takeaway": "Hyperdense cysts are often benign but must be carefully evaluated for enhancement.",
+    "_src_file": "urology_qs.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "id": 10005,
+    "specialty": "Urology",
+    "topic": "Prostate Cancer",
+    "question": "A 65-year-old male patient presented with clinically localized prostate cancer of Gleason score 2-4. What is the incidence of metastases by 10 years following watchful waiting?",
+    "options": {
+      "A": "10-20%",
+      "B": "20-25%",
+      "C": "25-30%",
+      "D": ">35%"
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "For low-grade prostate cancer (Gleason 2-4), the risk of progression to metastatic disease is low, typically around 10-15% over 10 years.",
+      "A": "Correct. 10-20% is the standard estimate for low-grade disease.",
+      "B": "Slightly high for Gleason 4.",
+      "C": "High for low-grade disease.",
+      "D": "Applies to high-grade disease (Gleason 8-10).",
+      "E": ""
+    },
+    "guideline": "AUA Guidelines on Clinically Localized Prostate Cancer",
+    "takeaway": "Low-grade prostate cancer has a slow natural history, making active surveillance/watchful waiting viable.",
+    "_src_file": "urology_qs.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "id": 10006,
+    "specialty": "Urology",
+    "topic": "Prostate Cancer",
+    "question": "An 80-year-old man with a PSA of 9 ng/ml and Gleason score 3+4=7. Best management?",
+    "options": {
+      "A": "Watchful waiting",
+      "B": "Radical prostatectomy",
+      "C": "Radiotherapy",
+      "D": "Hormonal therapy"
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "For an 80-year-old with a life expectancy <10 years and intermediate-risk disease, watchful waiting is the most appropriate management.",
+      "A": "Correct. Considers age and life expectancy.",
+      "B": "Overtreatment in an 80-year-old.",
+      "C": "Typically reserved for younger patients or those with longer life expectancy.",
+      "D": "Reserved for metastatic or symptomatic disease.",
+      "E": ""
+    },
+    "guideline": "EAU Guidelines 2026",
+    "takeaway": "Treatment of prostate cancer must be tailored to life expectancy, not just Gleason score.",
+    "_src_file": "urology_qs_2.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "id": 10007,
+    "specialty": "Urology",
+    "topic": "Hormonal Therapy",
+    "question": "Which is true about hormonal treatment for Prostate Cancer?",
+    "options": {
+      "A": "Survival is improved if started for localized disease",
+      "B": "PSA can be used to detect biochemical relapse",
+      "C": "Anti-androgens are superior to LHRH agonists",
+      "D": "Orchidectomy is no longer used"
+    },
+    "answer": "B",
+    "explanation": {
+      "correct": "PSA is the most sensitive marker for detecting biochemical recurrence after primary treatment or during hormonal therapy.",
+      "A": "Incorrect. Localized disease is treated with surgery/radiation.",
+      "B": "Correct. PSA monitoring is standard.",
+      "C": "Incorrect. LHRH agonists/antagonists are standard; anti-androgens are often used as adjuncts.",
+      "D": "Incorrect. Surgical castration is still a valid, cost-effective option.",
+      "E": ""
+    },
+    "guideline": "AUA Guidelines",
+    "takeaway": "PSA is the gold standard for monitoring prostate cancer progression.",
+    "_src_file": "urology_qs_2.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "id": 10008,
+    "specialty": "Urology",
+    "topic": "Anatomy",
+    "question": "Gerota's fascia contains which of the following structures?",
+    "options": {
+      "A": "The kidneys",
+      "B": "The adrenals",
+      "C": "Perirenal fat",
+      "D": "All of the above"
+    },
+    "answer": "D",
+    "explanation": {
+      "correct": "Gerota's fascia (perirenal fascia) encloses the kidneys, adrenal glands, and perirenal fat.",
+      "A": "True.",
+      "B": "True.",
+      "C": "True.",
+      "D": "Correct. All these structures are within the fascia.",
+      "E": ""
+    },
+    "guideline": "Gray's Anatomy",
+    "takeaway": "Understanding Gerota's fascia is critical for radical nephrectomy planes.",
+    "_src_file": "urology_qs_2.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "id": 10009,
+    "specialty": "Urology",
+    "topic": "Fournier's Gangrene",
+    "question": "In Fournier's gangrene debridement, which layers must be removed?",
+    "options": {
+      "A": "Scrotal skin only",
+      "B": "Scrotal skin and Dartos layer",
+      "C": "Scrotal skin, Dartos, and all necrotic fascia",
+      "D": "The testis itself"
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Aggressive debridement of all necrotic skin and fascia (Colles', Dartos, Scarpa's) is required. The testis is usually spared due to separate blood supply (testicular artery).",
+      "A": "Inadequate.",
+      "B": "Inadequate.",
+      "C": "Correct. Debride until bleeding, healthy tissue is reached.",
+      "D": "Incorrect. Testis is usually healthy.",
+      "E": ""
+    },
+    "guideline": "Surgical Infections Guidelines",
+    "takeaway": "Fournier's is a surgical emergency; aggressive debridement saves lives.",
+    "_src_file": "urology_qs_2.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "id": 10010,
+    "specialty": "Urology",
+    "topic": "Testicular Torsion",
+    "question": "Management of a 6-year-old with suspected testicular torsion?",
+    "options": {
+      "A": "Urgent ultrasound, then observe",
+      "B": "Immediate exploration of affected side only",
+      "C": "Immediate exploration and bilateral orchidopexy",
+      "D": "Manual detorsion and discharge"
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Testicular torsion requires emergent surgery. Because the 'bell-clapper' deformity is often bilateral, both sides must be fixed (orchidopexy) to prevent future torsion.",
+      "A": "Delaying surgery for imaging can lead to orchidectomy.",
+      "B": "Incomplete. Must fix both sides.",
+      "C": "Correct. Standard of care.",
+      "D": "Manual detorsion is temporary; surgery is still required.",
+      "E": ""
+    },
+    "guideline": "EAU Pediatric Urology Guidelines",
+    "takeaway": "Torsion is a clinical diagnosis; bilateral fixation is mandatory.",
+    "_src_file": "urology_qs_2.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "id": 10011,
+    "specialty": "Urology",
+    "topic": "RCC",
+    "question": "Which is true about Renal Cell Adenocarcinoma (RCC)?",
+    "options": {
+      "A": "It is transitional in origin",
+      "B": "Common presentation is the classic triad (pain, mass, hematuria)",
+      "C": "It is extremely radiosensitive",
+      "D": "It is always asymptomatic"
+    },
+    "answer": "B",
+    "explanation": {
+      "correct": "While the 'classic triad' (flank pain, palpable mass, gross hematuria) is only seen in 10% of cases today (due to incidentalomas), it remains the hallmark clinical presentation.",
+      "A": "Incorrect. It arises from proximal tubule epithelium.",
+      "B": "Correct. Historically classic.",
+      "C": "Incorrect. RCC is notoriously radioresistant.",
+      "D": "Incorrect. Many are found incidentally, but symptomatic cases exist.",
+      "E": ""
+    },
+    "guideline": "Schwartz's Principles of Surgery",
+    "takeaway": "Most RCCs are now found incidentally on imaging.",
+    "_src_file": "urology_qs_2.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
+      ]
+    }
+  },
+  {
+    "id": 10012,
+    "specialty": "Urology",
+    "topic": "Urolithiasis",
+    "question": "Most important predictor for spontaneous passage of a ureteric stone?",
+    "options": {
+      "A": "Stone size",
+      "B": "Stone location",
+      "C": "Degree of hydronephrosis",
+      "D": "Patient's fluid intake"
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "Stone size is the most critical factor. Stones <5mm have a >80% chance of spontaneous passage; stones >7mm rarely pass.",
+      "A": "Correct. The primary determinant.",
+      "B": "Secondary determinant (distal is better).",
+      "C": "Indicates severity but doesn't predict passage.",
+      "D": "Helps, but doesn't override size constraints.",
+      "E": ""
+    },
+    "guideline": "AUA/EAU Joint Guideline on Ureteral Stones",
+    "takeaway": "Stones <5mm can often be managed with Medical Expulsive Therapy (MET).",
+    "_src_file": "urology_qs_2.js",
+    "research_insight": {
+      "topic": "Pancreaticojejunostomy & Robotic Standards",
+      "summary": "Recent 2025 evidence shifts toward digital integration and robotic standardization in high-volume HPB centers.",
+      "points": [
+        "DIPLOMA-2 Trial: Validated robotic Whipple oncologic safety vs open surgery.",
+        "da Vinci 5: Enhanced 3D visualization is significantly reducing reconstruction times.",
+        "AI Navigation: Intraoperative 'Surgical GPS' for real-time anatomy labeling.",
+        "AR Overlays: Mapping SMA/SMV relationships to prevent vascular injury."
       ]
     }
   }
