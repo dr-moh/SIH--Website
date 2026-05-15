@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anal Surgical Procedures — Surgical Insight Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../../css/theme.css">
+<link rel="stylesheet" href="../../css/shared.css">
+
+<script>
+  const savedTheme = localStorage.getItem('sih-theme') || 'light';
+  if (savedTheme === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+</script>
+<style>
+:root {
+  /* Crimson & Umber Aesthetic (Anal Procedures Focus) */
+  --primary:   #881337; 
+  --primary-dk:#4C0519;
+  --primary-lt:#FFF1F2;
+  --accent:    #9F1239;
+  --accent2:   #F43F5E;
+  --gold:      #B45309;
+  --gold-lt:   #FEF3C7;
+  --s1:        #881337;
+  --s1-lt:     #FFF1F2;
+  --s2:        #4C0519;
+  --s2-lt:     #FEF2F2;
+  --s3:        #9F1239;
+  --s3-lt:     #FFF1F2;
+  --s4:        #7F1D1D;
+  --s4-lt:     #FEF2F2;
+  --s5:        #450A0A;
+  --s5-lt:     #FFF1F2;
+  --bg:        #FAFAF9;
+  --bg2:       #F5F5F4;
+  --border:    #E7E5E4;
+  --text:      #1C1917;
+  --muted:     #57534E;
+  --white:     #FFFFFF;
+  --sidebar-w: 320px;
+}
+
+[data-theme="dark"] {
+  --bg: #0C0C0C;
+  --bg2: #1A1113;
+  --text: #F3F4F6;
+  --muted: #9CA3AF;
+  --border: rgba(255,255,255,0.08);
+  --primary-lt: #1A1113;
+  --s1-lt: #88133733;
+  --white: #1A1113;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Source Serif 4',Georgia,serif;background:var(--bg);color:var(--text);font-size:16px;line-height:1.75;}
+
+/* SIDEBAR & OVERLAY */
+#sidebar {
+  position: fixed; top: 0; left: 0; width: var(--sidebar-w); height: 100vh;
+  background: var(--primary-dk); color: #FFF1F2;
+  display: flex; flex-direction: column;
+  z-index: 1000; overflow: hidden;
+  transform: translateX(-100%);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 4px 0 24px rgba(0,0,0,0.4);
+}
+body.sidebar-open #sidebar { transform: translateX(0); }
+
+#sidebar-overlay {
+  position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+  background: rgba(76, 5, 25, 0.7); backdrop-filter: blur(3px);
+  z-index: 950; opacity: 0; pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+body.sidebar-open #sidebar-overlay { opacity: 1; pointer-events: auto; }
+
+#sidebar-toggle {
+  position: fixed; top: 72px; left: 28px; z-index: 900;
+  background: var(--primary); color: white;
+  border: none; border-radius: 30px;
+  padding: 10px 18px; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 600;
+  letter-spacing: 0.05em; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  display: flex; align-items: center; gap: 8px; transition: all 0.2s;
+}
+#sidebar-toggle:hover { background: var(--accent); transform: translateY(-2px); }
+
+#sidebar-header{padding:20px 20px 14px;border-bottom:1px solid rgba(255,255,255,0.08);flex-shrink:0;}
+#sidebar-header .logo{font-family:'Playfair Display',serif;font-size:13px;font-weight:700;color:var(--accent2);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:4px;}
+#sidebar-header .sub{font-size:10.5px;color:rgba(255, 241, 242, 0.6);letter-spacing:0.04em;}
+#sidebar-nav{flex:1;overflow-y:auto;padding:8px 0 20px;}
+.vol-label{font-size:9.5px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:var(--accent2);padding:14px 18px 4px;}
+.nav-item{display:block;padding:8px 18px 8px 22px;font-size:12.5px;color:rgba(255, 241, 242, 0.75);text-decoration:none;border-left:2px solid transparent;transition:all 0.15s;line-height:1.4;}
+.nav-item:hover{color:#fff;background:rgba(255,255,255,0.03);border-left-color:var(--accent);}
+.nav-item.active{color:#fff;background:rgba(255,255,255,0.06);border-left-color:var(--accent2);font-weight:600;}
+
+/* HERO */
+#hero{background:linear-gradient(135deg,var(--primary-dk) 0%,#881337 60%,#4C0519 100%);color:white;padding:120px 72px 60px;position:relative;overflow:hidden;}
+#hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent2),var(--gold),transparent);}
+#hero .eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;color:var(--accent2);text-transform:uppercase;margin-bottom:14px;}
+#hero h1{font-family:'Playfair Display',serif;font-size:46px;font-weight:700;line-height:1.15;margin-bottom:10px;color:#fff;}
+#hero .subtitle{font-size:18px;color:rgba(255,255,255,0.8);font-style:italic;margin-bottom:28px;}
+
+/* CONTENT */
+.content-wrap{max-width:900px;margin:0 auto;padding:0 48px 80px;}
+.sec-header{margin-top:60px;margin-bottom:8px;padding:28px 36px;border-radius:10px;display:flex;align-items:center;gap:20px;}
+.sec-header.s1{background:linear-gradient(135deg,#8813370A,#8813371A);border-left:4px solid var(--s1);}
+.sec-header.s2{background:linear-gradient(135deg,#4C05190A,#4C05191A);border-left:4px solid var(--s2);}
+.sec-header.s3{background:linear-gradient(135deg,#9F12390A,#9F12391A);border-left:4px solid var(--s3);}
+.sec-header.s4{background:linear-gradient(135deg,#7F1D1D0A,#7F1D1D1A);border-left:4px solid var(--s4);}
+.sec-header.s5{background:linear-gradient(135deg,#450A0A0A,#450A0A1A);border-left:4px solid var(--s5);}
+.sec-badge{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;padding:4px 12px;border-radius:4px;white-space:nowrap;color:white;}
+.s1 .sec-badge{background:var(--s1);} .s2 .sec-badge{background:var(--s2);} .s3 .sec-badge{background:var(--s3);} .s4 .sec-badge{background:var(--s4);} .s5 .sec-badge{background:var(--s5);}
+.sec-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;}
+
+.topic{margin-top:48px;padding-top:48px;border-top:1px solid var(--border);animation:fadeUp 0.4s ease both;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
+
+/* TABLES */
+.table-wrap{overflow-x:auto;margin:16px 0 20px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,0.04);}
+table{width:100%;border-collapse:collapse;font-size:13.5px;background:white;}
+thead tr{background:var(--s1);}
+thead th{color:white;padding:12px 14px;text-align:left;font-family:'Source Serif 4',serif;font-weight:600;font-size:13px; text-transform: uppercase;}
+tbody tr:nth-child(even){background:var(--bg2);}
+tbody td{padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.5;}
+
+.rapid-ref{background:var(--primary-dk);color:var(--primary-lt);border-radius:10px;padding:28px 32px;margin:30px 0;}
+.rapid-ref h3{font-family:'Playfair Display',serif;font-size:20px;color:var(--accent2);margin-bottom:16px;}
+.rapid-ref table{background:transparent;}
+.rapid-ref thead tr{background:rgba(244,63,94,0.15);}
+.rapid-ref thead th{color:var(--accent2);border-bottom:1px solid rgba(255,255,255,0.1);}
+.rapid-ref tbody td{color:var(--primary-lt);border-bottom:1px solid rgba(255,255,255,0.05);}
+
+@media(max-width:900px){
+  .content-wrap{padding:0 20px 60px;}
+  #hero{padding:120px 20px 40px;}
+  #hero h1{font-size:30px;}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="mainNav">
+  <div class="nav-left">
+    <a href="../../index.html" class="nav-pill">
+      <div class="nav-logo-img"><img src="../../assets/images/Surgical_Insight_Hub_Logo.png" alt="SIH"></div>
+      <div>
+        <div class="nav-brand-text">Surgical Insight Hub</div>
+        <div class="nav-brand-sub">Medical Library</div>
+      </div>
+    </a>
+    <div class="nav-links-pill">
+      <a href="../../index.html">Home</a>
+      <a href="../../notes.html">Notes</a>
+      <a href="../operative_approach.html" class="active">Playbook</a>
+    </div>
+  </div>
+  <div class="nav-right">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <svg id="moonIcon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+      <svg id="sunIcon" style="display:none;" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 5 5 5.006 5.006 0 0 0-5-5zm0 8a3 3 0 1 1 3-3 3.003 3.003 0 0 1-3 3zm0-13a1 1 0 0 0-1 1v2a1 1 0 0 0 2 0V3a1 1 0 0 0-1-1zm0 18a1 1 0 0 0-1 1v2a1 1 0 0 0 2 0v-2a1 1 0 0 0-1-1zm8-11h-2a1 1 0 0 0 0 2h2a1 1 0 0 0 0-2zm-16 0H2a1 1 0 0 0 0 2h2a1 1 0 0 0 0-2zm13.657-5.657a1 1 0 0 0-1.414 0l-1.414 1.414a1 1 0 0 0 1.414 1.414l1.414-1.414a1 1 0 0 0 0-1.414zm-11.314 0a1 1 0 0 0 0 1.414l1.414 1.414a1 1 0 0 0 1.414-1.414L4.929 5.757a1 1 0 0 0-1.414 0zm11.314 11.314a1 1 0 0 0 0 1.414l1.414 1.414a1 1 0 0 0 1.414-1.414l-1.414-1.414a1 1 0 0 0-1.414 0zm-11.314 0a1 1 0 0 0-1.414 1.414l1.414 1.414a1 1 0 0 0 1.414-1.414l-1.414-1.414a1 1 0 0 0 0-1.414z"/></svg>
+    </button>
+    <a href="../../arena.html" class="nav-btn arena-btn">MCQ Arena</a>
+    <button class="mob-nav-toggle" onclick="openMobNav()"><div class="hamburger"><span></span><span></span><span></span></div></button>
+  </div>
+</nav>
+
+<div class="mob-nav-overlay" id="mobNavOverlay" onclick="closeMobNav()"></div>
+<div class="mob-nav-sheet" id="mobNavSheet">
+  <div class="mob-nav-handle"></div>
+  <a href="../../index.html">Home</a>
+  <a href="../../notes.html">Notes</a>
+  <a href="../operative_approach.html" class="active">Playbook</a>
+  <a href="../../arena.html">MCQ Arena</a>
+</div>
+
+<div id="progress-bar"></div>
+<div id="sidebar-overlay" onclick="closeSidebar()"></div>
+<button id="sidebar-toggle" onclick="toggleSidebar()"><span>☰</span> Contents</button>
+
+<nav id="sidebar">
+  <div id="sidebar-header">
+    <div class="logo">Surgical Insight Hub</div>
+    <div class="sub">Anal Procedures Monograph</div>
+  </div>
+  <div id="sidebar-nav">
+    <div class="vol-label">Pillar 1 — Pre-Op Optimization</div>
+    <a class="nav-item" href="#p1a">1.1 Clinical Workup</a>
+    <a class="nav-item" href="#p1c">1.3 Risk Stratification</a>
+    
+    <div class="vol-label">Pillar 2 — The Operative Game Plan</div>
+    <a class="nav-item" href="#p2b">2.2 Haemorrhoidectomy</a>
+    <a class="nav-item" href="#p2d">2.4 Fistula-in-Ano Surgery</a>
+    
+    <div class="vol-label">Pillar 3 — Technical Pearls</div>
+    <a class="nav-item" href="#p3a">3.1 Consultant Pearls</a>
+    <a class="nav-item" href="#p3b">3.2 The Bail-Out Point</a>
+    
+    <div class="vol-label">Pillar 5 — Complications</div>
+    <a class="nav-item" href="#p5b">5.2 Incontinence Risk</a>
+    
+    <div class="vol-label">Quick Reference</div>
+    <a class="nav-item" href="#rapid">High-Yield Board Facts</a>
+  </div>
+</nav>
+
+<main id="main">
+  <section id="hero">
+    <div class="eyebrow">Colorectal Surgery · Proctology · Sphincter Preservation</div>
+    <h1>Anal Surgical Procedures</h1>
+    <p class="subtitle">Haemorrhoidectomy, Fistula, Fissure, and Abscess: The precision of anorectal restoration.</p>
+  </section>
+
+  <div class="content-wrap">
+    <!-- SECTION 1 -->
+    <div class="sec-header s1">
+      <span class="sec-badge">PILLAR 1</span>
+      <span class="sec-title">Decision Framework</span>
+    </div>
+    <section class="topic s1" id="p1a">
+      <div class="topic-header"><h2>1.1 Clinical Workup</h2></div>
+      <ul>
+        <li><strong>Haemorrhoids:</strong> Grade III (manual reduction) and IV (irreducible) are surgical.</li>
+        <li><strong>Fistula:</strong> Rule out Crohn's disease before any definitive cutting.</li>
+        <li><strong>Fissure:</strong> Chronic (>6 weeks) failing medical therapy (GTN/Diltiazem).</li>
+      </ul>
+      <div class="callout warn"><strong>PHILOSOPHY:</strong> Permanent incontinence is one of the most consequential complications in surgery. Protect the sphincter at all costs.</div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <div class="sec-header s2">
+      <span class="sec-badge">PILLAR 2</span>
+      <span class="sec-title">The Operative Game Plan</span>
+    </div>
+    <section class="topic s2" id="p2b">
+      <div class="topic-header"><h2>2.2 Haemorrhoidectomy (Milligan-Morgan)</h2></div>
+      <ul>
+        <li><strong>Rule of Three:</strong> Preserve at least 3 skin-mucosal bridges of 5mm width to prevent anal stenosis.</li>
+        <li><strong>Technique:</strong> Identify and preserve the internal sphincter (white fibres) during dissection.</li>
+      </ul>
+    </section>
+
+    <section class="topic s2" id="p2d">
+      <div class="topic-header"><h2>2.4 Fistula-in-Ano (Goodsall's Rule)</h2></div>
+      <ul>
+        <li><strong>Anterior:</strong> Usually track straight to the anal canal.</li>
+        <li><strong>Posterior:</strong> Track to the posterior midline (curved).</li>
+        <li><strong>Management:</strong> Fistulotomy for low tracts; Seton for high/complex tracts.</li>
+      </ul>
+    </section>
+
+    <!-- SECTION 3 -->
+    <div class="sec-header s3">
+      <span class="sec-badge">PILLAR 3</span>
+      <span class="sec-title">Technical Pearls</span>
+    </div>
+    <section class="topic s3" id="p3a">
+      <div class="callout pearl"><strong>Consultant Pearl:</strong> The "white line of Hilton" marks the lower edge of the internal sphincter. Identifying this is the difference between a successful LIS and a disaster.</div>
+    </section>
+
+    <!-- RAPID REFERENCE -->
+    <div class="rapid-ref" id="rapid">
+      <h3>High-Yield Board Facts</h3>
+      <table>
+        <thead><tr><th>Topic</th><th>Fact</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Skin Bridge Rule</strong></td><td>≥3 bridges of 5mm to prevent stenosis.</td></tr>
+          <tr><td><strong>LIS Limit</strong></td><td>Divide only the lower third of the internal sphincter.</td></tr>
+          <tr><td><strong>Seton Utility</strong></td><td>Maintains drainage while promoting fibrosis; prevents abscess recurrence.</td></tr>
+          <tr><td><strong>Secondary Bleed</strong></td><td>Typically occurs POD 7-14; requires EUA if brisk.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</main>
+
+<button id="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+  (function() {
+    // Navigation & Theme
+    const mainNav = document.getElementById('mainNav');
+    const themeToggle = document.getElementById('themeToggle');
+    const moonIcon = document.getElementById('moonIcon');
+    const sunIcon = document.getElementById('sunIcon');
+    
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) mainNav?.classList.add('scrolled');
+      else mainNav?.classList.remove('scrolled');
+    });
+    
+    function applyTheme(theme) {
+      if (theme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        if(moonIcon) moonIcon.style.display = 'none';
+        if(sunIcon) sunIcon.style.display = 'block';
+      } else {
+        document.documentElement.removeAttribute('data-theme');
+        if(sunIcon) sunIcon.style.display = 'none';
+        if(moonIcon) moonIcon.style.display = 'block';
+      }
+    }
+    
+    themeToggle?.addEventListener('click', () => {
+      const isDark = document.documentElement.hasAttribute('data-theme');
+      const newTheme = isDark ? 'light' : 'dark';
+      applyTheme(newTheme);
+      localStorage.setItem('sih-theme', newTheme);
+    });
+
+    // Sidebar & Progress
+    const progressBar = document.getElementById('progress-bar');
+    const topBtn = document.getElementById('top-btn');
+    const sections = document.querySelectorAll('.topic[id], .rapid-ref[id]');
+    const navItems = document.querySelectorAll('.nav-item');
+    
+    window.toggleSidebar = () => document.body.classList.toggle('sidebar-open');
+    window.closeSidebar = () => document.body.classList.remove('sidebar-open');
+    
+    window.addEventListener('scroll', () => {
+      const st = window.scrollY;
+      const dh = document.documentElement.scrollHeight - window.innerHeight;
+      if (progressBar) progressBar.style.transform = `scaleX(${st / dh})`;
+      if (topBtn) topBtn.classList.toggle('show', st > 400);
+      
+      let current = '';
+      sections.forEach(s => { if (st >= s.offsetTop - 120) current = s.id; });
+      navItems.forEach(n => n.classList.toggle('active', n.getAttribute('href') === '#' + current));
+    });
+
+    window.openMobNav = () => {
+      document.getElementById('mobNavOverlay').style.display = 'block';
+      setTimeout(() => document.getElementById('mobNavSheet').classList.add('open'), 10);
+      document.body.style.overflow = 'hidden';
+    };
+    window.closeMobNav = () => {
+      document.getElementById('mobNavSheet').classList.remove('open');
+      setTimeout(() => { document.getElementById('mobNavOverlay').style.display = 'none'; }, 300);
+      document.body.style.overflow = '';
+    };
+
+    navItems.forEach(item => {
+      item.addEventListener('click', e => {
+        e.preventDefault();
+        closeSidebar();
+        const target = document.querySelector(item.getAttribute('href'));
+        if (target) window.scrollTo({ top: target.offsetTop - 100, behavior: 'smooth' });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
