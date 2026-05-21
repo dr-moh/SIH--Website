@@ -1,10 +1,6 @@
-// Auto-harvested from: Comprhensive Surgery Revision conv.docx.txt
-// Generated: 2026-05-07T13:33:55.348Z
-// NOTE: Answers default to A — all questions need manual review.
-// Specialty: General Surgery | Questions: 472
 if (!window.QUESTIONS) window.QUESTIONS = [];
 window.QUESTIONS.push(...[
-  {
+{
     "id": 9900,
     "specialty": "Urology",
     "topic": "Urology",
@@ -28,7 +24,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9901,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -52,7 +48,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9902,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -76,7 +72,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9903,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -100,7 +96,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9904,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -124,7 +120,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9905,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -148,7 +144,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9906,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -172,7 +168,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9907,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -196,7 +192,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9908,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -220,7 +216,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9909,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -244,7 +240,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9910,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -267,7 +263,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9911,
     "specialty": "Urology",
     "topic": "Urology",
@@ -290,7 +286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9912,
     "specialty": "Urology",
     "topic": "Urology",
@@ -314,7 +310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9913,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -338,7 +334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9914,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -362,7 +358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9915,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -386,7 +382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9916,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -411,7 +407,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9917,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -435,7 +431,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9918,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -459,7 +455,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9919,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -483,7 +479,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9920,
     "specialty": "HPB",
     "topic": "HPB",
@@ -507,7 +503,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9921,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -532,7 +528,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9922,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -557,7 +553,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9923,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -582,7 +578,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9924,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -607,7 +603,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9925,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -632,7 +628,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9926,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -657,7 +653,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9927,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -682,7 +678,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9928,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -707,7 +703,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9929,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -732,7 +728,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9930,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -757,7 +753,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9931,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -782,7 +778,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9932,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -805,7 +801,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9933,
     "specialty": "Urology",
     "topic": "Urology",
@@ -829,7 +825,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9934,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -854,7 +850,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9935,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -879,7 +875,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9936,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -903,7 +899,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9937,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -927,7 +923,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9938,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -951,7 +947,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9939,
     "specialty": "Urology",
     "topic": "Urology",
@@ -976,7 +972,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9940,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1001,7 +997,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9941,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1026,7 +1022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9942,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1051,7 +1047,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9943,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1076,7 +1072,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9944,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1101,7 +1097,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9945,
     "specialty": "Urology",
     "topic": "Urology",
@@ -1125,7 +1121,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9946,
     "specialty": "HPB",
     "topic": "HPB",
@@ -1149,7 +1145,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9947,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1173,7 +1169,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9948,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1197,7 +1193,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9949,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1221,7 +1217,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9950,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1245,7 +1241,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9951,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1269,7 +1265,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9952,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1293,7 +1289,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9953,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1317,7 +1313,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9954,
     "specialty": "HPB",
     "topic": "HPB",
@@ -1341,7 +1337,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9955,
     "specialty": "Urology",
     "topic": "Urology",
@@ -1365,7 +1361,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9956,
     "specialty": "Urology",
     "topic": "Urology",
@@ -1389,7 +1385,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9957,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1413,7 +1409,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9958,
     "specialty": "Urology",
     "topic": "Urology",
@@ -1438,7 +1434,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9959,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1463,7 +1459,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9960,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1486,7 +1482,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9961,
     "specialty": "Urology",
     "topic": "Urology",
@@ -1511,7 +1507,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9962,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1534,7 +1530,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9963,
     "specialty": "Urology",
     "topic": "Urology",
@@ -1559,7 +1555,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9964,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1584,7 +1580,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9965,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1609,7 +1605,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9966,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1634,7 +1630,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9967,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1659,7 +1655,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9968,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1683,7 +1679,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9969,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1708,7 +1704,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9970,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1733,7 +1729,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9971,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1758,7 +1754,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9972,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1783,7 +1779,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9973,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1808,7 +1804,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9974,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1833,7 +1829,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9975,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1857,7 +1853,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9976,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1882,7 +1878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9977,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1907,7 +1903,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9978,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1932,7 +1928,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9979,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1957,7 +1953,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9980,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -1982,7 +1978,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9981,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2007,7 +2003,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9982,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2032,7 +2028,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9983,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2057,7 +2053,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9984,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2082,7 +2078,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9985,
     "specialty": "HPB",
     "topic": "HPB",
@@ -2107,7 +2103,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9986,
     "specialty": "Urology",
     "topic": "Urology",
@@ -2132,7 +2128,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9987,
     "specialty": "HPB",
     "topic": "HPB",
@@ -2157,7 +2153,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9988,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2182,7 +2178,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9989,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -2207,7 +2203,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9990,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2231,7 +2227,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9991,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -2256,7 +2252,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9992,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -2281,7 +2277,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9993,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2306,7 +2302,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9994,
     "specialty": "HPB",
     "topic": "HPB",
@@ -2330,7 +2326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9995,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2355,7 +2351,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9996,
     "specialty": "HPB",
     "topic": "HPB",
@@ -2380,7 +2376,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9997,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2404,7 +2400,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9998,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2428,7 +2424,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9999,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -2452,7 +2448,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10000,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2476,7 +2472,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10001,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -2500,7 +2496,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10002,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2525,7 +2521,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10003,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -2550,7 +2546,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10004,
     "specialty": "HPB",
     "topic": "HPB",
@@ -2575,7 +2571,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10005,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -2600,7 +2596,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10006,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -2625,7 +2621,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10007,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -2650,7 +2646,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10008,
     "specialty": "Urology",
     "topic": "Urology",
@@ -2675,7 +2671,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10009,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2700,7 +2696,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10010,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2725,7 +2721,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10011,
     "specialty": "HPB",
     "topic": "HPB",
@@ -2750,7 +2746,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10012,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2775,7 +2771,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10013,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2800,7 +2796,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10014,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2825,7 +2821,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10015,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2850,7 +2846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10016,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2874,7 +2870,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10017,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -2897,7 +2893,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10018,
     "specialty": "Urology",
     "topic": "Urology",
@@ -2921,7 +2917,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10019,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -2945,7 +2941,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10020,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -2970,7 +2966,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10021,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2995,7 +2991,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10022,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3020,7 +3016,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10023,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3045,7 +3041,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10024,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3070,7 +3066,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10025,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3095,7 +3091,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10026,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3120,7 +3116,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10027,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -3145,7 +3141,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10028,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3170,7 +3166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10029,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3195,7 +3191,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10030,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3220,7 +3216,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10031,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3245,7 +3241,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10032,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3270,7 +3266,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10033,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3295,7 +3291,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10034,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3320,7 +3316,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10035,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3344,7 +3340,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10036,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3369,7 +3365,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10037,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3394,7 +3390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10038,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3419,7 +3415,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10039,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3444,7 +3440,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10040,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3469,7 +3465,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10041,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3494,7 +3490,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10042,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3519,7 +3515,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10043,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3544,7 +3540,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10044,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3569,7 +3565,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10045,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3594,7 +3590,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10046,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3618,7 +3614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10047,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3642,7 +3638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10048,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3666,7 +3662,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10049,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3690,7 +3686,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10050,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3714,7 +3710,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10051,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3739,7 +3735,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10052,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -3763,7 +3759,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10053,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3787,7 +3783,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10054,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3812,7 +3808,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10055,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3837,7 +3833,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10056,
     "specialty": "Urology",
     "topic": "Urology",
@@ -3861,7 +3857,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10057,
     "specialty": "HPB",
     "topic": "HPB",
@@ -3885,7 +3881,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10058,
     "specialty": "HPB",
     "topic": "HPB",
@@ -3909,7 +3905,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10059,
     "specialty": "HPB",
     "topic": "HPB",
@@ -3933,7 +3929,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10060,
     "specialty": "HPB",
     "topic": "HPB",
@@ -3957,7 +3953,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10061,
     "specialty": "HPB",
     "topic": "HPB",
@@ -3981,7 +3977,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10062,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4005,7 +4001,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10063,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4029,7 +4025,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10064,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4053,7 +4049,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10065,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -4077,7 +4073,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10066,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4102,7 +4098,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10067,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4126,7 +4122,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10068,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4150,7 +4146,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10069,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4174,7 +4170,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10070,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4198,7 +4194,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10071,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4223,7 +4219,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10072,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -4248,7 +4244,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10073,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4272,7 +4268,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10074,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -4296,7 +4292,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10075,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4320,7 +4316,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10076,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4344,7 +4340,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10077,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4369,7 +4365,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10078,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4394,7 +4390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10079,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4418,7 +4414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10080,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4442,7 +4438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10081,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4466,7 +4462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10082,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4490,7 +4486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10083,
     "specialty": "Urology",
     "topic": "Urology",
@@ -4514,7 +4510,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10084,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4538,7 +4534,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10085,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4562,7 +4558,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10086,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4586,7 +4582,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10087,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4610,7 +4606,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10088,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4635,7 +4631,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10089,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4660,7 +4656,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10090,
     "specialty": "Urology",
     "topic": "Urology",
@@ -4685,7 +4681,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10091,
     "specialty": "Urology",
     "topic": "Urology",
@@ -4710,7 +4706,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10092,
     "specialty": "Urology",
     "topic": "Urology",
@@ -4735,7 +4731,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10093,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4759,7 +4755,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10094,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4782,7 +4778,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10095,
     "specialty": "Urology",
     "topic": "Urology",
@@ -4806,7 +4802,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10096,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4830,7 +4826,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10097,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4855,7 +4851,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10098,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4880,7 +4876,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10099,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4905,7 +4901,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10100,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4928,7 +4924,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10101,
     "specialty": "Urology",
     "topic": "Urology",
@@ -4952,7 +4948,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10102,
     "specialty": "HPB",
     "topic": "HPB",
@@ -4976,7 +4972,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10103,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5001,7 +4997,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10104,
     "specialty": "HPB",
     "topic": "HPB",
@@ -5026,7 +5022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10105,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -5051,7 +5047,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10106,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5076,7 +5072,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10107,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5101,7 +5097,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10108,
     "specialty": "HPB",
     "topic": "HPB",
@@ -5126,7 +5122,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10109,
     "specialty": "HPB",
     "topic": "HPB",
@@ -5149,7 +5145,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10110,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5174,7 +5170,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10111,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5199,7 +5195,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10112,
     "specialty": "HPB",
     "topic": "HPB",
@@ -5224,7 +5220,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10113,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -5249,7 +5245,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10114,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5273,7 +5269,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10115,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5297,7 +5293,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10116,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5321,7 +5317,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10117,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -5345,7 +5341,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10118,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5369,7 +5365,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10119,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5394,7 +5390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10120,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5419,7 +5415,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10121,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5444,7 +5440,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10122,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5469,7 +5465,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10123,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5494,7 +5490,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10124,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5519,7 +5515,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10125,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5544,7 +5540,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10126,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5568,7 +5564,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10127,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5592,7 +5588,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10128,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5616,7 +5612,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10129,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5640,7 +5636,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10130,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5664,7 +5660,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10131,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5688,7 +5684,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10132,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5712,7 +5708,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10133,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5736,7 +5732,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10134,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5760,7 +5756,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10135,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5784,7 +5780,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10136,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5809,7 +5805,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10137,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5834,7 +5830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10138,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5858,7 +5854,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10139,
     "specialty": "Urology",
     "topic": "Urology",
@@ -5882,7 +5878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10140,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -5906,7 +5902,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10141,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5930,7 +5926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10142,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5954,7 +5950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10143,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5978,7 +5974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10144,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6002,7 +5998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10145,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6026,7 +6022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10146,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6050,7 +6046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10147,
     "specialty": "Urology",
     "topic": "Urology",
@@ -6073,7 +6069,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10148,
     "specialty": "Urology",
     "topic": "Urology",
@@ -6097,7 +6093,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10149,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6122,7 +6118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10150,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6147,7 +6143,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10151,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6172,7 +6168,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10152,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6197,7 +6193,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10153,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6222,7 +6218,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10154,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6247,7 +6243,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10155,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -6272,7 +6268,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10156,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -6297,7 +6293,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10157,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6322,7 +6318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10158,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6347,7 +6343,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10159,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6371,7 +6367,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10160,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6395,7 +6391,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10161,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6419,7 +6415,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10162,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6443,7 +6439,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10163,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6467,7 +6463,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10164,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6492,7 +6488,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10165,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6517,7 +6513,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10166,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -6542,7 +6538,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10167,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -6567,7 +6563,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10168,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6592,7 +6588,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10169,
     "specialty": "Orthopedic",
     "topic": "Orthopedic",
@@ -6617,7 +6613,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10170,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -6642,7 +6638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10171,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -6667,7 +6663,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10172,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6692,7 +6688,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10173,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6716,7 +6712,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10174,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6741,7 +6737,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10175,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6766,7 +6762,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10176,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6791,7 +6787,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10177,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6816,7 +6812,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10178,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6840,7 +6836,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10179,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6865,7 +6861,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10180,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6890,7 +6886,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10181,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -6914,7 +6910,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10182,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -6939,7 +6935,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10183,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6964,7 +6960,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10184,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -6989,7 +6985,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10185,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7014,7 +7010,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10186,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -7039,7 +7035,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10187,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7064,7 +7060,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10188,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -7088,7 +7084,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10189,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7112,7 +7108,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10190,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7136,7 +7132,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10191,
     "specialty": "Anesthesia",
     "topic": "Anesthesia",
@@ -7160,7 +7156,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10192,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7184,7 +7180,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10193,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7209,7 +7205,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10194,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7234,7 +7230,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10195,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7259,7 +7255,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10196,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7284,7 +7280,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10197,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7309,7 +7305,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10198,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7334,7 +7330,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10199,
     "specialty": "Urology",
     "topic": "Urology",
@@ -7358,7 +7354,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10200,
     "specialty": "Urology",
     "topic": "Urology",
@@ -7383,7 +7379,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10201,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7408,7 +7404,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10202,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7433,7 +7429,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10203,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7458,7 +7454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10204,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7483,7 +7479,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10205,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7508,7 +7504,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10206,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7533,7 +7529,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10207,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7557,7 +7553,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10208,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7581,7 +7577,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10209,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -7605,7 +7601,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10210,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7630,7 +7626,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10211,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7654,7 +7650,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10212,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7679,7 +7675,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10213,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7704,7 +7700,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10214,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7728,7 +7724,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10215,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7752,7 +7748,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10216,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7776,7 +7772,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10217,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7800,7 +7796,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10218,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7825,7 +7821,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10219,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7850,7 +7846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10220,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7875,7 +7871,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10221,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7899,7 +7895,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10222,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7922,7 +7918,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10223,
     "specialty": "Urology",
     "topic": "Urology",
@@ -7947,7 +7943,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10224,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7972,7 +7968,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10225,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -7996,7 +7992,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10226,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8020,7 +8016,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10227,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8044,7 +8040,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10228,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8068,7 +8064,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10229,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8092,7 +8088,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10230,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8116,7 +8112,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10231,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8141,7 +8137,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10232,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8166,7 +8162,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10233,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8190,7 +8186,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10234,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8215,7 +8211,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10235,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8240,7 +8236,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10236,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8265,7 +8261,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10237,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8290,7 +8286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10238,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8315,7 +8311,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10239,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8340,7 +8336,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10240,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8365,7 +8361,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10241,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8390,7 +8386,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10242,
     "specialty": "Urology",
     "topic": "Urology",
@@ -8415,7 +8411,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10243,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8440,7 +8436,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10244,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8465,7 +8461,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10245,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8490,7 +8486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10246,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8515,7 +8511,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10247,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8540,7 +8536,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10248,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8565,7 +8561,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10249,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8590,7 +8586,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10250,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8613,7 +8609,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10251,
     "specialty": "Urology",
     "topic": "Urology",
@@ -8638,7 +8634,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10252,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8663,7 +8659,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10253,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8688,7 +8684,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10254,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8713,7 +8709,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10255,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8738,7 +8734,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10256,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8762,7 +8758,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10257,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8786,7 +8782,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10258,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8810,7 +8806,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10259,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8834,7 +8830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10260,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8859,7 +8855,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10261,
     "specialty": "Urology",
     "topic": "Urology",
@@ -8883,7 +8879,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10262,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8908,7 +8904,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10263,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8933,7 +8929,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10264,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8958,7 +8954,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10265,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8983,7 +8979,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10266,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9008,7 +9004,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10267,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9033,7 +9029,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10268,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9058,7 +9054,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10269,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9083,7 +9079,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10270,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9108,7 +9104,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10271,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -9133,7 +9129,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10272,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -9157,7 +9153,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10273,
     "specialty": "Urology",
     "topic": "Urology",
@@ -9182,7 +9178,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10274,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9207,7 +9203,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10275,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9232,7 +9228,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10276,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9257,7 +9253,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10277,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9282,7 +9278,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10278,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9305,7 +9301,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10279,
     "specialty": "Urology",
     "topic": "Urology",
@@ -9330,7 +9326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10280,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9355,7 +9351,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10281,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9380,7 +9376,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10282,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9405,7 +9401,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10283,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9430,7 +9426,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10284,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9455,7 +9451,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10285,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9480,7 +9476,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10286,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9503,7 +9499,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10287,
     "specialty": "Urology",
     "topic": "Urology",
@@ -9527,7 +9523,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10288,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9551,7 +9547,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10289,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9575,7 +9571,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10290,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -9599,7 +9595,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10291,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9623,7 +9619,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10292,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9648,7 +9644,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10293,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9672,7 +9668,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10294,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9696,7 +9692,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10295,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9721,7 +9717,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10296,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9746,7 +9742,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10297,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9771,7 +9767,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10298,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9794,7 +9790,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10299,
     "specialty": "Urology",
     "topic": "Urology",
@@ -9817,7 +9813,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10300,
     "specialty": "Urology",
     "topic": "Urology",
@@ -9840,7 +9836,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10301,
     "specialty": "Urology",
     "topic": "Urology",
@@ -9864,7 +9860,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10302,
     "specialty": "HPB",
     "topic": "HPB",
@@ -9888,7 +9884,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10303,
     "specialty": "HPB",
     "topic": "HPB",
@@ -9913,7 +9909,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10304,
     "specialty": "HPB",
     "topic": "HPB",
@@ -9937,7 +9933,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10305,
     "specialty": "Urology",
     "topic": "Urology",
@@ -9962,7 +9958,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10306,
     "specialty": "Urology",
     "topic": "Urology",
@@ -9987,7 +9983,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10307,
     "specialty": "Urology",
     "topic": "Urology",
@@ -10012,7 +10008,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10308,
     "specialty": "HPB",
     "topic": "HPB",
@@ -10037,7 +10033,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10309,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -10062,7 +10058,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10310,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10087,7 +10083,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10311,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10111,7 +10107,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10312,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10135,7 +10131,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10313,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10160,7 +10156,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10314,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10185,7 +10181,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10315,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -10210,7 +10206,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10316,
     "specialty": "Urology",
     "topic": "Urology",
@@ -10235,7 +10231,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10317,
     "specialty": "Urology",
     "topic": "Urology",
@@ -10260,7 +10256,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10318,
     "specialty": "Urology",
     "topic": "Urology",
@@ -10284,7 +10280,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10319,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10308,7 +10304,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10320,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -10332,7 +10328,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10321,
     "specialty": "Urology",
     "topic": "Urology",
@@ -10356,7 +10352,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10322,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -10380,7 +10376,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10323,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10405,7 +10401,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10324,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10430,7 +10426,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10325,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10454,7 +10450,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10326,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10479,7 +10475,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10327,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -10504,7 +10500,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10328,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10528,7 +10524,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10329,
     "specialty": "HPB",
     "topic": "HPB",
@@ -10553,7 +10549,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10330,
     "specialty": "Urology",
     "topic": "Urology",
@@ -10578,7 +10574,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10331,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10603,7 +10599,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10332,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10628,7 +10624,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10333,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10653,7 +10649,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10334,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10678,7 +10674,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10335,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10703,7 +10699,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10336,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10728,7 +10724,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10337,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10753,7 +10749,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10338,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10778,7 +10774,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10339,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10803,7 +10799,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10340,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -10828,7 +10824,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10341,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10853,7 +10849,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10342,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10878,7 +10874,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10343,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10902,7 +10898,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10344,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10927,7 +10923,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10345,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10952,7 +10948,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10346,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10977,7 +10973,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10347,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11002,7 +10998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10348,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11026,7 +11022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10349,
     "specialty": "HPB",
     "topic": "HPB",
@@ -11051,7 +11047,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10350,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -11076,7 +11072,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10351,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -11101,7 +11097,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10352,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11126,7 +11122,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10353,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -11151,7 +11147,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10354,
     "specialty": "Urology",
     "topic": "Urology",
@@ -11176,7 +11172,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10355,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -11201,7 +11197,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10356,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11226,7 +11222,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10357,
     "specialty": "Urology",
     "topic": "Urology",
@@ -11251,7 +11247,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10358,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11276,7 +11272,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10359,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11301,7 +11297,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10360,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11326,7 +11322,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10361,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -11351,7 +11347,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10362,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -11376,7 +11372,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10363,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11401,7 +11397,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10364,
     "specialty": "HPB",
     "topic": "HPB",
@@ -11426,7 +11422,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10365,
     "specialty": "HPB",
     "topic": "HPB",
@@ -11451,7 +11447,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10366,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -11476,7 +11472,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10367,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -11501,7 +11497,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10368,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -11526,7 +11522,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10369,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -11551,7 +11547,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10370,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -11576,7 +11572,7 @@ window.QUESTIONS.push(...[
     "source_tag": "Comprhensive Surgery Revision conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10371,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",

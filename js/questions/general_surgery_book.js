@@ -1,10 +1,6 @@
-// Auto-harvested from: MCQgeneralsurgerybook (1) conv.docx.txt
-// Generated: 2026-05-07T13:32:40.559Z
-// NOTE: Answers default to A — all questions need manual review.
-// Specialty: General Surgery | Questions: 2080
 if (!window.QUESTIONS) window.QUESTIONS = [];
 window.QUESTIONS.push(...[
-  {
+{
     "id": 9200,
     "specialty": "HPB",
     "topic": "HPB",
@@ -28,7 +24,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9201,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -52,7 +48,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9202,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -76,7 +72,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9203,
     "specialty": "HPB",
     "topic": "HPB",
@@ -100,7 +96,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9204,
     "specialty": "HPB",
     "topic": "HPB",
@@ -124,7 +120,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9205,
     "specialty": "HPB",
     "topic": "HPB",
@@ -148,7 +144,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9206,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -172,7 +168,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9207,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -196,7 +192,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9208,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -220,7 +216,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9209,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -244,7 +240,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9210,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -268,7 +264,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9211,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -292,7 +288,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9213,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -316,7 +312,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9214,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -339,7 +335,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9215,
     "specialty": "HPB",
     "topic": "HPB",
@@ -363,7 +359,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9216,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -387,7 +383,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9217,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -411,7 +407,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9218,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -435,7 +431,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9219,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -459,7 +455,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9220,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -483,7 +479,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9221,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -507,7 +503,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9222,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -531,7 +527,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9223,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -555,7 +551,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9224,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -579,7 +575,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9225,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -603,7 +599,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9226,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -627,7 +623,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9227,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -651,7 +647,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9228,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -675,7 +671,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9229,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -699,7 +695,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9230,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -723,7 +719,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9231,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -747,7 +743,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9232,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -771,7 +767,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9233,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -795,7 +791,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9234,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -819,7 +815,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9235,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -843,7 +839,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9236,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -867,7 +863,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9237,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -891,7 +887,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9238,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -915,7 +911,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9239,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -939,7 +935,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9240,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -963,7 +959,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9241,
     "specialty": "HPB",
     "topic": "HPB",
@@ -987,7 +983,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9242,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1011,7 +1007,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9243,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1035,7 +1031,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9244,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1059,7 +1055,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9245,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1083,7 +1079,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9246,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1107,7 +1103,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9247,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1131,7 +1127,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9248,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1155,7 +1151,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9249,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1179,7 +1175,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9250,
     "specialty": "HPB",
     "topic": "HPB",
@@ -1203,7 +1199,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9251,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1227,7 +1223,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9252,
     "specialty": "HPB",
     "topic": "HPB",
@@ -1251,7 +1247,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9253,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1275,7 +1271,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9254,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1299,7 +1295,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9255,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1323,7 +1319,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9256,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1347,7 +1343,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9257,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1371,7 +1367,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9258,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1395,7 +1391,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9259,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1419,7 +1415,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9260,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1443,7 +1439,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9261,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1467,7 +1463,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9262,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -1491,7 +1487,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9263,
     "specialty": "Urology",
     "topic": "Urology",
@@ -1515,7 +1511,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9264,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1539,7 +1535,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9265,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1563,7 +1559,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9266,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1587,7 +1583,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9267,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1611,7 +1607,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9268,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1635,7 +1631,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9269,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1659,7 +1655,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9270,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1683,7 +1679,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9271,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1707,7 +1703,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9272,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1731,7 +1727,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9273,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1755,7 +1751,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9274,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1779,7 +1775,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9275,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1803,7 +1799,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9276,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1827,7 +1823,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9277,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1851,7 +1847,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9278,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1875,7 +1871,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9279,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1899,7 +1895,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9280,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1923,7 +1919,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9281,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1947,7 +1943,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9282,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1971,7 +1967,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9283,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -1995,7 +1991,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9284,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2019,7 +2015,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9285,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2043,7 +2039,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9286,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2067,7 +2063,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9287,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2091,7 +2087,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9288,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2115,7 +2111,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9289,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2139,7 +2135,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9290,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2163,7 +2159,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9291,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2187,7 +2183,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9292,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2211,7 +2207,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9293,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2235,7 +2231,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9294,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2259,7 +2255,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9295,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2283,7 +2279,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9296,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2307,7 +2303,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9297,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2331,7 +2327,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9298,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2355,7 +2351,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9299,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2379,7 +2375,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9300,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2403,7 +2399,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9301,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2427,7 +2423,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9302,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2451,7 +2447,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9303,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2475,7 +2471,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9304,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2499,7 +2495,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9305,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2523,7 +2519,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9306,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2547,7 +2543,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9307,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2571,7 +2567,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9308,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2595,7 +2591,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9309,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -2619,7 +2615,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9310,
     "specialty": "HPB",
     "topic": "HPB",
@@ -2643,7 +2639,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9311,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2667,7 +2663,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9312,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2691,7 +2687,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9313,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2715,7 +2711,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9314,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2739,7 +2735,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9315,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2763,7 +2759,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9316,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2787,7 +2783,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9317,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2811,7 +2807,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9318,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2835,7 +2831,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9319,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2859,7 +2855,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9320,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2883,7 +2879,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9321,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2907,7 +2903,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9322,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2931,7 +2927,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9323,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2955,7 +2951,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9324,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -2979,7 +2975,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9325,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3003,7 +2999,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9326,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3027,7 +3023,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9327,
     "specialty": "Urology",
     "topic": "Urology",
@@ -3050,7 +3046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9328,
     "specialty": "Urology",
     "topic": "Urology",
@@ -3074,7 +3070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9329,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3097,7 +3093,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9330,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3120,7 +3116,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9331,
     "specialty": "Urology",
     "topic": "Urology",
@@ -3144,7 +3140,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9332,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3168,7 +3164,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9333,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3192,7 +3188,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9334,
     "specialty": "Urology",
     "topic": "Urology",
@@ -3216,7 +3212,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9335,
     "specialty": "Urology",
     "topic": "Urology",
@@ -3240,7 +3236,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9336,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3264,7 +3260,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9337,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3288,7 +3284,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9338,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3312,7 +3308,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9339,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3336,7 +3332,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9340,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3360,7 +3356,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9341,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3384,7 +3380,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9342,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3408,7 +3404,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9343,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3432,7 +3428,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9344,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3456,7 +3452,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9345,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3480,7 +3476,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9346,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3504,7 +3500,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9347,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3528,7 +3524,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9348,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3552,7 +3548,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9349,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -3576,7 +3572,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9350,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3600,7 +3596,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9351,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3624,7 +3620,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9352,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3648,7 +3644,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9353,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -3672,7 +3668,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9354,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -3696,7 +3692,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9355,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3720,7 +3716,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9356,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3744,7 +3740,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9357,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -3768,7 +3764,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9358,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -3792,7 +3788,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9359,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3816,7 +3812,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9360,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3840,7 +3836,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9361,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3864,7 +3860,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9362,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3888,7 +3884,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9363,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3912,7 +3908,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9364,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -3936,7 +3932,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9365,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -3960,7 +3956,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9366,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -3984,7 +3980,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9367,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4008,7 +4004,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9368,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4032,7 +4028,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9369,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4056,7 +4052,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9370,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4080,7 +4076,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9371,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4104,7 +4100,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9372,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4128,7 +4124,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9373,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4152,7 +4148,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9374,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4176,7 +4172,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9375,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4200,7 +4196,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9376,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4224,7 +4220,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9377,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4248,7 +4244,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9378,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4272,7 +4268,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9379,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4296,7 +4292,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9380,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4320,7 +4316,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9381,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4344,7 +4340,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9382,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4368,7 +4364,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9383,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4392,7 +4388,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9384,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4416,7 +4412,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9385,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4440,7 +4436,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9386,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4464,7 +4460,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9387,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4488,7 +4484,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9388,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4512,7 +4508,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9389,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4536,7 +4532,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9390,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4560,7 +4556,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9391,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4584,7 +4580,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9392,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4608,7 +4604,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9393,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4632,7 +4628,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9394,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -4656,7 +4652,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9395,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -4680,7 +4676,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9396,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4704,7 +4700,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9397,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4728,7 +4724,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9398,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4752,7 +4748,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9399,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4776,7 +4772,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9400,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4800,7 +4796,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9401,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4824,7 +4820,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9402,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4848,7 +4844,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9403,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4872,7 +4868,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9404,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4896,7 +4892,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9405,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -4920,7 +4916,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9406,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4944,7 +4940,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9407,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4968,7 +4964,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9408,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -4992,7 +4988,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9409,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5016,7 +5012,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9410,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5040,7 +5036,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9411,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5064,7 +5060,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9412,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5088,7 +5084,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9413,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5112,7 +5108,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9414,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5136,7 +5132,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9415,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5160,7 +5156,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9416,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5184,7 +5180,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9417,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5208,7 +5204,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9418,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5232,7 +5228,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9419,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5256,7 +5252,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9420,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5280,7 +5276,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9421,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5304,7 +5300,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9422,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5328,7 +5324,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9423,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5352,7 +5348,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9424,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5376,7 +5372,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9425,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5400,7 +5396,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9426,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5424,7 +5420,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9427,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5448,7 +5444,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9428,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5472,7 +5468,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9429,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5496,7 +5492,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9430,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5520,7 +5516,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9431,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5544,7 +5540,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9432,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5568,7 +5564,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9433,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5592,7 +5588,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9434,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5616,7 +5612,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9435,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5640,7 +5636,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9436,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5664,7 +5660,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9437,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5688,7 +5684,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9438,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5712,7 +5708,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9439,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5736,7 +5732,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9440,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5760,7 +5756,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9441,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5784,7 +5780,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9442,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5808,7 +5804,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9443,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5832,7 +5828,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9444,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5856,7 +5852,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9445,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5880,7 +5876,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9446,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -5904,7 +5900,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9447,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5928,7 +5924,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9448,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5952,7 +5948,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9449,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -5976,7 +5972,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9450,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6000,7 +5996,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9451,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6024,7 +6020,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9452,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6048,7 +6044,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9453,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6072,7 +6068,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9454,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6096,7 +6092,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9455,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6120,7 +6116,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9456,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6144,7 +6140,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9457,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6168,7 +6164,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9458,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6192,7 +6188,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9459,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6216,7 +6212,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9460,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6240,7 +6236,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9461,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6264,7 +6260,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9462,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6288,7 +6284,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9463,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6312,7 +6308,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9464,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6336,7 +6332,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9465,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6360,7 +6356,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9466,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6384,7 +6380,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9467,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6408,7 +6404,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9468,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6432,7 +6428,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9469,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6456,7 +6452,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9470,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6480,7 +6476,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9471,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6504,7 +6500,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9472,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6528,7 +6524,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9473,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6552,7 +6548,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9474,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6576,7 +6572,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9475,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6600,7 +6596,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9476,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6624,7 +6620,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9477,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -6648,7 +6644,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9478,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6672,7 +6668,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9479,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6696,7 +6692,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9480,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6720,7 +6716,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9481,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6744,7 +6740,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9482,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6768,7 +6764,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9483,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6792,7 +6788,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9484,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6816,7 +6812,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9485,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6840,7 +6836,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9486,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6864,7 +6860,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9487,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6888,7 +6884,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9488,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6912,7 +6908,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9489,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6936,7 +6932,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9490,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6960,7 +6956,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9491,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -6984,7 +6980,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9492,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7008,7 +7004,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9493,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7032,7 +7028,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9494,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7056,7 +7052,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9495,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -7080,7 +7076,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9496,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7104,7 +7100,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9497,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7128,7 +7124,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9498,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7152,7 +7148,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9499,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7176,7 +7172,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9500,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7200,7 +7196,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9501,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7224,7 +7220,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9502,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7248,7 +7244,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9503,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7273,7 +7269,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9504,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7298,7 +7294,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9505,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7322,7 +7318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9506,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7346,7 +7342,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9507,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7370,7 +7366,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9508,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7394,7 +7390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9509,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -7418,7 +7414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9510,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -7442,7 +7438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9512,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7466,7 +7462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9513,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7490,7 +7486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9514,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7514,7 +7510,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9515,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7538,7 +7534,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9516,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7562,7 +7558,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9517,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7586,7 +7582,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9518,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7610,7 +7606,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9519,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7634,7 +7630,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9520,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7658,7 +7654,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9521,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7682,7 +7678,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9522,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7706,7 +7702,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9523,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7730,7 +7726,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9524,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7754,7 +7750,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9525,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7778,7 +7774,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9526,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7802,7 +7798,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9527,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7826,7 +7822,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9528,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7850,7 +7846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9529,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7874,7 +7870,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9530,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7898,7 +7894,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9531,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7922,7 +7918,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9532,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7946,7 +7942,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9533,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7970,7 +7966,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9534,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -7994,7 +7990,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9535,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8018,7 +8014,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9536,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8042,7 +8038,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9537,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8066,7 +8062,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9538,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8090,7 +8086,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9539,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8114,7 +8110,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9540,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8138,7 +8134,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9541,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8162,7 +8158,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9542,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8186,7 +8182,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9543,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8210,7 +8206,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9544,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8234,7 +8230,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9545,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8258,7 +8254,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9546,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8282,7 +8278,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9547,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8306,7 +8302,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9548,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8330,7 +8326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9549,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -8354,7 +8350,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9550,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8378,7 +8374,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9551,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8402,7 +8398,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9552,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8426,7 +8422,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9553,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8450,7 +8446,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9554,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8474,7 +8470,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9555,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8498,7 +8494,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9556,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8522,7 +8518,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9557,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8546,7 +8542,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9558,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8570,7 +8566,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9559,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8594,7 +8590,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9560,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8618,7 +8614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9561,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8642,7 +8638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9562,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8666,7 +8662,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9563,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8690,7 +8686,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9564,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8714,7 +8710,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9565,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8738,7 +8734,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9566,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8762,7 +8758,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9567,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8786,7 +8782,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9568,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8810,7 +8806,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9569,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8834,7 +8830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9570,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8858,7 +8854,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9571,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8882,7 +8878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9572,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8906,7 +8902,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9573,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8930,7 +8926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9574,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8954,7 +8950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9575,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -8978,7 +8974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9576,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9002,7 +8998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9577,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -9026,7 +9022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9578,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9050,7 +9046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9579,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9074,7 +9070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9580,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9098,7 +9094,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9581,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9122,7 +9118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9582,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9146,7 +9142,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9583,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9170,7 +9166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9584,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9194,7 +9190,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9585,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9218,7 +9214,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9586,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9242,7 +9238,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9587,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9266,7 +9262,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9588,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9290,7 +9286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9589,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9314,7 +9310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9590,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9338,7 +9334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9591,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9362,7 +9358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9592,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9386,7 +9382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9593,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -9410,7 +9406,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9594,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9434,7 +9430,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9595,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9458,7 +9454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9596,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9482,7 +9478,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9597,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9506,7 +9502,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9598,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9530,7 +9526,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9599,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9554,7 +9550,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9600,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9578,7 +9574,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9601,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9602,7 +9598,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9602,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9626,7 +9622,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9603,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9650,7 +9646,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9604,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9674,7 +9670,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9605,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9698,7 +9694,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9606,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9722,7 +9718,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9607,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -9745,7 +9741,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9608,
     "specialty": "Urology",
     "topic": "Urology",
@@ -9769,7 +9765,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9609,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9793,7 +9789,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9610,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9817,7 +9813,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9611,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9841,7 +9837,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9612,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9865,7 +9861,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9613,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9889,7 +9885,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9614,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9913,7 +9909,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9615,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -9937,7 +9933,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9616,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -9961,7 +9957,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9617,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -9985,7 +9981,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9618,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10009,7 +10005,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9619,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10033,7 +10029,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9620,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10057,7 +10053,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9621,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10081,7 +10077,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9622,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10105,7 +10101,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9623,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10129,7 +10125,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9624,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10153,7 +10149,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9625,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10177,7 +10173,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9626,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10201,7 +10197,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9627,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10225,7 +10221,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9628,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10249,7 +10245,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9629,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10273,7 +10269,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9630,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10297,7 +10293,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9631,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10321,7 +10317,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9632,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10345,7 +10341,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9633,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10369,7 +10365,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9634,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10393,7 +10389,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9635,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -10417,7 +10413,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9636,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -10441,7 +10437,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9637,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -10465,7 +10461,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9638,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10489,7 +10485,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9639,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10513,7 +10509,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9640,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10537,7 +10533,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9641,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10561,7 +10557,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9642,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10585,7 +10581,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9643,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10609,7 +10605,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9644,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10633,7 +10629,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9645,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10657,7 +10653,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9646,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10681,7 +10677,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9647,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -10705,7 +10701,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9648,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10729,7 +10725,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9649,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10753,7 +10749,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9650,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10777,7 +10773,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9651,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10801,7 +10797,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9652,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10825,7 +10821,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9653,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10849,7 +10845,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9654,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10873,7 +10869,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9655,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10897,7 +10893,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9656,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10921,7 +10917,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9657,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10945,7 +10941,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9658,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10969,7 +10965,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9659,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -10993,7 +10989,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9660,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11017,7 +11013,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9661,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11041,7 +11037,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9662,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11065,7 +11061,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9663,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11089,7 +11085,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9664,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11113,7 +11109,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9665,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11137,7 +11133,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9666,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11161,7 +11157,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9667,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11185,7 +11181,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9668,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11209,7 +11205,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9669,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11233,7 +11229,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9670,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11257,7 +11253,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9671,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11281,7 +11277,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9672,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11305,7 +11301,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9673,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11329,7 +11325,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9674,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11353,7 +11349,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9675,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11377,7 +11373,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9676,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11401,7 +11397,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9677,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11425,7 +11421,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9678,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11449,7 +11445,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9679,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11473,7 +11469,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9680,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11497,7 +11493,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9681,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11521,7 +11517,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9682,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11545,7 +11541,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9683,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -11569,7 +11565,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9684,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11593,7 +11589,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9685,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11617,7 +11613,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9686,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11641,7 +11637,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9687,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11665,7 +11661,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9688,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11689,7 +11685,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9689,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11713,7 +11709,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9690,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11737,7 +11733,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9691,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11761,7 +11757,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9692,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11785,7 +11781,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9693,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11809,7 +11805,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9694,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11833,7 +11829,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9695,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11857,7 +11853,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9696,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11881,7 +11877,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9697,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11905,7 +11901,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9698,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11929,7 +11925,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9699,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11953,7 +11949,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9700,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -11977,7 +11973,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9701,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12001,7 +11997,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9702,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12025,7 +12021,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9703,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12049,7 +12045,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9704,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12073,7 +12069,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9705,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12097,7 +12093,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9706,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12121,7 +12117,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9707,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12145,7 +12141,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9708,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12169,7 +12165,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9709,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12193,7 +12189,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9710,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12217,7 +12213,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9711,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12241,7 +12237,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9712,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12265,7 +12261,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9713,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12289,7 +12285,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9714,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12313,7 +12309,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9715,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12337,7 +12333,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9716,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12361,7 +12357,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9717,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -12385,7 +12381,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9718,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -12409,7 +12405,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9719,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12433,7 +12429,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9720,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12457,7 +12453,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9721,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12481,7 +12477,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9722,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -12504,7 +12500,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9723,
     "specialty": "Urology",
     "topic": "Urology",
@@ -12528,7 +12524,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9724,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12552,7 +12548,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9725,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12576,7 +12572,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9726,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12600,7 +12596,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9727,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12624,7 +12620,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9728,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12648,7 +12644,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9729,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12672,7 +12668,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9730,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12696,7 +12692,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9731,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12720,7 +12716,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9732,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12744,7 +12740,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9733,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12768,7 +12764,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9734,
     "specialty": "HPB",
     "topic": "HPB",
@@ -12792,7 +12788,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9735,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12816,7 +12812,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9736,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -12841,7 +12837,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9737,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12866,7 +12862,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9738,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12891,7 +12887,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9739,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12916,7 +12912,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9740,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12941,7 +12937,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9741,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12966,7 +12962,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9742,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -12991,7 +12987,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9743,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13016,7 +13012,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9744,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13041,7 +13037,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9745,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13065,7 +13061,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9746,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13089,7 +13085,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9747,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13113,7 +13109,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9748,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13137,7 +13133,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9749,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -13161,7 +13157,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9750,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13185,7 +13181,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9751,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13209,7 +13205,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9752,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13233,7 +13229,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9753,
     "specialty": "HPB",
     "topic": "HPB",
@@ -13257,7 +13253,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9754,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13281,7 +13277,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9755,
     "specialty": "Urology",
     "topic": "Urology",
@@ -13305,7 +13301,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9756,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13329,7 +13325,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9757,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13353,7 +13349,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9758,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13377,7 +13373,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9759,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13401,7 +13397,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9760,
     "specialty": "HPB",
     "topic": "HPB",
@@ -13425,7 +13421,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9761,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13449,7 +13445,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9762,
     "specialty": "HPB",
     "topic": "HPB",
@@ -13473,7 +13469,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9763,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13497,7 +13493,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9764,
     "specialty": "Urology",
     "topic": "Urology",
@@ -13521,7 +13517,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9765,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13545,7 +13541,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9766,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13569,7 +13565,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9767,
     "specialty": "Urology",
     "topic": "Urology",
@@ -13593,7 +13589,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9768,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13617,7 +13613,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9769,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13641,7 +13637,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9770,
     "specialty": "Urology",
     "topic": "Urology",
@@ -13665,7 +13661,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9771,
     "specialty": "Urology",
     "topic": "Urology",
@@ -13689,7 +13685,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9772,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -13713,7 +13709,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9773,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13737,7 +13733,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9774,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13761,7 +13757,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9775,
     "specialty": "Urology",
     "topic": "Urology",
@@ -13785,7 +13781,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9776,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13809,7 +13805,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9777,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13833,7 +13829,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9778,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13857,7 +13853,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9779,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13881,7 +13877,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9780,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13905,7 +13901,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9781,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13929,7 +13925,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9782,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13953,7 +13949,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9783,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -13977,7 +13973,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9784,
     "specialty": "HPB",
     "topic": "HPB",
@@ -14001,7 +13997,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9785,
     "specialty": "HPB",
     "topic": "HPB",
@@ -14025,7 +14021,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9786,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14049,7 +14045,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9787,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14073,7 +14069,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9788,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14097,7 +14093,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9789,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14121,7 +14117,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9790,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14145,7 +14141,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9791,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14169,7 +14165,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9792,
     "specialty": "HPB",
     "topic": "HPB",
@@ -14193,7 +14189,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9793,
     "specialty": "HPB",
     "topic": "HPB",
@@ -14217,7 +14213,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9794,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14241,7 +14237,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9795,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14265,7 +14261,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9796,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14289,7 +14285,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9797,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14313,7 +14309,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9798,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14337,7 +14333,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9799,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14361,7 +14357,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9800,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14385,7 +14381,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9801,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14409,7 +14405,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9802,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14433,7 +14429,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9803,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14457,7 +14453,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9804,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14481,7 +14477,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9805,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14505,7 +14501,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9806,
     "specialty": "HPB",
     "topic": "HPB",
@@ -14529,7 +14525,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9807,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -14553,7 +14549,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9808,
     "specialty": "HPB",
     "topic": "HPB",
@@ -14577,7 +14573,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9809,
     "specialty": "HPB",
     "topic": "HPB",
@@ -14601,7 +14597,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9810,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14625,7 +14621,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9811,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14649,7 +14645,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9812,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14673,7 +14669,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9813,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14697,7 +14693,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9814,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14721,7 +14717,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9815,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14745,7 +14741,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9816,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14769,7 +14765,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9817,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14793,7 +14789,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9818,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14817,7 +14813,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9819,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14841,7 +14837,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9820,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14865,7 +14861,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9821,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14889,7 +14885,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9822,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14913,7 +14909,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9823,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14937,7 +14933,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9824,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14961,7 +14957,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9825,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -14985,7 +14981,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9826,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15009,7 +15005,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9827,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15033,7 +15029,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9828,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15057,7 +15053,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9829,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15081,7 +15077,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9830,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15105,7 +15101,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9831,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15129,7 +15125,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9832,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15153,7 +15149,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9833,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15177,7 +15173,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9834,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15201,7 +15197,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9835,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15225,7 +15221,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9836,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15249,7 +15245,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9837,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15273,7 +15269,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9838,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15297,7 +15293,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9839,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15321,7 +15317,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9840,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15345,7 +15341,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9841,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15369,7 +15365,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9842,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15393,7 +15389,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9843,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15417,7 +15413,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9844,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15441,7 +15437,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9845,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15465,7 +15461,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9846,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15489,7 +15485,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9847,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15513,7 +15509,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9848,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15537,7 +15533,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9849,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15561,7 +15557,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9850,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15585,7 +15581,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9851,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15609,7 +15605,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9852,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15633,7 +15629,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9853,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15657,7 +15653,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9854,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15681,7 +15677,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9855,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15705,7 +15701,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9856,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15729,7 +15725,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9857,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15753,7 +15749,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9858,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15777,7 +15773,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9859,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15801,7 +15797,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9860,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15825,7 +15821,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9861,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15849,7 +15845,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9862,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15873,7 +15869,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9863,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15897,7 +15893,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9864,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15921,7 +15917,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9865,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -15945,7 +15941,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9866,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15969,7 +15965,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9867,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -15993,7 +15989,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9868,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16017,7 +16013,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9869,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16041,7 +16037,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9870,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16065,7 +16061,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9871,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16089,7 +16085,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9872,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16113,7 +16109,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9873,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16137,7 +16133,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9874,
     "specialty": "Urology",
     "topic": "Urology",
@@ -16161,7 +16157,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9875,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16185,7 +16181,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9876,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -16209,7 +16205,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9877,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16233,7 +16229,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9878,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16257,7 +16253,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9879,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16281,7 +16277,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9880,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16305,7 +16301,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9881,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16329,7 +16325,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9882,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16353,7 +16349,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9883,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16377,7 +16373,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9884,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16401,7 +16397,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9885,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16425,7 +16421,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9886,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16449,7 +16445,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9887,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16473,7 +16469,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9888,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16497,7 +16493,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9889,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16521,7 +16517,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9890,
     "specialty": "HPB",
     "topic": "HPB",
@@ -16545,7 +16541,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9891,
     "specialty": "HPB",
     "topic": "HPB",
@@ -16569,7 +16565,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9892,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16593,7 +16589,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9893,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16617,7 +16613,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9894,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16641,7 +16637,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9895,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16665,7 +16661,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9896,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16689,7 +16685,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9897,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16713,7 +16709,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9898,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16737,7 +16733,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9899,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16761,7 +16757,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9900,
     "specialty": "Urology",
     "topic": "Urology",
@@ -16785,7 +16781,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9901,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -16809,7 +16805,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9902,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16833,7 +16829,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9903,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16857,7 +16853,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9904,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16881,7 +16877,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9905,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -16905,7 +16901,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9906,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -16930,7 +16926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9907,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16954,7 +16950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9908,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -16978,7 +16974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9909,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17002,7 +16998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9910,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17026,7 +17022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9911,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17050,7 +17046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9912,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17074,7 +17070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9913,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17098,7 +17094,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9914,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17122,7 +17118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9915,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17146,7 +17142,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9916,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17170,7 +17166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9917,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17194,7 +17190,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9918,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17218,7 +17214,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9919,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -17242,7 +17238,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9920,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -17266,7 +17262,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9921,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17290,7 +17286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9922,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -17314,7 +17310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9923,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -17338,7 +17334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9924,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17362,7 +17358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9925,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17386,7 +17382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9926,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17410,7 +17406,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9927,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17434,7 +17430,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9928,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17458,7 +17454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9929,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17482,7 +17478,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9930,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17506,7 +17502,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9931,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -17530,7 +17526,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9932,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -17554,7 +17550,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9933,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17578,7 +17574,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9934,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17602,7 +17598,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9935,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17626,7 +17622,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9936,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17650,7 +17646,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9937,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17674,7 +17670,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9938,
     "specialty": "Urology",
     "topic": "Urology",
@@ -17698,7 +17694,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9939,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17722,7 +17718,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9940,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17747,7 +17743,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9941,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17772,7 +17768,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9942,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17796,7 +17792,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9943,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17821,7 +17817,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9944,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17846,7 +17842,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9945,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17871,7 +17867,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9946,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17896,7 +17892,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9947,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17921,7 +17917,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9948,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17945,7 +17941,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9949,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17969,7 +17965,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9950,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -17993,7 +17989,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9951,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18017,7 +18013,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9952,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18041,7 +18037,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9953,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18065,7 +18061,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9954,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18089,7 +18085,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9955,
     "specialty": "Urology",
     "topic": "Urology",
@@ -18113,7 +18109,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9956,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18137,7 +18133,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9957,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18161,7 +18157,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9958,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18185,7 +18181,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9959,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18209,7 +18205,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9960,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18233,7 +18229,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9961,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18257,7 +18253,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9962,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18281,7 +18277,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9963,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18305,7 +18301,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9964,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18329,7 +18325,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9965,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18353,7 +18349,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9966,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18377,7 +18373,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9967,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18401,7 +18397,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9968,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18425,7 +18421,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9969,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18449,7 +18445,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9970,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18473,7 +18469,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9971,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18497,7 +18493,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9972,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18521,7 +18517,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9973,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18545,7 +18541,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9974,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18569,7 +18565,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9975,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18593,7 +18589,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9976,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18618,7 +18614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9977,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18643,7 +18639,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9978,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18668,7 +18664,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9979,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18693,7 +18689,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9980,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18718,7 +18714,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9981,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18743,7 +18739,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9982,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18768,7 +18764,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9983,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18793,7 +18789,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9984,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -18818,7 +18814,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9985,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18843,7 +18839,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9986,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18868,7 +18864,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9987,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18893,7 +18889,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9988,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18918,7 +18914,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9989,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18943,7 +18939,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9990,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -18968,7 +18964,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9991,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -18992,7 +18988,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9992,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19016,7 +19012,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9993,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19040,7 +19036,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9994,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19064,7 +19060,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9995,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19088,7 +19084,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9996,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19112,7 +19108,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9997,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19136,7 +19132,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9998,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19160,7 +19156,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 9999,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19184,7 +19180,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10000,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19208,7 +19204,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10001,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19232,7 +19228,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10002,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19256,7 +19252,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10003,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -19280,7 +19276,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10004,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19304,7 +19300,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10005,
     "specialty": "Urology",
     "topic": "Urology",
@@ -19328,7 +19324,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10006,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19352,7 +19348,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10007,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19376,7 +19372,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10008,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19400,7 +19396,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10009,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19424,7 +19420,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10010,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19448,7 +19444,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10011,
     "specialty": "HPB",
     "topic": "HPB",
@@ -19472,7 +19468,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10012,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19496,7 +19492,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10013,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19520,7 +19516,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10014,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19544,7 +19540,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10015,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19568,7 +19564,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10016,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19592,7 +19588,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10017,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19616,7 +19612,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10018,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19640,7 +19636,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10019,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19664,7 +19660,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10020,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19688,7 +19684,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10021,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19712,7 +19708,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10022,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19736,7 +19732,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10023,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19760,7 +19756,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10024,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19784,7 +19780,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10025,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19809,7 +19805,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10026,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19834,7 +19830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10027,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19859,7 +19855,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10028,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19884,7 +19880,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10029,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -19908,7 +19904,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10030,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19932,7 +19928,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10031,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -19956,7 +19952,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10032,
     "specialty": "Urology",
     "topic": "Urology",
@@ -19980,7 +19976,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10033,
     "specialty": "Urology",
     "topic": "Urology",
@@ -20004,7 +20000,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10034,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20028,7 +20024,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10035,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20052,7 +20048,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10036,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20076,7 +20072,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10037,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20100,7 +20096,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10038,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20124,7 +20120,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10039,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20148,7 +20144,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10040,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20172,7 +20168,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10041,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20196,7 +20192,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10042,
     "specialty": "Urology",
     "topic": "Urology",
@@ -20220,7 +20216,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10043,
     "specialty": "Urology",
     "topic": "Urology",
@@ -20244,7 +20240,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10044,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20268,7 +20264,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10045,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20292,7 +20288,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10046,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20316,7 +20312,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10047,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20340,7 +20336,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10048,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20364,7 +20360,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10049,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20388,7 +20384,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10050,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20412,7 +20408,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10051,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -20436,7 +20432,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10052,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20460,7 +20456,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10053,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20484,7 +20480,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10054,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20508,7 +20504,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10055,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20532,7 +20528,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10056,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -20556,7 +20552,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10057,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20580,7 +20576,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10058,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -20604,7 +20600,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10059,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -20628,7 +20624,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10060,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -20652,7 +20648,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10061,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20676,7 +20672,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10062,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20700,7 +20696,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10063,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20724,7 +20720,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10064,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20748,7 +20744,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10065,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20772,7 +20768,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10066,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -20796,7 +20792,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10067,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20820,7 +20816,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10068,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20844,7 +20840,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10069,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20868,7 +20864,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10070,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20892,7 +20888,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10071,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20916,7 +20912,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10072,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20940,7 +20936,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10073,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20964,7 +20960,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10074,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -20988,7 +20984,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10075,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21012,7 +21008,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10076,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21036,7 +21032,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10077,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21060,7 +21056,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10078,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21084,7 +21080,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10079,
     "specialty": "HPB",
     "topic": "HPB",
@@ -21108,7 +21104,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10080,
     "specialty": "Urology",
     "topic": "Urology",
@@ -21132,7 +21128,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10081,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21156,7 +21152,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10082,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21180,7 +21176,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10083,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -21204,7 +21200,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10084,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21228,7 +21224,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10085,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21252,7 +21248,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10086,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21276,7 +21272,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10087,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21300,7 +21296,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10088,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21324,7 +21320,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10089,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21348,7 +21344,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10090,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21372,7 +21368,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10091,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21396,7 +21392,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10092,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21420,7 +21416,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10093,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21444,7 +21440,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10094,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21468,7 +21464,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10095,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21492,7 +21488,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10096,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21516,7 +21512,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10097,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21540,7 +21536,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10098,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21564,7 +21560,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10099,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21588,7 +21584,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10100,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21612,7 +21608,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10101,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21636,7 +21632,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10102,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21660,7 +21656,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10103,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21684,7 +21680,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10104,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21708,7 +21704,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10105,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21732,7 +21728,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10106,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21756,7 +21752,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10107,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21780,7 +21776,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10108,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -21804,7 +21800,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10109,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21828,7 +21824,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10110,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21852,7 +21848,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10111,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21876,7 +21872,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10112,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21900,7 +21896,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10113,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21924,7 +21920,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10114,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21948,7 +21944,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10115,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -21972,7 +21968,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10116,
     "specialty": "Urology",
     "topic": "Urology",
@@ -21996,7 +21992,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10117,
     "specialty": "Urology",
     "topic": "Urology",
@@ -22020,7 +22016,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10118,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22044,7 +22040,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10119,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22068,7 +22064,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10120,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22092,7 +22088,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10121,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22116,7 +22112,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10122,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22140,7 +22136,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10123,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22164,7 +22160,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10124,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22188,7 +22184,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10125,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22212,7 +22208,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10126,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22236,7 +22232,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10127,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22260,7 +22256,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10128,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22284,7 +22280,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10129,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22308,7 +22304,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10130,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22332,7 +22328,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10131,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22356,7 +22352,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10132,
     "specialty": "Urology",
     "topic": "Urology",
@@ -22380,7 +22376,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10133,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22404,7 +22400,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10134,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22428,7 +22424,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10135,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22452,7 +22448,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10136,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22476,7 +22472,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10137,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22500,7 +22496,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10138,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22524,7 +22520,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10139,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22548,7 +22544,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10140,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22572,7 +22568,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10141,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22596,7 +22592,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10142,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22620,7 +22616,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10143,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22644,7 +22640,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10144,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22668,7 +22664,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10145,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22692,7 +22688,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10146,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22716,7 +22712,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10147,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22740,7 +22736,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10148,
     "specialty": "HPB",
     "topic": "HPB",
@@ -22764,7 +22760,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10149,
     "specialty": "HPB",
     "topic": "HPB",
@@ -22788,7 +22784,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10150,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22812,7 +22808,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10151,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22836,7 +22832,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10152,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22860,7 +22856,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10153,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22884,7 +22880,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10154,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22908,7 +22904,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10155,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22932,7 +22928,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10156,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22956,7 +22952,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10157,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -22980,7 +22976,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10158,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23004,7 +23000,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10159,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23028,7 +23024,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10160,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23052,7 +23048,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10161,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23076,7 +23072,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10162,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23100,7 +23096,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10163,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23124,7 +23120,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10164,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23148,7 +23144,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10165,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23172,7 +23168,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10166,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23196,7 +23192,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10167,
     "specialty": "Urology",
     "topic": "Urology",
@@ -23220,7 +23216,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10168,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23244,7 +23240,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10169,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23268,7 +23264,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10170,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23292,7 +23288,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10171,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23316,7 +23312,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10172,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23340,7 +23336,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10173,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23364,7 +23360,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10174,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23388,7 +23384,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10175,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23412,7 +23408,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10176,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23436,7 +23432,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10177,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23460,7 +23456,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10178,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23484,7 +23480,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10179,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23508,7 +23504,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10180,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23532,7 +23528,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10181,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -23556,7 +23552,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10182,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23580,7 +23576,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10183,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23604,7 +23600,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10184,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23628,7 +23624,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10185,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23652,7 +23648,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10186,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23676,7 +23672,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10187,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23700,7 +23696,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10188,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23724,7 +23720,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10189,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23748,7 +23744,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10190,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23772,7 +23768,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10191,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23796,7 +23792,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10192,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23820,7 +23816,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10193,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23844,7 +23840,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10194,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23868,7 +23864,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10195,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -23891,7 +23887,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10196,
     "specialty": "Urology",
     "topic": "Urology",
@@ -23914,7 +23910,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10197,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -23938,7 +23934,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10198,
     "specialty": "HPB",
     "topic": "HPB",
@@ -23962,7 +23958,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10199,
     "specialty": "HPB",
     "topic": "HPB",
@@ -23986,7 +23982,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10200,
     "specialty": "Urology",
     "topic": "Urology",
@@ -24010,7 +24006,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10201,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24034,7 +24030,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10202,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24058,7 +24054,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10203,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24082,7 +24078,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10204,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24106,7 +24102,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10205,
     "specialty": "Urology",
     "topic": "Urology",
@@ -24130,7 +24126,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10206,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24154,7 +24150,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10207,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24178,7 +24174,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10208,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24202,7 +24198,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10209,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24225,7 +24221,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10210,
     "specialty": "Urology",
     "topic": "Urology",
@@ -24249,7 +24245,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10211,
     "specialty": "Urology",
     "topic": "Urology",
@@ -24273,7 +24269,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10212,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24298,7 +24294,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10213,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24322,7 +24318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10214,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24346,7 +24342,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10215,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24370,7 +24366,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10216,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24394,7 +24390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10217,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24418,7 +24414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10218,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24442,7 +24438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10219,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24466,7 +24462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10220,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24489,7 +24485,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10221,
     "specialty": "Urology",
     "topic": "Urology",
@@ -24512,7 +24508,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10222,
     "specialty": "Urology",
     "topic": "Urology",
@@ -24536,7 +24532,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10223,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24560,7 +24556,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10224,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24584,7 +24580,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10225,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -24608,7 +24604,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10226,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24632,7 +24628,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10227,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24656,7 +24652,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10228,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -24680,7 +24676,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10229,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24704,7 +24700,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10230,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24728,7 +24724,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10231,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -24752,7 +24748,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10232,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -24776,7 +24772,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10233,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -24800,7 +24796,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10234,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -24824,7 +24820,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10235,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24848,7 +24844,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10236,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24872,7 +24868,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10237,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24896,7 +24892,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10238,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24920,7 +24916,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10239,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -24944,7 +24940,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10240,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24968,7 +24964,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10241,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -24992,7 +24988,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10242,
     "specialty": "Urology",
     "topic": "Urology",
@@ -25016,7 +25012,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10243,
     "specialty": "Urology",
     "topic": "Urology",
@@ -25040,7 +25036,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10244,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25064,7 +25060,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10245,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25088,7 +25084,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10246,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25112,7 +25108,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10247,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25136,7 +25132,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10248,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -25160,7 +25156,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10249,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25184,7 +25180,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10250,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25208,7 +25204,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10251,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25232,7 +25228,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10252,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25256,7 +25252,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10253,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25280,7 +25276,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10254,
     "specialty": "Urology",
     "topic": "Urology",
@@ -25304,7 +25300,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10255,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -25328,7 +25324,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10256,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25352,7 +25348,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10257,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25376,7 +25372,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10258,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25400,7 +25396,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10259,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25424,7 +25420,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10260,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25448,7 +25444,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10261,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25472,7 +25468,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10262,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25496,7 +25492,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10263,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -25520,7 +25516,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10264,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25544,7 +25540,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10265,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25568,7 +25564,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10266,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25592,7 +25588,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10267,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25616,7 +25612,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10268,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25640,7 +25636,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10269,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25664,7 +25660,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10270,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25688,7 +25684,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10271,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -25712,7 +25708,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10272,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25736,7 +25732,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10273,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25760,7 +25756,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10274,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -25784,7 +25780,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10275,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -25808,7 +25804,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10276,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -25832,7 +25828,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10277,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -25856,7 +25852,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10278,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -25880,7 +25876,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10279,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25904,7 +25900,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10280,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -25929,7 +25925,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10281,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -25953,7 +25949,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10282,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -25977,7 +25973,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10283,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26001,7 +25997,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10284,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -26025,7 +26021,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10285,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26049,7 +26045,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10286,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26073,7 +26069,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10287,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26097,7 +26093,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10288,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26121,7 +26117,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10289,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26145,7 +26141,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10290,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26169,7 +26165,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10291,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26193,7 +26189,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10292,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -26217,7 +26213,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10293,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26241,7 +26237,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10294,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26265,7 +26261,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10295,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -26288,7 +26284,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10296,
     "specialty": "Urology",
     "topic": "Urology",
@@ -26312,7 +26308,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10297,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26336,7 +26332,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10298,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26360,7 +26356,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10299,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26384,7 +26380,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10300,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26408,7 +26404,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10301,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26432,7 +26428,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10302,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26455,7 +26451,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10303,
     "specialty": "Urology",
     "topic": "Urology",
@@ -26479,7 +26475,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10304,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26503,7 +26499,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10305,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26527,7 +26523,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10306,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26551,7 +26547,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10307,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26575,7 +26571,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10308,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26599,7 +26595,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10309,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26623,7 +26619,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10310,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26647,7 +26643,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10311,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26671,7 +26667,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10312,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26695,7 +26691,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10313,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26719,7 +26715,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10314,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26743,7 +26739,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10315,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26767,7 +26763,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10316,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26791,7 +26787,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10317,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26815,7 +26811,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10318,
     "specialty": "HPB",
     "topic": "HPB",
@@ -26839,7 +26835,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10319,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -26863,7 +26859,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10320,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -26887,7 +26883,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10321,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26911,7 +26907,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10322,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26935,7 +26931,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10323,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26959,7 +26955,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10324,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -26983,7 +26979,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10325,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27007,7 +27003,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10326,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27031,7 +27027,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10327,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27055,7 +27051,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10328,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27079,7 +27075,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10329,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27103,7 +27099,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10330,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27127,7 +27123,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10331,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -27151,7 +27147,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10332,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27176,7 +27172,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10333,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27201,7 +27197,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10334,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27224,7 +27220,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10335,
     "specialty": "Urology",
     "topic": "Urology",
@@ -27247,7 +27243,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10336,
     "specialty": "Urology",
     "topic": "Urology",
@@ -27272,7 +27268,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10337,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27297,7 +27293,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10338,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27322,7 +27318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10339,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27346,7 +27342,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10340,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27370,7 +27366,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10341,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27394,7 +27390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10342,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27418,7 +27414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10343,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27442,7 +27438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10344,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27466,7 +27462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10345,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27490,7 +27486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10346,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27514,7 +27510,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10347,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27538,7 +27534,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10348,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27562,7 +27558,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10349,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27586,7 +27582,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10350,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27610,7 +27606,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10351,
     "specialty": "Urology",
     "topic": "Urology",
@@ -27634,7 +27630,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10352,
     "specialty": "Urology",
     "topic": "Urology",
@@ -27658,7 +27654,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10353,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27682,7 +27678,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10354,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27706,7 +27702,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10355,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27730,7 +27726,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10356,
     "specialty": "HPB",
     "topic": "HPB",
@@ -27754,7 +27750,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10357,
     "specialty": "HPB",
     "topic": "HPB",
@@ -27778,7 +27774,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10358,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27802,7 +27798,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10359,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27826,7 +27822,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10360,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27850,7 +27846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10361,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27874,7 +27870,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10362,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27898,7 +27894,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10363,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27922,7 +27918,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10364,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27946,7 +27942,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10365,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27970,7 +27966,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10366,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -27994,7 +27990,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10367,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28018,7 +28014,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10368,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28042,7 +28038,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10369,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28066,7 +28062,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10370,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28090,7 +28086,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10371,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28114,7 +28110,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10372,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28138,7 +28134,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10373,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28162,7 +28158,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10374,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28186,7 +28182,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10375,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28210,7 +28206,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10376,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28234,7 +28230,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10377,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28258,7 +28254,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10378,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28282,7 +28278,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10379,
     "specialty": "Urology",
     "topic": "Urology",
@@ -28306,7 +28302,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10380,
     "specialty": "HPB",
     "topic": "HPB",
@@ -28330,7 +28326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10381,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -28354,7 +28350,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10382,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28378,7 +28374,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10383,
     "specialty": "HPB",
     "topic": "HPB",
@@ -28402,7 +28398,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10384,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28426,7 +28422,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10385,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -28450,7 +28446,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10386,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28474,7 +28470,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10387,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28498,7 +28494,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10388,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28522,7 +28518,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10389,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28546,7 +28542,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10390,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28570,7 +28566,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10391,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28594,7 +28590,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10392,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28618,7 +28614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10393,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28642,7 +28638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10394,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28666,7 +28662,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10395,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28690,7 +28686,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10396,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28714,7 +28710,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10397,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28738,7 +28734,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10398,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28762,7 +28758,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10399,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28786,7 +28782,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10400,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28810,7 +28806,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10401,
     "specialty": "HPB",
     "topic": "HPB",
@@ -28834,7 +28830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10402,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28858,7 +28854,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10403,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28882,7 +28878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10404,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -28906,7 +28902,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10405,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -28930,7 +28926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10406,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28954,7 +28950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10407,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -28978,7 +28974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10408,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29002,7 +28998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10409,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29026,7 +29022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10410,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29050,7 +29046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10411,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29074,7 +29070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10412,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29098,7 +29094,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10413,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29122,7 +29118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10414,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29146,7 +29142,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10415,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29170,7 +29166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10416,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29194,7 +29190,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10417,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29218,7 +29214,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10418,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29242,7 +29238,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10419,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29266,7 +29262,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10420,
     "specialty": "HPB",
     "topic": "HPB",
@@ -29290,7 +29286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10421,
     "specialty": "HPB",
     "topic": "HPB",
@@ -29314,7 +29310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10422,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29338,7 +29334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10423,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29362,7 +29358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10424,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29386,7 +29382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10425,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29410,7 +29406,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10426,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29434,7 +29430,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10427,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29458,7 +29454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10428,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29482,7 +29478,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10429,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29506,7 +29502,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10430,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29530,7 +29526,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10431,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -29554,7 +29550,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10432,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29578,7 +29574,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10433,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29602,7 +29598,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10434,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29626,7 +29622,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10435,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29650,7 +29646,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10436,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29674,7 +29670,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10437,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29698,7 +29694,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10438,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29722,7 +29718,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10439,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29746,7 +29742,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10440,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29770,7 +29766,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10441,
     "specialty": "HPB",
     "topic": "HPB",
@@ -29794,7 +29790,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10442,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29818,7 +29814,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10443,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29842,7 +29838,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10444,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29866,7 +29862,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10445,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29890,7 +29886,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10446,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29914,7 +29910,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10447,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29938,7 +29934,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10448,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29962,7 +29958,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10449,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -29986,7 +29982,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10450,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30010,7 +30006,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10451,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -30034,7 +30030,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10452,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -30058,7 +30054,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10453,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30082,7 +30078,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10454,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -30106,7 +30102,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10455,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30130,7 +30126,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10456,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30154,7 +30150,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10457,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30178,7 +30174,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10458,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30202,7 +30198,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10459,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30226,7 +30222,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10460,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30250,7 +30246,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10461,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30274,7 +30270,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10462,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30298,7 +30294,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10463,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30322,7 +30318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10464,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30346,7 +30342,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10465,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30370,7 +30366,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10466,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30394,7 +30390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10467,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30418,7 +30414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10468,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30442,7 +30438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10469,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30466,7 +30462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10470,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30490,7 +30486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10471,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30514,7 +30510,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10472,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30538,7 +30534,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10473,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30562,7 +30558,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10474,
     "specialty": "Urology",
     "topic": "Urology",
@@ -30586,7 +30582,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10475,
     "specialty": "HPB",
     "topic": "HPB",
@@ -30610,7 +30606,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10476,
     "specialty": "HPB",
     "topic": "HPB",
@@ -30634,7 +30630,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10477,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30658,7 +30654,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10478,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30682,7 +30678,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10479,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30706,7 +30702,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10480,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30730,7 +30726,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10481,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30754,7 +30750,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10482,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30778,7 +30774,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10483,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30802,7 +30798,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10484,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30826,7 +30822,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10485,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30850,7 +30846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10486,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30874,7 +30870,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10487,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30898,7 +30894,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10488,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30922,7 +30918,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10489,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30946,7 +30942,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10490,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -30970,7 +30966,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10491,
     "specialty": "Urology",
     "topic": "Urology",
@@ -30994,7 +30990,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10492,
     "specialty": "Urology",
     "topic": "Urology",
@@ -31018,7 +31014,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10493,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31042,7 +31038,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10494,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31066,7 +31062,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10495,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31090,7 +31086,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10496,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31114,7 +31110,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10497,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31138,7 +31134,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10498,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31162,7 +31158,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10499,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31186,7 +31182,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10501,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31210,7 +31206,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10502,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31234,7 +31230,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10503,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31258,7 +31254,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10504,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31282,7 +31278,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10505,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31306,7 +31302,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10506,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31330,7 +31326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10507,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31354,7 +31350,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10508,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31378,7 +31374,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10509,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31402,7 +31398,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10510,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31426,7 +31422,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10511,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31450,7 +31446,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10512,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31474,7 +31470,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10513,
     "specialty": "HPB",
     "topic": "HPB",
@@ -31498,7 +31494,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10514,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31522,7 +31518,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10515,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31546,7 +31542,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10516,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31570,7 +31566,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10517,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31594,7 +31590,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10518,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -31618,7 +31614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10519,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31642,7 +31638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10520,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31666,7 +31662,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10521,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31690,7 +31686,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10522,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31714,7 +31710,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10523,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31738,7 +31734,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10524,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31762,7 +31758,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10525,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31786,7 +31782,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10526,
     "specialty": "HPB",
     "topic": "HPB",
@@ -31810,7 +31806,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10527,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -31834,7 +31830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10528,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31858,7 +31854,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10529,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31882,7 +31878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10530,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31906,7 +31902,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10531,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31930,7 +31926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10532,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31954,7 +31950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10533,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -31978,7 +31974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10534,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32002,7 +31998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10535,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32026,7 +32022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10536,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -32050,7 +32046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10537,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32074,7 +32070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10538,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32098,7 +32094,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10539,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32122,7 +32118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10540,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32146,7 +32142,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10541,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32170,7 +32166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10542,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32194,7 +32190,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10543,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32218,7 +32214,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10544,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32242,7 +32238,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10545,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32266,7 +32262,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10546,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32290,7 +32286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10547,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32314,7 +32310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10548,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32338,7 +32334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10549,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32362,7 +32358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10550,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32386,7 +32382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10551,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32410,7 +32406,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10552,
     "specialty": "HPB",
     "topic": "HPB",
@@ -32434,7 +32430,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10553,
     "specialty": "HPB",
     "topic": "HPB",
@@ -32458,7 +32454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10554,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32482,7 +32478,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10555,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32506,7 +32502,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10556,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32530,7 +32526,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10557,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32554,7 +32550,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10558,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32578,7 +32574,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10559,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32602,7 +32598,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10560,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32626,7 +32622,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10561,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32650,7 +32646,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10562,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32674,7 +32670,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10563,
     "specialty": "HPB",
     "topic": "HPB",
@@ -32698,7 +32694,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10564,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32722,7 +32718,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10565,
     "specialty": "HPB",
     "topic": "HPB",
@@ -32746,7 +32742,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10566,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32770,7 +32766,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10567,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32794,7 +32790,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10568,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32818,7 +32814,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10569,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32842,7 +32838,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10570,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32866,7 +32862,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10571,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32890,7 +32886,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10572,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -32914,7 +32910,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10573,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -32938,7 +32934,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10574,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -32962,7 +32958,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10575,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -32986,7 +32982,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10576,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33010,7 +33006,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10577,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33034,7 +33030,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10578,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33058,7 +33054,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10579,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33082,7 +33078,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10580,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33106,7 +33102,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10581,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -33130,7 +33126,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10582,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33154,7 +33150,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10583,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33178,7 +33174,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10584,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33202,7 +33198,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10585,
     "specialty": "Neurosurgery",
     "topic": "Neurosurgery",
@@ -33226,7 +33222,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10586,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33250,7 +33246,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10587,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -33274,7 +33270,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10588,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33298,7 +33294,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10589,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33322,7 +33318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10590,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33346,7 +33342,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10591,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33370,7 +33366,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10592,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33394,7 +33390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10593,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33418,7 +33414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10594,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -33442,7 +33438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10595,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33466,7 +33462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10596,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33490,7 +33486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10597,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33514,7 +33510,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10598,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33538,7 +33534,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10599,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33562,7 +33558,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10600,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33586,7 +33582,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10601,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -33610,7 +33606,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10602,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33634,7 +33630,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10603,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33658,7 +33654,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10604,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33682,7 +33678,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10605,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33706,7 +33702,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10606,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33730,7 +33726,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10607,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33754,7 +33750,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10608,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33778,7 +33774,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10609,
     "specialty": "HPB",
     "topic": "HPB",
@@ -33802,7 +33798,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10610,
     "specialty": "Urology",
     "topic": "Urology",
@@ -33826,7 +33822,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10611,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33850,7 +33846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10612,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33874,7 +33870,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10613,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33898,7 +33894,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10614,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -33922,7 +33918,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10615,
     "specialty": "HPB",
     "topic": "HPB",
@@ -33946,7 +33942,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10616,
     "specialty": "HPB",
     "topic": "HPB",
@@ -33970,7 +33966,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10617,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -33994,7 +33990,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10618,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34018,7 +34014,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10619,
     "specialty": "Urology",
     "topic": "Urology",
@@ -34042,7 +34038,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10620,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34066,7 +34062,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10621,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34090,7 +34086,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10622,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34114,7 +34110,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10623,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34138,7 +34134,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10624,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34162,7 +34158,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10625,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34186,7 +34182,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10626,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34210,7 +34206,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10627,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34234,7 +34230,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10628,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34258,7 +34254,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10629,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34282,7 +34278,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10630,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34306,7 +34302,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10631,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34330,7 +34326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10632,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34354,7 +34350,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10633,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34378,7 +34374,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10634,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34402,7 +34398,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10635,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34426,7 +34422,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10636,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34450,7 +34446,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10637,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34474,7 +34470,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10638,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34498,7 +34494,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10639,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34522,7 +34518,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10640,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34546,7 +34542,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10641,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34570,7 +34566,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10642,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34594,7 +34590,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10643,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34618,7 +34614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10644,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34642,7 +34638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10645,
     "specialty": "Urology",
     "topic": "Urology",
@@ -34666,7 +34662,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10646,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -34690,7 +34686,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10647,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34714,7 +34710,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10648,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34738,7 +34734,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10649,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34762,7 +34758,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10650,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34786,7 +34782,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10651,
     "specialty": "HPB",
     "topic": "HPB",
@@ -34810,7 +34806,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10652,
     "specialty": "HPB",
     "topic": "HPB",
@@ -34834,7 +34830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10653,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34858,7 +34854,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10654,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34882,7 +34878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10655,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34906,7 +34902,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10656,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -34930,7 +34926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10657,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -34954,7 +34950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10658,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -34978,7 +34974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10659,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -35002,7 +34998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10660,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35026,7 +35022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10661,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35050,7 +35046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10662,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35074,7 +35070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10663,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35098,7 +35094,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10664,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35122,7 +35118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10665,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35146,7 +35142,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10666,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35170,7 +35166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10667,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35194,7 +35190,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10668,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35218,7 +35214,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10669,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35242,7 +35238,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10670,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35266,7 +35262,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10671,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35290,7 +35286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10672,
     "specialty": "HPB",
     "topic": "HPB",
@@ -35314,7 +35310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10673,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35338,7 +35334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10674,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35362,7 +35358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10675,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35386,7 +35382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10676,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35410,7 +35406,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10677,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35434,7 +35430,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10678,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35458,7 +35454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10679,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35482,7 +35478,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10680,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35506,7 +35502,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10681,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35530,7 +35526,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10682,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35554,7 +35550,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10683,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35578,7 +35574,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10684,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35602,7 +35598,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10685,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35626,7 +35622,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10686,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35650,7 +35646,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10687,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35674,7 +35670,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10688,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35698,7 +35694,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10689,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35722,7 +35718,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10690,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35746,7 +35742,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10691,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35770,7 +35766,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10692,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35794,7 +35790,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10693,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35818,7 +35814,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10694,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35842,7 +35838,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10695,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35866,7 +35862,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10696,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35890,7 +35886,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10697,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35914,7 +35910,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10698,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35938,7 +35934,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10699,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35962,7 +35958,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10700,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -35986,7 +35982,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10701,
     "specialty": "HPB",
     "topic": "HPB",
@@ -36010,7 +36006,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10702,
     "specialty": "HPB",
     "topic": "HPB",
@@ -36034,7 +36030,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10703,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36058,7 +36054,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10704,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36082,7 +36078,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10705,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36106,7 +36102,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10706,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36130,7 +36126,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10707,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36154,7 +36150,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10708,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36178,7 +36174,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10709,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36202,7 +36198,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10710,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36226,7 +36222,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10711,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36250,7 +36246,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10712,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36274,7 +36270,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10713,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36298,7 +36294,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10714,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36322,7 +36318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10715,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36346,7 +36342,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10716,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36370,7 +36366,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10717,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36394,7 +36390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10718,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36418,7 +36414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10719,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36442,7 +36438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10720,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36466,7 +36462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10721,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36490,7 +36486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10722,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36514,7 +36510,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10723,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -36538,7 +36534,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10724,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -36562,7 +36558,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10725,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36586,7 +36582,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10726,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36610,7 +36606,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10727,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36634,7 +36630,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10728,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36658,7 +36654,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10729,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36682,7 +36678,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10730,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36706,7 +36702,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10731,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36730,7 +36726,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10732,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -36754,7 +36750,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10733,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36778,7 +36774,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10734,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36802,7 +36798,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10735,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36826,7 +36822,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10736,
     "specialty": "HPB",
     "topic": "HPB",
@@ -36850,7 +36846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10737,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36874,7 +36870,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10738,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36898,7 +36894,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10739,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36922,7 +36918,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10740,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36946,7 +36942,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10741,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36970,7 +36966,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10742,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -36994,7 +36990,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10743,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37018,7 +37014,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10744,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37042,7 +37038,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10745,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37066,7 +37062,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10746,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37090,7 +37086,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10747,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37114,7 +37110,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10748,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37138,7 +37134,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10749,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37162,7 +37158,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10750,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37186,7 +37182,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10751,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37210,7 +37206,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10752,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37234,7 +37230,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10753,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37258,7 +37254,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10754,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37282,7 +37278,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10755,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37306,7 +37302,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10756,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37330,7 +37326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10757,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37354,7 +37350,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10758,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37378,7 +37374,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10759,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37402,7 +37398,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10760,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37426,7 +37422,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10761,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37450,7 +37446,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10762,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37474,7 +37470,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10763,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37498,7 +37494,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10764,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37522,7 +37518,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10765,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37546,7 +37542,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10766,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37570,7 +37566,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10767,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37594,7 +37590,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10768,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37618,7 +37614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10769,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37642,7 +37638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10770,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37666,7 +37662,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10771,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37690,7 +37686,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10772,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37714,7 +37710,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10773,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37738,7 +37734,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10774,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37762,7 +37758,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10775,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37786,7 +37782,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10776,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37810,7 +37806,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10777,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37834,7 +37830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10778,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37858,7 +37854,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10779,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37882,7 +37878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10780,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37906,7 +37902,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10781,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37930,7 +37926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10782,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37954,7 +37950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10783,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -37978,7 +37974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10784,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38002,7 +37998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10785,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38026,7 +38022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10786,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -38050,7 +38046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10787,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -38074,7 +38070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10788,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -38098,7 +38094,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10789,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38122,7 +38118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10790,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38146,7 +38142,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10791,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38170,7 +38166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10792,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38194,7 +38190,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10793,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38218,7 +38214,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10794,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38242,7 +38238,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10795,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38266,7 +38262,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10796,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38290,7 +38286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10797,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38314,7 +38310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10798,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38338,7 +38334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10799,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38362,7 +38358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10800,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38386,7 +38382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10801,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38410,7 +38406,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10802,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38434,7 +38430,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10803,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38458,7 +38454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10804,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38482,7 +38478,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10805,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38506,7 +38502,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10806,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38530,7 +38526,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10807,
     "specialty": "Urology",
     "topic": "Urology",
@@ -38554,7 +38550,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10808,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38578,7 +38574,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10809,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38602,7 +38598,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10810,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38626,7 +38622,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10811,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38650,7 +38646,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10812,
     "specialty": "Urology",
     "topic": "Urology",
@@ -38674,7 +38670,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10813,
     "specialty": "Urology",
     "topic": "Urology",
@@ -38698,7 +38694,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10814,
     "specialty": "HPB",
     "topic": "HPB",
@@ -38722,7 +38718,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10815,
     "specialty": "HPB",
     "topic": "HPB",
@@ -38746,7 +38742,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10816,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38770,7 +38766,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10817,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38794,7 +38790,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10818,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38818,7 +38814,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10819,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38842,7 +38838,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10820,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38866,7 +38862,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10821,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38890,7 +38886,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10822,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38914,7 +38910,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10823,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38938,7 +38934,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10824,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38962,7 +38958,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10825,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -38986,7 +38982,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10826,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39010,7 +39006,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10827,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39034,7 +39030,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10828,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39058,7 +39054,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10829,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -39082,7 +39078,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10830,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39106,7 +39102,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10831,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39130,7 +39126,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10832,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39154,7 +39150,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10833,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39178,7 +39174,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10834,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39202,7 +39198,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10836,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39226,7 +39222,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10837,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39250,7 +39246,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10838,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39274,7 +39270,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10839,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39298,7 +39294,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10840,
     "specialty": "HPB",
     "topic": "HPB",
@@ -39322,7 +39318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10841,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39346,7 +39342,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10842,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39370,7 +39366,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10843,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39394,7 +39390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10844,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39418,7 +39414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10845,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39442,7 +39438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10846,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39466,7 +39462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10847,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39490,7 +39486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10848,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -39514,7 +39510,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10849,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -39538,7 +39534,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10850,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39562,7 +39558,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10851,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39586,7 +39582,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10852,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39610,7 +39606,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10853,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39634,7 +39630,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10854,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39658,7 +39654,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10855,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39682,7 +39678,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10856,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39706,7 +39702,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10857,
     "specialty": "HPB",
     "topic": "HPB",
@@ -39730,7 +39726,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10858,
     "specialty": "HPB",
     "topic": "HPB",
@@ -39754,7 +39750,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10859,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39778,7 +39774,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10860,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39802,7 +39798,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10861,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39826,7 +39822,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10862,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39850,7 +39846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10863,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39874,7 +39870,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10864,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39898,7 +39894,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10865,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39922,7 +39918,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10866,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39946,7 +39942,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10867,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39970,7 +39966,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10868,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -39994,7 +39990,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10869,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40018,7 +40014,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10870,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40042,7 +40038,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10871,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40066,7 +40062,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10872,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40090,7 +40086,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10873,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40114,7 +40110,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10874,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40138,7 +40134,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10875,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -40162,7 +40158,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10876,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -40186,7 +40182,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10877,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -40210,7 +40206,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10878,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40234,7 +40230,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10879,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40258,7 +40254,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10880,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40282,7 +40278,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10881,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40306,7 +40302,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10882,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -40330,7 +40326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10883,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -40354,7 +40350,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10884,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40378,7 +40374,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10885,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40402,7 +40398,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10886,
     "specialty": "HPB",
     "topic": "HPB",
@@ -40426,7 +40422,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10887,
     "specialty": "HPB",
     "topic": "HPB",
@@ -40450,7 +40446,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10888,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40474,7 +40470,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10889,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40498,7 +40494,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10890,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40522,7 +40518,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10891,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40546,7 +40542,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10892,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40570,7 +40566,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10893,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40594,7 +40590,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10894,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40618,7 +40614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10895,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40642,7 +40638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10896,
     "specialty": "HPB",
     "topic": "HPB",
@@ -40666,7 +40662,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10897,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -40690,7 +40686,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10898,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -40714,7 +40710,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10899,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40738,7 +40734,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10900,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40762,7 +40758,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10901,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40786,7 +40782,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10902,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40810,7 +40806,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10903,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40834,7 +40830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10904,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40858,7 +40854,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10905,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40882,7 +40878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10906,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40906,7 +40902,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10907,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40930,7 +40926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10908,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40954,7 +40950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10909,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -40978,7 +40974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10910,
     "specialty": "HPB",
     "topic": "HPB",
@@ -41002,7 +40998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10911,
     "specialty": "HPB",
     "topic": "HPB",
@@ -41026,7 +41022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10912,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41050,7 +41046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10913,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41074,7 +41070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10914,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41098,7 +41094,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10915,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41122,7 +41118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10916,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41146,7 +41142,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10917,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41170,7 +41166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10918,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -41194,7 +41190,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10919,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41218,7 +41214,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10920,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41242,7 +41238,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10921,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41266,7 +41262,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10922,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41290,7 +41286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10923,
     "specialty": "HPB",
     "topic": "HPB",
@@ -41314,7 +41310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10924,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41338,7 +41334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10925,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41362,7 +41358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10926,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41386,7 +41382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10927,
     "specialty": "Urology",
     "topic": "Urology",
@@ -41410,7 +41406,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10928,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41434,7 +41430,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10929,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41458,7 +41454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10930,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41482,7 +41478,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10931,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41506,7 +41502,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10932,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41530,7 +41526,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10933,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41554,7 +41550,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10934,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41578,7 +41574,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10935,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41602,7 +41598,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10936,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -41626,7 +41622,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10937,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41650,7 +41646,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10938,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41674,7 +41670,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10939,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41698,7 +41694,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10940,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41722,7 +41718,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10941,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41746,7 +41742,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10942,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41770,7 +41766,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10943,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41794,7 +41790,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10944,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41818,7 +41814,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10945,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41842,7 +41838,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10946,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41866,7 +41862,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10947,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -41890,7 +41886,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10948,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -41914,7 +41910,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10949,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -41938,7 +41934,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10950,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41962,7 +41958,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10951,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -41986,7 +41982,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10952,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42010,7 +42006,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10953,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42034,7 +42030,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10954,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42058,7 +42054,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10955,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42082,7 +42078,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10956,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42106,7 +42102,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10957,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42130,7 +42126,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10958,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42154,7 +42150,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10959,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42178,7 +42174,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10960,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42202,7 +42198,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10961,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42226,7 +42222,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10962,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42250,7 +42246,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10963,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42274,7 +42270,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10964,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42298,7 +42294,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10965,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42322,7 +42318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10966,
     "specialty": "Urology",
     "topic": "Urology",
@@ -42346,7 +42342,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10967,
     "specialty": "Urology",
     "topic": "Urology",
@@ -42370,7 +42366,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10968,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42394,7 +42390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10969,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42418,7 +42414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10970,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42442,7 +42438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10971,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42466,7 +42462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10972,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42490,7 +42486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10973,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42514,7 +42510,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10974,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42538,7 +42534,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10975,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42562,7 +42558,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10976,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42586,7 +42582,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10977,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42610,7 +42606,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10978,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42634,7 +42630,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10979,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42658,7 +42654,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10980,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42682,7 +42678,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10981,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42706,7 +42702,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10982,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42730,7 +42726,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10983,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42754,7 +42750,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10984,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42778,7 +42774,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10985,
     "specialty": "HPB",
     "topic": "HPB",
@@ -42802,7 +42798,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10986,
     "specialty": "HPB",
     "topic": "HPB",
@@ -42826,7 +42822,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10987,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42850,7 +42846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10988,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42874,7 +42870,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10989,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42898,7 +42894,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10990,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42922,7 +42918,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10991,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42946,7 +42942,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10992,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -42970,7 +42966,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10993,
     "specialty": "HPB",
     "topic": "HPB",
@@ -42994,7 +42990,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10994,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43018,7 +43014,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10995,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43042,7 +43038,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10996,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43066,7 +43062,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10997,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43090,7 +43086,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10998,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43114,7 +43110,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 10999,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43138,7 +43134,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11000,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43162,7 +43158,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11001,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43186,7 +43182,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11002,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43210,7 +43206,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11003,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43234,7 +43230,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11004,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43258,7 +43254,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11005,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43282,7 +43278,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11006,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43306,7 +43302,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11007,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43330,7 +43326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11008,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43354,7 +43350,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11009,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -43378,7 +43374,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11010,
     "specialty": "HPB",
     "topic": "HPB",
@@ -43402,7 +43398,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11011,
     "specialty": "HPB",
     "topic": "HPB",
@@ -43426,7 +43422,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11012,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43450,7 +43446,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11013,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -43474,7 +43470,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11014,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43498,7 +43494,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11015,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43522,7 +43518,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11016,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43546,7 +43542,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11017,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43570,7 +43566,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11018,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43594,7 +43590,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11019,
     "specialty": "HPB",
     "topic": "HPB",
@@ -43618,7 +43614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11020,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43642,7 +43638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11021,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43666,7 +43662,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11022,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43690,7 +43686,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11023,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43714,7 +43710,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11024,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43738,7 +43734,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11025,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43762,7 +43758,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11026,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43786,7 +43782,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11027,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43810,7 +43806,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11028,
     "specialty": "Urology",
     "topic": "Urology",
@@ -43834,7 +43830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11029,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43858,7 +43854,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11030,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43882,7 +43878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11031,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43906,7 +43902,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11032,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43930,7 +43926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11033,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43954,7 +43950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11034,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -43978,7 +43974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11035,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44002,7 +43998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11036,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44026,7 +44022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11037,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44050,7 +44046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11038,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44074,7 +44070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11039,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44098,7 +44094,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11040,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44122,7 +44118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11041,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44146,7 +44142,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11042,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44170,7 +44166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11043,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44194,7 +44190,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11044,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44218,7 +44214,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11045,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44242,7 +44238,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11046,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44266,7 +44262,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11047,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44290,7 +44286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11048,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44314,7 +44310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11049,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44338,7 +44334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11050,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44362,7 +44358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11051,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44386,7 +44382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11052,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44410,7 +44406,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11053,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44434,7 +44430,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11054,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44458,7 +44454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11055,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44482,7 +44478,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11056,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44506,7 +44502,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11057,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44530,7 +44526,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11058,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44554,7 +44550,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11059,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44578,7 +44574,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11060,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44602,7 +44598,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11061,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44626,7 +44622,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11062,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44650,7 +44646,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11063,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -44674,7 +44670,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11064,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44698,7 +44694,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11065,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44722,7 +44718,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11066,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44746,7 +44742,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11067,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44770,7 +44766,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11068,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44794,7 +44790,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11069,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -44818,7 +44814,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11070,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -44842,7 +44838,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11071,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44866,7 +44862,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11072,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44890,7 +44886,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11073,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44914,7 +44910,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11074,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -44938,7 +44934,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11075,
     "specialty": "HPB",
     "topic": "HPB",
@@ -44962,7 +44958,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11076,
     "specialty": "HPB",
     "topic": "HPB",
@@ -44986,7 +44982,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11077,
     "specialty": "HPB",
     "topic": "HPB",
@@ -45010,7 +45006,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11078,
     "specialty": "HPB",
     "topic": "HPB",
@@ -45034,7 +45030,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11079,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45058,7 +45054,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11080,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45082,7 +45078,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11081,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45106,7 +45102,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11082,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -45130,7 +45126,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11083,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45154,7 +45150,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11084,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45178,7 +45174,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11085,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45202,7 +45198,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11086,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45226,7 +45222,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11087,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45250,7 +45246,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11088,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45274,7 +45270,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11089,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45298,7 +45294,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11090,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -45322,7 +45318,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11091,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45346,7 +45342,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11092,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45370,7 +45366,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11093,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45394,7 +45390,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11094,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45418,7 +45414,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11095,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45442,7 +45438,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11096,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45466,7 +45462,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11097,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45490,7 +45486,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11098,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -45514,7 +45510,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11099,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45538,7 +45534,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11100,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45562,7 +45558,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11101,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45586,7 +45582,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11102,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45610,7 +45606,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11103,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45634,7 +45630,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11104,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45658,7 +45654,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11105,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45682,7 +45678,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11106,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45706,7 +45702,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11107,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45730,7 +45726,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11108,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45754,7 +45750,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11109,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45778,7 +45774,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11110,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45802,7 +45798,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11111,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45826,7 +45822,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11112,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45850,7 +45846,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11113,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45874,7 +45870,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11114,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45898,7 +45894,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11115,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45922,7 +45918,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11116,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45946,7 +45942,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11117,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45970,7 +45966,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11118,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -45994,7 +45990,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11119,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46018,7 +46014,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11120,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46042,7 +46038,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11121,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46066,7 +46062,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11122,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46090,7 +46086,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11123,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46114,7 +46110,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11124,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46138,7 +46134,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11125,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46162,7 +46158,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11126,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46186,7 +46182,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11127,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46210,7 +46206,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11128,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46234,7 +46230,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11129,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46258,7 +46254,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11130,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46282,7 +46278,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11131,
     "specialty": "HPB",
     "topic": "HPB",
@@ -46306,7 +46302,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11132,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46330,7 +46326,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11133,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46354,7 +46350,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11134,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46378,7 +46374,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11135,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46402,7 +46398,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11136,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46426,7 +46422,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11137,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46450,7 +46446,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11138,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46474,7 +46470,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11139,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46498,7 +46494,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11140,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46522,7 +46518,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11141,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46546,7 +46542,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11142,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46570,7 +46566,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11143,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46594,7 +46590,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11144,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46618,7 +46614,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11145,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46642,7 +46638,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11146,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46666,7 +46662,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11147,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46690,7 +46686,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11148,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46714,7 +46710,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11149,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46738,7 +46734,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11150,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46762,7 +46758,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11151,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46786,7 +46782,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11152,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46810,7 +46806,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11153,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46834,7 +46830,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11154,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46858,7 +46854,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11155,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46882,7 +46878,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11156,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -46906,7 +46902,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11157,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46930,7 +46926,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11158,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46954,7 +46950,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11159,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -46978,7 +46974,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11160,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47002,7 +46998,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11161,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47026,7 +47022,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11162,
     "specialty": "HPB",
     "topic": "HPB",
@@ -47050,7 +47046,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11163,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47074,7 +47070,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11164,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47098,7 +47094,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11165,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47122,7 +47118,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11166,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47146,7 +47142,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11167,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47170,7 +47166,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11168,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47194,7 +47190,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11169,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47218,7 +47214,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11170,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47242,7 +47238,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11171,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47266,7 +47262,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11172,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47290,7 +47286,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11173,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47314,7 +47310,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11174,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47338,7 +47334,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11175,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47362,7 +47358,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11176,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47386,7 +47382,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11177,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47410,7 +47406,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11178,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47434,7 +47430,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11179,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -47458,7 +47454,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11180,
     "specialty": "Urology",
     "topic": "Urology",
@@ -47483,7 +47479,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11181,
     "specialty": "Urology",
     "topic": "Urology",
@@ -47508,7 +47504,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11182,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -47532,7 +47528,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11183,
     "specialty": "Cardiothoracic",
     "topic": "Cardiothoracic",
@@ -47556,7 +47552,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11184,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47580,7 +47576,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11185,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47604,7 +47600,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11186,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47628,7 +47624,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11187,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47652,7 +47648,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11188,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47676,7 +47672,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11189,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47700,7 +47696,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11190,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47724,7 +47720,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11191,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47748,7 +47744,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11192,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47772,7 +47768,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11193,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47796,7 +47792,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11194,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47820,7 +47816,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11195,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47844,7 +47840,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11196,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47868,7 +47864,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11197,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47892,7 +47888,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11198,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47916,7 +47912,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11199,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -47940,7 +47936,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11200,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47964,7 +47960,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11201,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -47988,7 +47984,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11202,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48012,7 +48008,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11203,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48036,7 +48032,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11204,
     "specialty": "HPB",
     "topic": "HPB",
@@ -48060,7 +48056,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11205,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48084,7 +48080,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11206,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48108,7 +48104,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11207,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48132,7 +48128,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11208,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48156,7 +48152,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11209,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48180,7 +48176,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11210,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48204,7 +48200,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11211,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48228,7 +48224,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11212,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48252,7 +48248,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11213,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48276,7 +48272,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11214,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48300,7 +48296,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11215,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48324,7 +48320,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11216,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48348,7 +48344,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11217,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48372,7 +48368,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11218,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48396,7 +48392,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11219,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48420,7 +48416,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11220,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48444,7 +48440,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11221,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48468,7 +48464,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11222,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48492,7 +48488,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11223,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48516,7 +48512,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11224,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48540,7 +48536,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11225,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48564,7 +48560,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11226,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48588,7 +48584,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11227,
     "specialty": "Urology",
     "topic": "Urology",
@@ -48612,7 +48608,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11228,
     "specialty": "Urology",
     "topic": "Urology",
@@ -48636,7 +48632,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11229,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48660,7 +48656,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11230,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48684,7 +48680,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11231,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48708,7 +48704,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11232,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48732,7 +48728,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11233,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48756,7 +48752,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11234,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48780,7 +48776,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11235,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48804,7 +48800,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11236,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48828,7 +48824,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11237,
     "specialty": "HPB",
     "topic": "HPB",
@@ -48852,7 +48848,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11238,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48876,7 +48872,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11239,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48900,7 +48896,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11240,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48924,7 +48920,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11241,
     "specialty": "Trauma",
     "topic": "Trauma",
@@ -48948,7 +48944,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11242,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48972,7 +48968,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11243,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -48996,7 +48992,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11244,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -49020,7 +49016,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11245,
     "specialty": "Breast & Endocrine",
     "topic": "Breast & Endocrine",
@@ -49044,7 +49040,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11246,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49068,7 +49064,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11247,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49092,7 +49088,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11248,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49116,7 +49112,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11249,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49140,7 +49136,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11250,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49164,7 +49160,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11251,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49188,7 +49184,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11252,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49212,7 +49208,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11253,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49236,7 +49232,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11254,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49260,7 +49256,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11255,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49284,7 +49280,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11256,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49308,7 +49304,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11257,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49332,7 +49328,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11258,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49356,7 +49352,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11259,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49380,7 +49376,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11260,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49404,7 +49400,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11261,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49428,7 +49424,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11262,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49452,7 +49448,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11263,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49476,7 +49472,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11264,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49500,7 +49496,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11265,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49524,7 +49520,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11266,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49548,7 +49544,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11267,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49572,7 +49568,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11268,
     "specialty": "Vascular",
     "topic": "Vascular",
@@ -49596,7 +49592,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11269,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49621,7 +49617,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11270,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49646,7 +49642,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11271,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49670,7 +49666,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11272,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49694,7 +49690,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11273,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49718,7 +49714,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11274,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49742,7 +49738,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11275,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -49766,7 +49762,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11276,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49790,7 +49786,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11277,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49814,7 +49810,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11278,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49838,7 +49834,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11279,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -49862,7 +49858,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11280,
     "specialty": "Colorectal",
     "topic": "Colorectal",
@@ -49886,7 +49882,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11281,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49910,7 +49906,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11282,
     "specialty": "General Surgery",
     "topic": "General Surgery",
@@ -49934,7 +49930,7 @@ window.QUESTIONS.push(...[
     "source_tag": "MCQgeneralsurgerybook (1) conv.docx.txt",
     "needs_review": true
   },
-  {
+{
     "id": 11283,
     "specialty": "General Surgery",
     "topic": "General Surgery",
