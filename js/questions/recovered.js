@@ -91681,6 +91681,633 @@ if(typeof window !== "undefined") {
     "topic": "General",
     "id": 11228,
     "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: C.\n\n**The Pivot:** The question tests the specific indications and underlying physiological principles of hyperbaric oxygen therapy (HBOT), particularly its role in reversing cellular hypoxia caused by carbon monoxide.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n*   **Hyperbaric oxygen therapy (HBOT)** involves administering 100% oxygen at pressures greater than 1 atmosphere absolute (ATA).\n*   This significantly increases the **partial pressure of oxygen (PO2)** in arterial blood and tissues, far beyond what can be achieved with normobaric oxygen.\n*   **Henry's Law** explains that more gas dissolves into a liquid at higher pressures, leading to a substantial increase in dissolved oxygen in plasma.\n*   In **carbon monoxide (CO) poisoning**, this increased dissolved oxygen has several critical effects:\n    *   It directly competes with CO for binding sites on **hemoglobin**, accelerating the dissociation of carboxyhemoglobin (COHb).\n    *   It also displaces CO from **myoglobin** (preventing cardiac dysfunction) and **cytochrome oxidase** (reversing cellular respiratory inhibition).\n    *   The half-life of COHb is dramatically reduced from approximately 4-6 hours in room air to 20-30 minutes with HBOT.\n*   Other therapeutic effects of HBOT include:\n    *   **Vasoconstriction** (reducing edema without causing hypoxia).\n    *   **Enhanced leukocyte oxidative killing** (improving immune function).\n    *   **Inhibition of toxin production** by anaerobic bacteria (e.g., *Clostridium perfringens* in gas gangrene).\n    *   **Promotion of angiogenesis and wound healing** (by stimulating fibroblast activity and collagen synthesis).\n\n**Clinical Execution:**\n*   **CO poisoning** is a critical indication for HBOT, especially in cases with:\n    *   **Neurological symptoms** (e.g., altered mental status, seizures, coma).\n    *   **Cardiac ischemia** or arrhythmias.\n    *   **Metabolic acidosis**.\n    *   **Carboxyhemoglobin levels** typically >25% (lower in pregnant women or children).\n*   HBOT aims to rapidly reverse tissue hypoxia and prevent **delayed neurological sequelae**, which can occur even after COHb levels normalize.\n- **👁️ Mental Operative Theatre:** Visualize a patient in a hyperbaric chamber, where the increased atmospheric pressure forces a massive amount of oxygen into their bloodstream, actively displacing carbon monoxide from all oxygen-binding proteins and flooding tissues with life-sustaining oxygen.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n*   **Anaerobic infection (Option A):** While HBOT is a crucial adjunct for **clostridial myonecrosis (gas gangrene)**, it is not a general treatment for all anaerobic infections. Most anaerobic infections are managed with antibiotics and surgical source control.\n*   **Gangrene (Option B):** This is a broad term. HBOT is specifically indicated for **gas gangrene** due to its direct effect on *Clostridium perfringens* toxins. It is not a primary treatment for other forms of gangrene, such as dry gangrene from peripheral arterial disease, which requires revascularization.\n*   **Ventilation failure (Option D):** Ventilation failure is a respiratory mechanics or gas exchange problem requiring **mechanical ventilation** and standard oxygen therapy. HBOT does not address the underlying cause of ventilation failure and is not indicated for its primary management.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** Hyperbaric oxygen therapy (HBOT) is a specialized medical treatment that delivers 100% oxygen at elevated atmospheric pressures, significantly increasing dissolved oxygen in plasma and tissues. Its primary indications leverage this effect to counteract severe hypoxia, inhibit anaerobic toxins, and promote healing in specific conditions.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| **CO Poisoning** | Neurological symptoms, cardiac ischemia, metabolic acidosis, high COHb | HBOT to rapidly displace CO from hemoglobin and cytochrome oxidase, prevent delayed neurological sequelae | UHMS (Undersea and Hyperbaric Medical Society) |\n| **Gas Gangrene** | Rapidly spreading necrotizing soft tissue infection with crepitus, severe pain | HBOT as adjunct to aggressive surgical debridement and antibiotics to inhibit alpha-toxin production | UHMS |\n| **Decompression Sickness** | Joint pain, neurological symptoms, skin rash after diving | HBOT to reduce bubble size and promote nitrogen washout | UHMS |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** Undersea and Hyperbaric Medical Society (UHMS) guidelines for HBOT indications. recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *When considering hyperbaric oxygen, think 'oxygen starvation' at a cellular level (e.g., CO poisoning) or 'anaerobic toxin neutralization' (e.g., gas gangrene), not just general hypoxia.\n"
+  },
+  {
+    "question": "A 40-year-old male, chronic smoker, presents with claudication and a medial leg ulcer. For the past one month, he is having rest pain. Which of the following procedures would not relieve his rest pain?",
+    "options": {
+      "A": "Lumbar Sympathectomy",
+      "B": "Omentoplasty",
+      "C": "Conservative Amputation",
+      "D": "Femoropopliteal bypass"
+    },
+    "answer": "D",
+    "explanation": {
+      "correct": "Femoropopliteal bypass is a revascularization procedure that may not directly address the rest pain if the underlying issue is not adequately addressed, such as in cases where the pain is due to a non-revascularizable cause.",
+      "A": "Lumbar Sympathectomy can relieve rest pain by interrupting the sympathetic nerves that contribute to vasospasm and pain.",
+      "B": "Omentoplasty is not directly related to relieving rest pain in this context.",
+      "C": "Conservative Amputation might be considered in extreme cases but is not typically the first line for relieving rest pain.",
+      "D": "Femoropopliteal bypass is a procedure aimed at improving blood flow to the leg, which might not directly relieve rest pain if the cause of pain is not addressed by improving blood flow."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: D.\n\n**The Pivot:** The patient's rest pain is not directly addressed by a femoropopliteal bypass if the underlying cause of the pain is not related to the bypassed segment.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* The goal of femoropopliteal bypass is to improve blood flow to the affected limb.\n* Lumbar sympathectomy targets the sympathetic nervous system to reduce pain.\n\n**Clinical Execution:**\n* Proper patient selection for each procedure is crucial.\n* Understanding the pathophysiology of rest pain is key to selecting the appropriate intervention.",
+      "A_address_the_gaps": "**Knowledge Gap:** Understanding the pathophysiology of rest pain and the mechanisms by which different surgical procedures address this pain.",
+      "R_review_learning_points": "**Conceptual Overview:**\n* Rest pain is a severe, continuous pain in the leg that occurs at rest, typically due to severe ischemia.\n* Treatment options include revascularization procedures and sympathectomy.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Rest Pain | Severe ischemia | Revascularization or Sympathectomy | TASC II Guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Always consider the underlying cause of rest pain when selecting a treatment option.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "TASC II Guidelines",
+      "takeaway": "The choice of procedure to relieve rest pain depends on the underlying cause of the pain.",
+      "visualization": "The surgeon must 'see' the patient's vascular anatomy and understand the pathophysiology of rest pain."
+    },
+    "specialty": "Vascular Surgery",
+    "topic": "Peripheral Artery Disease",
+    "id": 10722,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: D.\n\n**The Pivot:** The patient's rest pain is not directly addressed by a femoropopliteal bypass if the underlying cause of the pain is not related to the bypassed segment.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* The goal of femoropopliteal bypass is to improve blood flow to the affected limb.\n* Lumbar sympathectomy targets the sympathetic nervous system to reduce pain.\n\n**Clinical Execution:**\n* Proper patient selection for each procedure is crucial.\n* Understanding the pathophysiology of rest pain is key to selecting the appropriate intervention.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the patient's vascular anatomy and understand the pathophysiology of rest pain.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Knowledge Gap:** Understanding the pathophysiology of rest pain and the mechanisms by which different surgical procedures address this pain.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:**\n* Rest pain is a severe, continuous pain in the leg that occurs at rest, typically due to severe ischemia.\n* Treatment options include revascularization procedures and sympathectomy.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Rest Pain | Severe ischemia | Revascularization or Sympathectomy | TASC II Guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** TASC II Guidelines recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Always consider the underlying cause of rest pain when selecting a treatment option.*\n"
+  },
+  {
+    "question": "Margolin's ulcer is characterized by all EXCEPT",
+    "options": {
+      "A": "Development in a scar",
+      "B": "Slow growth",
+      "C": "Painless nature",
+      "D": "Spreads to lymph nodes"
+    },
+    "answer": "D",
+    "explanation": {
+      "correct": "Margolin's ulcer is a type of skin cancer that develops in a scar, is slow-growing, and is typically painless. It does not typically spread to lymph nodes.",
+      "A": "Development in a scar is a characteristic of Margolin's ulcer.",
+      "B": "Slow growth is a characteristic of Margolin's ulcer.",
+      "C": "Painless nature is a characteristic of Margolin's ulcer.",
+      "D": "Spreads to lymph nodes is not a characteristic of Margolin's ulcer."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: D.\n\n**The Pivot:** Margolin's ulcer is a type of skin cancer that develops in a scar, and understanding its characteristics is crucial for diagnosis and treatment.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* Development in a scar\n* Slow growth\n* Painless nature\n\n**Clinical Execution:**\n* Diagnosis through biopsy\n* Treatment through surgical excision",
+      "A_address_the_gaps": "**Key Gap:** Failure to recognize Margolin's ulcer as a type of skin cancer that develops in a scar.",
+      "R_review_learning_points": "**Conceptual Overview:** Margolin's ulcer is a type of skin cancer that develops in a scar, is slow-growing, and is typically painless.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Margolin's Ulcer | Development in a scar | Biopsy and surgical excision | NCCN Guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Margolin's ulcer is a type of skin cancer that develops in a scar, and early recognition is key to effective treatment.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "NCCN Guidelines",
+      "takeaway": "Margolin's ulcer is a type of skin cancer that develops in a scar and is slow-growing and painless.",
+      "visualization": "A skin lesion developing in a scar"
+    },
+    "specialty": "General Surgery",
+    "topic": "Skin Cancer",
+    "id": 10721,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: D.\n\n**The Pivot:** Margolin's ulcer is a type of skin cancer that develops in a scar, and understanding its characteristics is crucial for diagnosis and treatment.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* Development in a scar\n* Slow growth\n* Painless nature\n\n**Clinical Execution:**\n* Diagnosis through biopsy\n* Treatment through surgical excision\n- **👁️ Mental Operative Theatre:** A skin lesion developing in a scar\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Key Gap:** Failure to recognize Margolin's ulcer as a type of skin cancer that develops in a scar.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** Margolin's ulcer is a type of skin cancer that develops in a scar, is slow-growing, and is typically painless.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Margolin's Ulcer | Development in a scar | Biopsy and surgical excision | NCCN Guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** NCCN Guidelines recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Margolin's ulcer is a type of skin cancer that develops in a scar, and early recognition is key to effective treatment.*\n"
+  },
+  {
+    "question": "What is the most common cause of biliary stricture?",
+    "options": {
+      "A": "CBD stone",
+      "B": "Trauma",
+      "C": "Asiatic cholangitis",
+      "D": "Congenital"
+    },
+    "answer": "B",
+    "explanation": {
+      "correct": "Trauma is the most common cause of biliary stricture.",
+      "A": "CBD stone can cause biliary obstruction, but it is not the most common cause of biliary stricture.",
+      "B": "Trauma is the correct answer as it can cause direct injury to the bile ducts, leading to stricture.",
+      "C": "Asiatic cholangitis is a rare condition and not the most common cause of biliary stricture.",
+      "D": "Congenital conditions can cause biliary anomalies, but they are not the most common cause of biliary stricture."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: B.\n\n**The Pivot:** Trauma is a significant risk factor for biliary stricture due to direct injury to the bile ducts.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* Direct injury to the bile ducts\n* Ischemia to the bile ducts\n* Infection and inflammation\n\n**Clinical Execution:**\n* Proper surgical technique\n* Meticulous dissection\n* Adequate drainage",
+      "A_address_the_gaps": "**Knowledge Gap:** Understanding the pathophysiology of biliary stricture and its association with trauma.",
+      "R_review_learning_points": "**Conceptual Overview:** Biliary stricture can be caused by various factors, including trauma, stones, and congenital conditions.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Type A | Biliary stricture | Imaging and endoscopy | ERCP and stenting |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Trauma is a significant risk factor for biliary stricture, and prompt recognition and management are crucial.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "ERCP and stenting are recommended for the management of biliary stricture.",
+      "takeaway": "Trauma is the most common cause of biliary stricture.",
+      "visualization": "The surgeon must 'see' the bile ducts and surrounding tissues to diagnose and manage biliary stricture."
+    },
+    "specialty": "General Surgery",
+    "topic": "Hepatobiliary Surgery",
+    "id": 10729,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: B.\n\n**The Pivot:** Trauma is a significant risk factor for biliary stricture due to direct injury to the bile ducts.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* Direct injury to the bile ducts\n* Ischemia to the bile ducts\n* Infection and inflammation\n\n**Clinical Execution:**\n* Proper surgical technique\n* Meticulous dissection\n* Adequate drainage\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the bile ducts and surrounding tissues to diagnose and manage biliary stricture.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Knowledge Gap:** Understanding the pathophysiology of biliary stricture and its association with trauma.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** Biliary stricture can be caused by various factors, including trauma, stones, and congenital conditions.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Type A | Biliary stricture | Imaging and endoscopy | ERCP and stenting |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** ERCP and stenting are recommended for the management of biliary stricture. recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Trauma is a significant risk factor for biliary stricture, and prompt recognition and management are crucial.*\n"
+  },
+  {
+    "question": "Which of the following does not predispose to cholangiocarcinoma?",
+    "options": {
+      "A": "Ulcerative colitis",
+      "B": "Clonorchis sinensis",
+      "C": "Choledochal cyst",
+      "D": "Chronic pancreatitis"
+    },
+    "answer": "D",
+    "explanation": {
+      "correct": "Chronic pancreatitis is not a known risk factor for cholangiocarcinoma.",
+      "A": "Ulcerative colitis is a risk factor for cholangiocarcinoma, particularly primary sclerosing cholangitis-associated cholangiocarcinoma.",
+      "B": "Clonorchis sinensis infection is a risk factor for cholangiocarcinoma, as it can cause chronic inflammation and damage to the bile ducts.",
+      "C": "Choledochal cysts are a risk factor for cholangiocarcinoma, as they can cause chronic biliary stasis and inflammation.",
+      "D": "Chronic pancreatitis is not typically associated with an increased risk of cholangiocarcinoma."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: D.\n\n**The Pivot:** Cholangiocarcinoma is a malignancy of the bile duct, and identifying the correct risk factors is crucial for early detection and management.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* Chronic inflammation and damage to the bile ducts can lead to cholangiocarcinoma.\n* Certain conditions, such as primary sclerosing cholangitis and choledochal cysts, can increase the risk of cholangiocarcinoma.\n\n**Clinical Execution:**\n* A thorough medical history and physical examination are essential for identifying risk factors and detecting cholangiocarcinoma early.",
+      "A_address_the_gaps": "**Knowledge Gaps:**\n* Lack of awareness about the risk factors for cholangiocarcinoma.\n* Inadequate understanding of the pathophysiology of cholangiocarcinoma.",
+      "R_review_learning_points": "**Conceptual Overview:**\n* Cholangiocarcinoma is a malignancy of the bile duct.\n* Risk factors include primary sclerosing cholangitis, choledochal cysts, and Clonorchis sinensis infection.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Cholangiocarcinoma | Jaundice, weight loss | CT scan, MRI | NCCN Guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *A single unforgettable heuristic:* Always consider cholangiocarcinoma in patients with a history of primary sclerosing cholangitis or choledochal cysts."
+    },
+    "supplementary_callouts": {
+      "guideline": "NCCN Guidelines for Hepatobiliary Cancers",
+      "takeaway": "Cholangiocarcinoma is a malignancy of the bile duct that requires early detection and management.",
+      "visualization": "The surgeon must 'see' the bile duct and surrounding tissues to diagnose and manage cholangiocarcinoma effectively."
+    },
+    "specialty": "General Surgery",
+    "topic": "Hepatobiliary Surgery",
+    "id": 10730,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: D.\n\n**The Pivot:** Cholangiocarcinoma is a malignancy of the bile duct, and identifying the correct risk factors is crucial for early detection and management.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* Chronic inflammation and damage to the bile ducts can lead to cholangiocarcinoma.\n* Certain conditions, such as primary sclerosing cholangitis and choledochal cysts, can increase the risk of cholangiocarcinoma.\n\n**Clinical Execution:**\n* A thorough medical history and physical examination are essential for identifying risk factors and detecting cholangiocarcinoma early.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the bile duct and surrounding tissues to diagnose and manage cholangiocarcinoma effectively.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Knowledge Gaps:**\n* Lack of awareness about the risk factors for cholangiocarcinoma.\n* Inadequate understanding of the pathophysiology of cholangiocarcinoma.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:**\n* Cholangiocarcinoma is a malignancy of the bile duct.\n* Risk factors include primary sclerosing cholangitis, choledochal cysts, and Clonorchis sinensis infection.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Cholangiocarcinoma | Jaundice, weight loss | CT scan, MRI | NCCN Guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** NCCN Guidelines for Hepatobiliary Cancers recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *A single unforgettable heuristic:* Always consider cholangiocarcinoma in patients with a history of primary sclerosing cholangitis or choledochal cysts.\n"
+  },
+  {
+    "question": "All of the following are features of frontal lobe abscess, except -",
+    "options": {
+      "A": "Personality change",
+      "B": "Urinary incontinence",
+      "C": "Anosmia",
+      "D": "Memory is intact"
+    },
+    "answer": "D",
+    "explanation": {
+      "correct": "Memory is intact is the correct answer because frontal lobe abscess typically presents with changes in personality, urinary incontinence, and anosmia, but memory is often intact.",
+      "A": "Personality change is a feature of frontal lobe abscess.",
+      "B": "Urinary incontinence is a feature of frontal lobe abscess.",
+      "C": "Anosmia is a feature of frontal lobe abscess.",
+      "D": "Memory is intact is the correct answer because frontal lobe abscess typically spares memory."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: D.\n\n**The Pivot:** Frontal lobe abscess presents with distinct clinical features, but memory is often spared.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* Frontal lobe abscess can cause increased intracranial pressure.\n* It can lead to herniation if not treated promptly.\n\n**Clinical Execution:**\n* Diagnosis is often made with imaging studies such as CT or MRI.\n* Treatment involves surgical drainage and antibiotics.",
+      "A_address_the_gaps": "**Key Gap:** Failure to recognize the clinical features of frontal lobe abscess can lead to delayed diagnosis and treatment.",
+      "R_review_learning_points": "**Conceptual Overview:** Frontal lobe abscess is a serious condition that requires prompt diagnosis and treatment.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Frontal Lobe Abscess | Personality change, urinary incontinence, anosmia | Surgical drainage and antibiotics | IDSA guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Frontal lobe abscess should be considered in the differential diagnosis of any patient presenting with changes in personality, urinary incontinence, and anosmia.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "IDSA guidelines for the diagnosis and treatment of brain abscess",
+      "takeaway": "Frontal lobe abscess is a serious condition that requires prompt diagnosis and treatment.",
+      "visualization": "The surgeon must 'see' the clinical features of frontal lobe abscess, including personality change, urinary incontinence, and anosmia."
+    },
+    "specialty": "Neurosurgery",
+    "topic": "Infections of the Central Nervous System",
+    "id": 10733,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: D.\n\n**The Pivot:** Frontal lobe abscess presents with distinct clinical features, but memory is often spared.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* Frontal lobe abscess can cause increased intracranial pressure.\n* It can lead to herniation if not treated promptly.\n\n**Clinical Execution:**\n* Diagnosis is often made with imaging studies such as CT or MRI.\n* Treatment involves surgical drainage and antibiotics.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the clinical features of frontal lobe abscess, including personality change, urinary incontinence, and anosmia.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Key Gap:** Failure to recognize the clinical features of frontal lobe abscess can lead to delayed diagnosis and treatment.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** Frontal lobe abscess is a serious condition that requires prompt diagnosis and treatment.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Frontal Lobe Abscess | Personality change, urinary incontinence, anosmia | Surgical drainage and antibiotics | IDSA guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** IDSA guidelines for the diagnosis and treatment of brain abscess recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Frontal lobe abscess should be considered in the differential diagnosis of any patient presenting with changes in personality, urinary incontinence, and anosmia.*\n"
+  },
+  {
+    "question": "What is true about medulloblastoma?",
+    "options": {
+      "A": "Highly radiosensitive",
+      "B": "Surgery is the only treatment",
+      "C": "Occurs in adult age group",
+      "D": "Chemotherapy is useful"
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "Medulloblastoma is a type of brain tumor that is known to be highly radiosensitive, meaning it responds well to radiation therapy.",
+      "A": "Correct, medulloblastoma is highly radiosensitive.",
+      "B": "Incorrect, while surgery is a common treatment for medulloblastoma, it is not the only treatment option.",
+      "C": "Incorrect, medulloblastoma typically occurs in the pediatric age group, not adults.",
+      "D": "Incorrect, while chemotherapy may be used in some cases, it is not the most notable characteristic of medulloblastoma."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: A.\n\n**The Pivot:** Medulloblastoma is a malignant brain tumor that requires prompt treatment, with radiation therapy being a key component.",
+      "H_highlight_excellence": "**Surgical Mechanism:** \n       * Medulloblastoma is a type of primitive neuroectodermal tumor (PNET).\n       * It arises from the cerebellum or brainstem.\n       * It is highly malignant and can spread to other parts of the central nervous system.\n       **Clinical Execution:** \n       * Treatment typically involves a combination of surgery, radiation therapy, and chemotherapy.\n       * Radiation therapy is a crucial component of treatment due to the tumor's high radiosensitivity.",
+      "A_address_the_gaps": "",
+      "R_review_learning_points": "**Conceptual Overview:** Medulloblastoma is a type of brain tumor that requires prompt and aggressive treatment.\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n       |---|---|---|---|\n       | Medulloblastoma | High radiosensitivity | Initiate radiation therapy | NCCN guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Medulloblastoma is highly radiosensitive, making radiation therapy a key component of treatment.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "NCCN guidelines for central nervous system cancers",
+      "takeaway": "Medulloblastoma is a malignant brain tumor that requires prompt treatment with radiation therapy due to its high radiosensitivity.",
+      "visualization": "The surgeon must 'see' the tumor's location and extent to plan appropriate treatment."
+    },
+    "specialty": "Neurosurgery",
+    "topic": "Brain Tumors",
+    "id": 10734,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: A.\n\n**The Pivot:** Medulloblastoma is a malignant brain tumor that requires prompt treatment, with radiation therapy being a key component.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:** \n       * Medulloblastoma is a type of primitive neuroectodermal tumor (PNET).\n       * It arises from the cerebellum or brainstem.\n       * It is highly malignant and can spread to other parts of the central nervous system.\n       **Clinical Execution:** \n       * Treatment typically involves a combination of surgery, radiation therapy, and chemotherapy.\n       * Radiation therapy is a crucial component of treatment due to the tumor's high radiosensitivity.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the tumor's location and extent to plan appropriate treatment.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n- **Option A (Incorrect):** Correct, medulloblastoma is highly radiosensitive.\n- **Option B (Incorrect):** Incorrect, while surgery is a common treatment for medulloblastoma, it is not the only treatment option.\n- **Option C (Incorrect):** Incorrect, medulloblastoma typically occurs in the pediatric age group, not adults.\n- **Option D (Incorrect):** Incorrect, while chemotherapy may be used in some cases, it is not the most notable characteristic of medulloblastoma.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** Medulloblastoma is a type of brain tumor that requires prompt and aggressive treatment.\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n       |---|---|---|---|\n       | Medulloblastoma | High radiosensitivity | Initiate radiation therapy | NCCN guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** NCCN guidelines for central nervous system cancers recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Medulloblastoma is highly radiosensitive, making radiation therapy a key component of treatment.*\n"
+  },
+  {
+    "question": "What is the average length of the duodenum?",
+    "options": {
+      "A": "18 cm",
+      "B": "22 cm",
+      "C": "17 cm",
+      "D": "15 cm"
+    },
+    "answer": "B",
+    "explanation": {
+      "correct": "The correct answer is B because the average length of the duodenum is approximately 22 cm.",
+      "A": "A is incorrect because 18 cm is shorter than the average length.",
+      "B": "B is correct because 22 cm is the average length of the duodenum.",
+      "C": "C is incorrect because 17 cm is shorter than the average length.",
+      "D": "D is incorrect because 15 cm is significantly shorter than the average length."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: B.\n\n**The Pivot:** The duodenum is the first part of the small intestine and its length can vary, but 22 cm is the average.",
+      "H_highlight_excellence": "**Anatomical Location:** The duodenum is located between the stomach and the jejunum.\n\n       * It is divided into four parts: the first part (duodenum cap), the second part (descending duodenum), the third part (horizontal duodenum), and the fourth part (ascending duodenum).\n\n       **Clinical Execution:** \n       * The duodenum plays a crucial role in digestion and absorption of nutrients.\n\n       * Its length and location can affect the diagnosis and treatment of various gastrointestinal disorders.",
+      "A_address_the_gaps": "",
+      "R_review_learning_points": "**Conceptual Overview:** The duodenum is a vital part of the gastrointestinal tract.\n\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n\n       |---|---|---|---|\n\n       | Duodenum Length | Average length: 22 cm | Measure the length of the duodenum | Anatomy textbook |",
+      "P_plan_for_improvement": "**The Board Pearl:** *The duodenum is approximately 22 cm long, which is essential for understanding its anatomy and function.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "Anatomy textbook",
+      "takeaway": "The average length of the duodenum is approximately 22 cm.",
+      "visualization": "The duodenum is located between the stomach and the jejunum."
+    },
+    "specialty": "General Surgery",
+    "topic": "Anatomy",
+    "id": 10737,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: B.\n\n**The Pivot:** The duodenum is the first part of the small intestine and its length can vary, but 22 cm is the average.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Anatomical Location:** The duodenum is located between the stomach and the jejunum.\n\n       * It is divided into four parts: the first part (duodenum cap), the second part (descending duodenum), the third part (horizontal duodenum), and the fourth part (ascending duodenum).\n\n       **Clinical Execution:** \n       * The duodenum plays a crucial role in digestion and absorption of nutrients.\n\n       * Its length and location can affect the diagnosis and treatment of various gastrointestinal disorders.\n- **👁️ Mental Operative Theatre:** The duodenum is located between the stomach and the jejunum.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n- **Option A (Incorrect):** A is incorrect because 18 cm is shorter than the average length.\n- **Option B (Incorrect):** B is correct because 22 cm is the average length of the duodenum.\n- **Option C (Incorrect):** C is incorrect because 17 cm is shorter than the average length.\n- **Option D (Incorrect):** D is incorrect because 15 cm is significantly shorter than the average length.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** The duodenum is a vital part of the gastrointestinal tract.\n\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n\n       |---|---|---|---|\n\n       | Duodenum Length | Average length: 22 cm | Measure the length of the duodenum | Anatomy textbook |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** Anatomy textbook recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *The duodenum is approximately 22 cm long, which is essential for understanding its anatomy and function.*\n"
+  },
+  {
+    "question": "What is the most common testicular tumor in prepubertal adults?",
+    "options": {
+      "A": "Seminoma",
+      "B": "Teratoma",
+      "C": "Yolk sac tumor",
+      "D": "Embryonal cell Carcinoma"
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Yolk sac tumor is the most common testicular tumor in prepubertal adults, accounting for the majority of cases.",
+      "A": "Seminoma is the most common testicular tumor in postpubertal adults, but not in prepubertal adults.",
+      "B": "Teratoma is a type of germ cell tumor, but it is not the most common testicular tumor in prepubertal adults.",
+      "C": "Yolk sac tumor is the correct answer because it is the most common testicular tumor in prepubertal adults.",
+      "D": "Embryonal cell Carcinoma is a type of testicular tumor, but it is not the most common in prepubertal adults."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: C.\n\n**The Pivot:** Yolk sac tumor is the most common testicular tumor in prepubertal adults, and it requires prompt diagnosis and treatment.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* Testicular tumors can be classified into germ cell tumors and non-germ cell tumors.\n* Yolk sac tumor is a type of germ cell tumor.\n\n**Clinical Execution:**\n* Diagnosis is typically made through a combination of physical examination, imaging studies, and tumor markers.\n* Treatment involves surgical removal of the affected testicle, followed by adjuvant therapy as needed.",
+      "A_address_the_gaps": "",
+      "R_review_learning_points": "**Conceptual Overview:**\n* Testicular tumors can occur in prepubertal and postpubertal adults.\n* Yolk sac tumor is the most common testicular tumor in prepubertal adults.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Testicular Tumor | Yolk sac tumor | Surgical removal | NCCN Guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Always consider yolk sac tumor in the differential diagnosis of a testicular mass in a prepubertal adult.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "NCCN Guidelines for Testicular Cancer",
+      "takeaway": "Yolk sac tumor is the most common testicular tumor in prepubertal adults and requires prompt diagnosis and treatment.",
+      "visualization": "A testicular mass with elevated alpha-fetoprotein levels"
+    },
+    "specialty": "Urology",
+    "topic": "Testicular Cancer",
+    "id": 10739,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: C.\n\n**The Pivot:** Yolk sac tumor is the most common testicular tumor in prepubertal adults, and it requires prompt diagnosis and treatment.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* Testicular tumors can be classified into germ cell tumors and non-germ cell tumors.\n* Yolk sac tumor is a type of germ cell tumor.\n\n**Clinical Execution:**\n* Diagnosis is typically made through a combination of physical examination, imaging studies, and tumor markers.\n* Treatment involves surgical removal of the affected testicle, followed by adjuvant therapy as needed.\n- **👁️ Mental Operative Theatre:** A testicular mass with elevated alpha-fetoprotein levels\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n- **Option A (Incorrect):** Seminoma is the most common testicular tumor in postpubertal adults, but not in prepubertal adults.\n- **Option B (Incorrect):** Teratoma is a type of germ cell tumor, but it is not the most common testicular tumor in prepubertal adults.\n- **Option C (Incorrect):** Yolk sac tumor is the correct answer because it is the most common testicular tumor in prepubertal adults.\n- **Option D (Incorrect):** Embryonal cell Carcinoma is a type of testicular tumor, but it is not the most common in prepubertal adults.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:**\n* Testicular tumors can occur in prepubertal and postpubertal adults.\n* Yolk sac tumor is the most common testicular tumor in prepubertal adults.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Testicular Tumor | Yolk sac tumor | Surgical removal | NCCN Guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** NCCN Guidelines for Testicular Cancer recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Always consider yolk sac tumor in the differential diagnosis of a testicular mass in a prepubertal adult.*\n"
+  },
+  {
+    "question": "A 35-year-old male with a stab injury to the anterior abdomen presents with a tag of omentum protruding through the abdominal wall near the umbilicus. He is hemodynamically stable and shows no signs of peritonitis. What is the initial management of this patient?",
+    "options": {
+      "A": "Local Wound Exploration and Suturing",
+      "B": "CECT Abdomen",
+      "C": "FAST",
+      "D": "Exploratory Laparotomy"
+    },
+    "answer": "B",
+    "explanation": {
+      "correct": "The correct answer is B because a CECT abdomen is the most appropriate initial management for a hemodynamically stable patient with a penetrating abdominal injury, as it helps to assess the extent of the injury and plan further management.",
+      "A": "Local Wound Exploration and Suturing is not the best initial management as it may not address potential internal injuries.",
+      "B": "CECT Abdomen is the correct answer as it provides a detailed evaluation of the abdominal cavity and helps to identify any internal injuries.",
+      "C": "FAST is not the best initial management as it is more useful in unstable patients or those with signs of peritonitis.",
+      "D": "Exploratory Laparotomy is not the best initial management as it is a more invasive procedure and should be reserved for patients who are unstable or have signs of peritonitis."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: B.\n\n**The Pivot:** The patient's hemodynamic stability and lack of peritonitis signs make CECT abdomen the best initial management.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* The goal of initial management is to assess the extent of the injury.\n* CECT abdomen provides a detailed evaluation of the abdominal cavity.\n\n**Clinical Execution:**\n* The patient should be taken to the CT scanner for imaging.\n* The results of the CECT abdomen will guide further management.",
+      "A_address_the_gaps": "**Knowledge Gap:**\n* The importance of hemodynamic stability in determining the initial management of penetrating abdominal injuries.\n* The role of CECT abdomen in evaluating the extent of injury.",
+      "R_review_learning_points": "**Conceptual Overview:**\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Penetrating Abdominal Injury | Hemodynamic stability | CECT abdomen | ATLS guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *In a hemodynamically stable patient with a penetrating abdominal injury, CECT abdomen is the best initial management.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "ATLS guidelines",
+      "takeaway": "CECT abdomen is the best initial management for a hemodynamically stable patient with a penetrating abdominal injury.",
+      "visualization": "The surgeon must 'see' the extent of the injury on the CECT abdomen images."
+    },
+    "specialty": "General Surgery",
+    "topic": "Trauma",
+    "id": 10740,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: B.\n\n**The Pivot:** The patient's hemodynamic stability and lack of peritonitis signs make CECT abdomen the best initial management.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* The goal of initial management is to assess the extent of the injury.\n* CECT abdomen provides a detailed evaluation of the abdominal cavity.\n\n**Clinical Execution:**\n* The patient should be taken to the CT scanner for imaging.\n* The results of the CECT abdomen will guide further management.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the extent of the injury on the CECT abdomen images.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Knowledge Gap:**\n* The importance of hemodynamic stability in determining the initial management of penetrating abdominal injuries.\n* The role of CECT abdomen in evaluating the extent of injury.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:**\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Penetrating Abdominal Injury | Hemodynamic stability | CECT abdomen | ATLS guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** ATLS guidelines recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *In a hemodynamically stable patient with a penetrating abdominal injury, CECT abdomen is the best initial management.*\n"
+  },
+  {
+    "question": "For carcinoma of the anal canal, which one is the treatment of choice?",
+    "options": {
+      "A": "Radiotherapy + APR",
+      "B": "Only radiotherapy",
+      "C": "Chemoradiation",
+      "D": "Radiotherapy + chemotherapy"
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Chemoradiation is the treatment of choice for carcinoma of the anal canal because it provides a high chance of cure with organ preservation.",
+      "A": "Radiotherapy + APR is not the first line treatment as it involves surgery which can lead to significant morbidity.",
+      "B": "Only radiotherapy is not sufficient as chemotherapy is also required to achieve optimal results.",
+      "C": "Chemoradiation is the correct answer as it combines the benefits of both chemotherapy and radiotherapy.",
+      "D": "Radiotherapy + chemotherapy is close to the correct answer but the specific term used is chemoradiation."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: C.\n\n**The Pivot:** The treatment of anal canal carcinoma requires a multidisciplinary approach with chemoradiation being the cornerstone of treatment.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* The anal canal is a complex anatomical structure.\n* Chemoradiation helps in preserving the organ.\n**Clinical Execution:**\n* Chemotherapy enhances the effects of radiotherapy.\n* The treatment is carefully planned and executed.",
+      "A_address_the_gaps": "**Gaps in Knowledge:**\n* The role of surgery in the treatment of anal canal carcinoma.\n* The importance of chemoradiation in preserving the organ.",
+      "R_review_learning_points": "**Conceptual Overview:**\n* Anal canal carcinoma is a type of cancer that requires multidisciplinary treatment.\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Type A | Carcinoma of the anal canal | Chemoradiation | NCCN Guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Chemoradiation is the treatment of choice for carcinoma of the anal canal.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "NCCN Guidelines",
+      "takeaway": "Chemoradiation is the primary treatment for carcinoma of the anal canal.",
+      "visualization": "The surgeon must 'see' the importance of preserving the organ."
+    },
+    "specialty": "General Surgery",
+    "topic": "Colorectal Surgery",
+    "id": 10741,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: C.\n\n**The Pivot:** The treatment of anal canal carcinoma requires a multidisciplinary approach with chemoradiation being the cornerstone of treatment.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* The anal canal is a complex anatomical structure.\n* Chemoradiation helps in preserving the organ.\n**Clinical Execution:**\n* Chemotherapy enhances the effects of radiotherapy.\n* The treatment is carefully planned and executed.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the importance of preserving the organ.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Gaps in Knowledge:**\n* The role of surgery in the treatment of anal canal carcinoma.\n* The importance of chemoradiation in preserving the organ.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:**\n* Anal canal carcinoma is a type of cancer that requires multidisciplinary treatment.\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Type A | Carcinoma of the anal canal | Chemoradiation | NCCN Guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** NCCN Guidelines recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Chemoradiation is the treatment of choice for carcinoma of the anal canal.*\n"
+  },
+  {
+    "question": "Surgery for undescended testes should be done before which of the following age?",
+    "options": {
+      "A": "12 months",
+      "B": "6 months",
+      "C": "36 months",
+      "D": "24 months"
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "The correct answer is A because surgery for undescended testes is recommended to be done before 12 months of age to minimize potential complications and improve outcomes.",
+      "A": "Option A is correct because it aligns with the recommended age for surgical intervention.",
+      "B": "Option B is incorrect because 6 months is too early for surgical intervention in most cases.",
+      "C": "Option C is incorrect because 36 months is too late for optimal surgical outcomes.",
+      "D": "Option D is incorrect because 24 months, although closer, does not align with the recommended age for surgery."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: A.\n\n**The Pivot:** Early surgical intervention is crucial for undescended testes to prevent potential complications such as testicular cancer and infertility.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* The procedure involves bringing the undescended testis into the scrotum.\n* It is essential to preserve the blood supply to the testis.\n\n**Clinical Execution:**\n* The surgery is typically performed under general anesthesia.\n* A small incision is made in the groin to locate and bring down the testis.",
+      "A_address_the_gaps": "**Common Mistakes:**\n* Delaying surgical intervention beyond the recommended age.\n* Failing to preserve the blood supply during surgery.",
+      "R_review_learning_points": "**Conceptual Overview:** Early surgical intervention for undescended testes is crucial for optimal outcomes.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Undescended Testes | Age >12 months | Surgical intervention | AAP Guideline |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Surgery for undescended testes should be done before 12 months of age to minimize complications.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "American Academy of Pediatrics (AAP) Guideline",
+      "takeaway": "Early surgical intervention for undescended testes is crucial for optimal outcomes.",
+      "visualization": "The surgeon must 'see' the undescended testis and its blood supply during surgery."
+    },
+    "specialty": "Pediatric Surgery",
+    "topic": "Undescended Testes",
+    "id": 10742,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: A.\n\n**The Pivot:** Early surgical intervention is crucial for undescended testes to prevent potential complications such as testicular cancer and infertility.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* The procedure involves bringing the undescended testis into the scrotum.\n* It is essential to preserve the blood supply to the testis.\n\n**Clinical Execution:**\n* The surgery is typically performed under general anesthesia.\n* A small incision is made in the groin to locate and bring down the testis.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the undescended testis and its blood supply during surgery.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Common Mistakes:**\n* Delaying surgical intervention beyond the recommended age.\n* Failing to preserve the blood supply during surgery.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** Early surgical intervention for undescended testes is crucial for optimal outcomes.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Undescended Testes | Age >12 months | Surgical intervention | AAP Guideline |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** American Academy of Pediatrics (AAP) Guideline recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Surgery for undescended testes should be done before 12 months of age to minimize complications.*\n"
+  },
+  {
+    "question": "What is false about testicular tumor?",
+    "options": {
+      "A": "Seminoma can be treated by orchiectomy with radiotherapy",
+      "B": "Seminomas spread commonly through lymphatic",
+      "C": "Pure seminoma is more aggressive than non-seminoma",
+      "D": "Seminoma is radio sensitive"
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Pure seminoma is generally less aggressive than non-seminoma.",
+      "A": "Seminoma can indeed be treated by orchiectomy with radiotherapy, which is a correct statement.",
+      "B": "Seminomas do spread commonly through lymphatic vessels, making this statement true.",
+      "C": "This statement is false because pure seminoma is typically less aggressive than non-seminoma.",
+      "D": "Seminoma is indeed radio sensitive, which is a correct characteristic of this type of tumor."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: C.\n\n**The Pivot:** Seminoma's aggressiveness compared to non-seminoma is a key clinical distinction.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* Seminoma is a type of germ cell tumor.\n* It is known for its sensitivity to radiation.\n\n**Clinical Execution:**\n* Orchiectomy is a common treatment approach.\n* Radiotherapy can be used post-surgery.",
+      "A_address_the_gaps": "**Key Gap:** Understanding the differences in aggressiveness between seminoma and non-seminoma is crucial for treatment planning.",
+      "R_review_learning_points": "**Conceptual Overview:**\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Seminoma | Less aggressive | Orchiectomy + Radiotherapy | NCCN Guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Seminoma's radio sensitivity is a key characteristic to remember for testicular cancer management.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "NCCN Guidelines for Testicular Cancer",
+      "takeaway": "Seminoma is less aggressive than non-seminoma and is radio sensitive.",
+      "visualization": "The surgeon must 'see' the tumor's characteristics to guide treatment."
+    },
+    "specialty": "Urology",
+    "topic": "Testicular Cancer",
+    "id": 10744,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: C.\n\n**The Pivot:** Seminoma's aggressiveness compared to non-seminoma is a key clinical distinction.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* Seminoma is a type of germ cell tumor.\n* It is known for its sensitivity to radiation.\n\n**Clinical Execution:**\n* Orchiectomy is a common treatment approach.\n* Radiotherapy can be used post-surgery.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the tumor's characteristics to guide treatment.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Key Gap:** Understanding the differences in aggressiveness between seminoma and non-seminoma is crucial for treatment planning.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:**\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Seminoma | Less aggressive | Orchiectomy + Radiotherapy | NCCN Guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** NCCN Guidelines for Testicular Cancer recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Seminoma's radio sensitivity is a key characteristic to remember for testicular cancer management.*\n"
+  },
+  {
+    "question": "A 75-year-old frail elderly man underwent TURP. The biopsy revealed adenocarcinoma. What is the next line of management?",
+    "options": {
+      "A": "Radiotherapy",
+      "B": "Surgery followed by Hormonal replacement therapy",
+      "C": "Conservative treatment",
+      "D": "Surgery followed by radiotherapy"
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "The correct answer is C because conservative treatment is often the next line of management for a 75-year-old frail elderly man with adenocarcinoma, especially if the cancer is localized and the patient's overall health status does not permit more aggressive treatments.",
+      "A": "Radiotherapy may be considered in some cases, but it is not typically the first line of treatment for localized adenocarcinoma in a frail elderly patient.",
+      "B": "Surgery followed by hormonal replacement therapy may be considered for some patients, but it is not the most appropriate option for a frail elderly man with adenocarcinoma.",
+      "C": "Conservative treatment is often the most appropriate option for a frail elderly patient with adenocarcinoma, as it can help manage symptoms and improve quality of life without the risks associated with more aggressive treatments.",
+      "D": "Surgery followed by radiotherapy may be considered for some patients, but it is not the most appropriate option for a frail elderly man with adenocarcinoma."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: C.\n\n**The Pivot:** The patient's age and frailty make conservative treatment the most appropriate option.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* The patient's adenocarcinoma is likely to be localized.\n* The patient's age and frailty make surgery a high-risk option.\n\n**Clinical Execution:**\n* Conservative treatment can help manage symptoms and improve quality of life.",
+      "A_address_the_gaps": "**Gaps in Knowledge:**\n* The patient's overall health status and ability to tolerate treatment.\n* The stage and grade of the adenocarcinoma.",
+      "R_review_learning_points": "**Conceptual Overview:**\n* Adenocarcinoma is a type of cancer that can be treated with conservative management in some cases.\n* The patient's age and frailty are important factors in determining the most appropriate treatment option.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Type A | Localized adenocarcinoma | Conservative treatment | NCCN Guidelines |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Consider the patient's overall health status and ability to tolerate treatment when determining the most appropriate option.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "NCCN Guidelines",
+      "takeaway": "Conservative treatment is often the most appropriate option for a frail elderly patient with adenocarcinoma.",
+      "visualization": "The surgeon must 'see' the patient's overall health status and ability to tolerate treatment."
+    },
+    "specialty": "Urology",
+    "topic": "Prostate Cancer",
+    "id": 10745,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: C.\n\n**The Pivot:** The patient's age and frailty make conservative treatment the most appropriate option.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* The patient's adenocarcinoma is likely to be localized.\n* The patient's age and frailty make surgery a high-risk option.\n\n**Clinical Execution:**\n* Conservative treatment can help manage symptoms and improve quality of life.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the patient's overall health status and ability to tolerate treatment.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Gaps in Knowledge:**\n* The patient's overall health status and ability to tolerate treatment.\n* The stage and grade of the adenocarcinoma.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:**\n* Adenocarcinoma is a type of cancer that can be treated with conservative management in some cases.\n* The patient's age and frailty are important factors in determining the most appropriate treatment option.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Type A | Localized adenocarcinoma | Conservative treatment | NCCN Guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** NCCN Guidelines recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Consider the patient's overall health status and ability to tolerate treatment when determining the most appropriate option.*\n"
+  },
+  {
+    "question": "True regarding cystic hygroma -",
+    "options": {
+      "A": "Non translucent",
+      "B": "Lined by columnar epithelium",
+      "C": "Lined by stratified squamous epithelium",
+      "D": "Develops from jugular lymphatic sequestration"
+    },
+    "answer": "D",
+    "explanation": {
+      "correct": "Cystic hygroma develops from jugular lymphatic sequestration.",
+      "A": "Cystic hygroma is typically translucent, not non-translucent.",
+      "B": "Cystic hygroma is lined by endothelium, not columnar epithelium.",
+      "C": "Cystic hygroma is lined by endothelium, not stratified squamous epithelium.",
+      "D": "Cystic hygroma indeed develops from jugular lymphatic sequestration."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: D.\n\n**The Pivot:** Cystic hygroma is a congenital malformation of the lymphatic system, and understanding its development is crucial for diagnosis and treatment.",
+      "H_highlight_excellence": "**Lymphatic Development:** \n       * Cystic hygroma develops from the jugular lymphatic sacs.\n       * It is a congenital malformation of the lymphatic system.\n       **Clinical Execution:** \n       * Diagnosis is typically made by ultrasound or MRI.\n       * Treatment options include surgical excision or sclerotherapy.",
+      "A_address_the_gaps": "",
+      "R_review_learning_points": "**Conceptual Overview:** Cystic hygroma is a congenital lymphatic malformation that requires prompt diagnosis and treatment.\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n       |---|---|---|---|\n       | Cystic Hygroma | Translucent mass | Ultrasound or MRI | Surgical excision or sclerotherapy",
+      "P_plan_for_improvement": "**The Board Pearl:** *Cystic hygroma is a congenital lymphatic malformation that develops from the jugular lymphatic sacs.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "Society for Pediatric Radiology guideline for cystic hygroma",
+      "takeaway": "Cystic hygroma is a congenital lymphatic malformation that requires prompt diagnosis and treatment.",
+      "visualization": "A translucent mass in the neck or axilla"
+    },
+    "specialty": "General Surgery",
+    "topic": "Pediatric Surgery",
+    "id": 10746,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: D.\n\n**The Pivot:** Cystic hygroma is a congenital malformation of the lymphatic system, and understanding its development is crucial for diagnosis and treatment.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Lymphatic Development:** \n       * Cystic hygroma develops from the jugular lymphatic sacs.\n       * It is a congenital malformation of the lymphatic system.\n       **Clinical Execution:** \n       * Diagnosis is typically made by ultrasound or MRI.\n       * Treatment options include surgical excision or sclerotherapy.\n- **👁️ Mental Operative Theatre:** A translucent mass in the neck or axilla\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n- **Option A (Incorrect):** Cystic hygroma is typically translucent, not non-translucent.\n- **Option B (Incorrect):** Cystic hygroma is lined by endothelium, not columnar epithelium.\n- **Option C (Incorrect):** Cystic hygroma is lined by endothelium, not stratified squamous epithelium.\n- **Option D (Incorrect):** Cystic hygroma indeed develops from jugular lymphatic sequestration.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** Cystic hygroma is a congenital lymphatic malformation that requires prompt diagnosis and treatment.\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n       |---|---|---|---|\n       | Cystic Hygroma | Translucent mass | Ultrasound or MRI | Surgical excision or sclerotherapy\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** Society for Pediatric Radiology guideline for cystic hygroma recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Cystic hygroma is a congenital lymphatic malformation that develops from the jugular lymphatic sacs.*\n"
+  },
+  {
+    "question": "What is the most common type of trachea-esophageal fistula?",
+    "options": {
+      "A": "Proximal end blind and distal end communicating with trachea",
+      "B": "Distal end blind and proximal end communicating with trachea",
+      "C": "Both ends blind",
+      "D": "Both ends open"
+    },
+    "answer": "B",
+    "explanation": {
+      "correct": "The correct answer is B because the most common type of trachea-esophageal fistula is indeed the distal end blind and proximal end communicating with trachea.",
+      "A": "Option A is incorrect because it describes a different type of trachea-esophageal fistula.",
+      "B": "Option B is correct because it accurately describes the most common type of trachea-esophageal fistula.",
+      "C": "Option C is incorrect because both ends being blind is not the most common type of trachea-esophageal fistula.",
+      "D": "Option D is incorrect because both ends being open is not the most common type of trachea-esophageal fistula."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: B.\n\n**The Pivot:** The most common type of trachea-esophageal fistula is a critical diagnosis to make in patients with respiratory and gastrointestinal symptoms.",
+      "H_highlight_excellence": "**Surgical Mechanism:** \n       * The trachea and esophagus are two separate tubes in the neck and chest.\n       * A fistula is an abnormal connection between these two tubes.\n       * The most common type of trachea-esophageal fistula is the distal end blind and proximal end communicating with trachea.\n       **Clinical Execution:** \n       * Diagnosis is made through a combination of imaging studies and endoscopy.\n       * Treatment involves surgical repair of the fistula.",
+      "A_address_the_gaps": "",
+      "R_review_learning_points": "**Conceptual Overview:** \n       Trachea-esophageal fistulas are abnormal connections between the trachea and esophagus.\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n       |---|---|---|---|\n       | Type B | Distal end blind and proximal end communicating with trachea | Surgical repair | Guideline for trachea-esophageal fistula repair |\n       ",
+      "P_plan_for_improvement": "**The Board Pearl:** *The most common type of trachea-esophageal fistula is the distal end blind and proximal end communicating with trachea.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "Guideline for trachea-esophageal fistula repair",
+      "takeaway": "The most common type of trachea-esophageal fistula is the distal end blind and proximal end communicating with trachea.",
+      "visualization": "The surgeon must 'see' the abnormal connection between the trachea and esophagus."
+    },
+    "specialty": "General Surgery",
+    "topic": "Esophageal Surgery",
+    "id": 10748,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: B.\n\n**The Pivot:** The most common type of trachea-esophageal fistula is a critical diagnosis to make in patients with respiratory and gastrointestinal symptoms.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:** \n       * The trachea and esophagus are two separate tubes in the neck and chest.\n       * A fistula is an abnormal connection between these two tubes.\n       * The most common type of trachea-esophageal fistula is the distal end blind and proximal end communicating with trachea.\n       **Clinical Execution:** \n       * Diagnosis is made through a combination of imaging studies and endoscopy.\n       * Treatment involves surgical repair of the fistula.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the abnormal connection between the trachea and esophagus.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n- **Option A (Incorrect):** Option A is incorrect because it describes a different type of trachea-esophageal fistula.\n- **Option B (Incorrect):** Option B is correct because it accurately describes the most common type of trachea-esophageal fistula.\n- **Option C (Incorrect):** Option C is incorrect because both ends being blind is not the most common type of trachea-esophageal fistula.\n- **Option D (Incorrect):** Option D is incorrect because both ends being open is not the most common type of trachea-esophageal fistula.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** \n       Trachea-esophageal fistulas are abnormal connections between the trachea and esophagus.\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n       |---|---|---|---|\n       | Type B | Distal end blind and proximal end communicating with trachea | Surgical repair | Guideline for trachea-esophageal fistula repair |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** Guideline for trachea-esophageal fistula repair recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *The most common type of trachea-esophageal fistula is the distal end blind and proximal end communicating with trachea.*\n"
+  },
+  {
+    "question": "A 63-year-old male patient with coronary artery disease has been on aspirin for 2 years and now complains of black stools. Abdominal examination is normal. What is the most likely diagnosis?",
+    "options": {
+      "A": "Esophageal varices",
+      "B": "Duodenal ulcer",
+      "C": "Ileocecal TB",
+      "D": "Colon cancer"
+    },
+    "answer": "B",
+    "explanation": {
+      "correct": "The patient's long-term aspirin use is a risk factor for developing a duodenal ulcer, which can cause black stools due to gastrointestinal bleeding.",
+      "A": "Esophageal varices are a possible cause of black stools, but they are more commonly associated with liver disease and portal hypertension.",
+      "B": "Duodenal ulcers are a common cause of gastrointestinal bleeding, especially in patients taking aspirin or other NSAIDs.",
+      "C": "Ileocecal TB is a rare condition that can cause gastrointestinal symptoms, but it is less likely to cause black stools.",
+      "D": "Colon cancer can cause black stools, but it is less likely in this patient with a history of aspirin use and coronary artery disease."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: B.\n\n**The Pivot:** The patient's long-term aspirin use and complaint of black stools suggest a gastrointestinal bleed, with duodenal ulcer being the most likely cause.",
+      "H_highlight_excellence": "**Pathophysiology:** \n      * Aspirin inhibits platelet aggregation, increasing the risk of bleeding.\n      * Duodenal ulcers can erode into blood vessels, causing significant bleeding.\n      **Clinical Execution:** \n      * Patients with a history of aspirin use and gastrointestinal symptoms should be evaluated for duodenal ulcers.\n      * Endoscopy is the diagnostic modality of choice for duodenal ulcers.",
+      "A_address_the_gaps": "",
+      "R_review_learning_points": "**Conceptual Overview:** \n      * Gastrointestinal bleeding can be caused by various factors, including medications, infections, and malignancies.\n      | Classification | Key Finding | Immediate Pivot | Guideline |\n      |---|---|---|---|\n      | Duodenal Ulcer | Black stools, abdominal pain | Endoscopy, PPI therapy | ACS/AGA guidelines |\n      ",
+      "P_plan_for_improvement": "**The Board Pearl:** *Aspirin use is a significant risk factor for duodenal ulcers, and patients should be monitored closely for signs of gastrointestinal bleeding.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "ACS/AGA guidelines for the management of duodenal ulcers",
+      "takeaway": "Long-term aspirin use increases the risk of duodenal ulcers and gastrointestinal bleeding.",
+      "visualization": "The surgeon must 'see' the potential for gastrointestinal bleeding in patients taking aspirin and presenting with black stools."
+    },
+    "specialty": "General Surgery",
+    "topic": "Gastrointestinal Surgery",
+    "id": 10749,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: B.\n\n**The Pivot:** The patient's long-term aspirin use and complaint of black stools suggest a gastrointestinal bleed, with duodenal ulcer being the most likely cause.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Pathophysiology:** \n      * Aspirin inhibits platelet aggregation, increasing the risk of bleeding.\n      * Duodenal ulcers can erode into blood vessels, causing significant bleeding.\n      **Clinical Execution:** \n      * Patients with a history of aspirin use and gastrointestinal symptoms should be evaluated for duodenal ulcers.\n      * Endoscopy is the diagnostic modality of choice for duodenal ulcers.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the potential for gastrointestinal bleeding in patients taking aspirin and presenting with black stools.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n- **Option A (Incorrect):** Esophageal varices are a possible cause of black stools, but they are more commonly associated with liver disease and portal hypertension.\n- **Option B (Incorrect):** Duodenal ulcers are a common cause of gastrointestinal bleeding, especially in patients taking aspirin or other NSAIDs.\n- **Option C (Incorrect):** Ileocecal TB is a rare condition that can cause gastrointestinal symptoms, but it is less likely to cause black stools.\n- **Option D (Incorrect):** Colon cancer can cause black stools, but it is less likely in this patient with a history of aspirin use and coronary artery disease.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** \n      * Gastrointestinal bleeding can be caused by various factors, including medications, infections, and malignancies.\n      | Classification | Key Finding | Immediate Pivot | Guideline |\n      |---|---|---|---|\n      | Duodenal Ulcer | Black stools, abdominal pain | Endoscopy, PPI therapy | ACS/AGA guidelines |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** ACS/AGA guidelines for the management of duodenal ulcers recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Aspirin use is a significant risk factor for duodenal ulcers, and patients should be monitored closely for signs of gastrointestinal bleeding.*\n"
+  },
+  {
+    "question": "Which of the following is the diagnostic method of choice for Hirschsprung disease?",
+    "options": {
+      "A": "Contrast enema",
+      "B": "MRI",
+      "C": "Rectal Biopsy",
+      "D": "Manometry"
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Rectal biopsy is the diagnostic method of choice for Hirschsprung disease because it can confirm the absence of ganglion cells in the submucosal and myenteric plexuses of the rectum.",
+      "A": "Contrast enema may show a transition zone between the aganglionic and normal bowel, but it is not the most accurate diagnostic method.",
+      "B": "MRI is not typically used for the diagnosis of Hirschsprung disease.",
+      "C": "Rectal biopsy is the gold standard for diagnosing Hirschsprung disease.",
+      "D": "Manometry can be used to assess the function of the internal anal sphincter, but it is not the primary diagnostic method for Hirschsprung disease."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: C.\n\n**The Pivot:** Hirschsprung disease is a congenital condition characterized by the absence of ganglion cells in the distal bowel, leading to intestinal obstruction.",
+      "H_highlight_excellence": "**Surgical Mechanism:** \n       * Hirschsprung disease is caused by the failure of neural crest cells to migrate to the distal bowel during fetal development.\n       * The absence of ganglion cells leads to a functional obstruction of the bowel.\n       **Clinical Execution:** \n       * The diagnosis of Hirschsprung disease is typically made in the neonatal period, but it can be delayed in some cases.\n       * The treatment of Hirschsprung disease involves surgical removal of the aganglionic segment of the bowel.",
+      "A_address_the_gaps": "",
+      "R_review_learning_points": "**Conceptual Overview:** Hirschsprung disease is a congenital condition that requires prompt diagnosis and treatment to prevent complications.\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n       |---|---|---|---|\n       | Hirschsprung disease | Absence of ganglion cells | Rectal biopsy | Surgical removal of aganglionic segment",
+      "P_plan_for_improvement": "**The Board Pearl:** *The absence of ganglion cells in the submucosal and myenteric plexuses of the rectum is diagnostic of Hirschsprung disease.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "The North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition (NASPGHAN) provides guidelines for the diagnosis and treatment of Hirschsprung disease.",
+      "takeaway": "Hirschsprung disease is a congenital condition that requires prompt diagnosis and treatment to prevent complications.",
+      "visualization": "The surgeon must 'see' the absence of ganglion cells in the submucosal and myenteric plexuses of the rectum to confirm the diagnosis of Hirschsprung disease."
+    },
+    "specialty": "Pediatric Surgery",
+    "topic": "Gastrointestinal Surgery",
+    "id": 10752,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: C.\n\n**The Pivot:** Hirschsprung disease is a congenital condition characterized by the absence of ganglion cells in the distal bowel, leading to intestinal obstruction.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:** \n       * Hirschsprung disease is caused by the failure of neural crest cells to migrate to the distal bowel during fetal development.\n       * The absence of ganglion cells leads to a functional obstruction of the bowel.\n       **Clinical Execution:** \n       * The diagnosis of Hirschsprung disease is typically made in the neonatal period, but it can be delayed in some cases.\n       * The treatment of Hirschsprung disease involves surgical removal of the aganglionic segment of the bowel.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the absence of ganglion cells in the submucosal and myenteric plexuses of the rectum to confirm the diagnosis of Hirschsprung disease.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n- **Option A (Incorrect):** Contrast enema may show a transition zone between the aganglionic and normal bowel, but it is not the most accurate diagnostic method.\n- **Option B (Incorrect):** MRI is not typically used for the diagnosis of Hirschsprung disease.\n- **Option C (Incorrect):** Rectal biopsy is the gold standard for diagnosing Hirschsprung disease.\n- **Option D (Incorrect):** Manometry can be used to assess the function of the internal anal sphincter, but it is not the primary diagnostic method for Hirschsprung disease.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** Hirschsprung disease is a congenital condition that requires prompt diagnosis and treatment to prevent complications.\n       | Classification | Key Finding | Immediate Pivot | Guideline |\n       |---|---|---|---|\n       | Hirschsprung disease | Absence of ganglion cells | Rectal biopsy | Surgical removal of aganglionic segment\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** The North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition (NASPGHAN) provides guidelines for the diagnosis and treatment of Hirschsprung disease. recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *The absence of ganglion cells in the submucosal and myenteric plexuses of the rectum is diagnostic of Hirschsprung disease.*\n"
+  },
+  {
+    "question": "Regular drinking of which of the following fruit juices can prevent UTI?",
+    "options": {
+      "A": "Raspberry",
+      "B": "Grape",
+      "C": "Cranberry",
+      "D": "Orange"
+    },
+    "answer": "C",
+    "explanation": {
+      "correct": "Cranberry juice is known to prevent UTIs due to its ability to prevent bacterial adhesion to the bladder and urinary tract walls.",
+      "A": "Raspberry juice does not have the same properties as cranberry juice and is not typically recommended for UTI prevention.",
+      "B": "Grape juice does not have the same properties as cranberry juice and is not typically recommended for UTI prevention.",
+      "C": "Cranberry juice contains proanthocyanidins, which help prevent bacterial adhesion to the bladder and urinary tract walls, thereby preventing UTIs.",
+      "D": "Orange juice does not have the same properties as cranberry juice and is not typically recommended for UTI prevention."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: C.\n\n**The Pivot:** Cranberry juice has been shown to be effective in preventing UTIs, making it a key consideration in patient care.",
+      "H_highlight_excellence": "**Surgical Mechanism:** \n      * Cranberry juice works by preventing bacterial adhesion to the bladder and urinary tract walls.\n      * This is due to the presence of proanthocyanidins in the juice.\n      **Clinical Execution:** \n      * Patients at risk of UTIs can be advised to drink cranberry juice regularly.\n      * The recommended dosage and frequency of consumption should be discussed with the patient.",
+      "A_address_the_gaps": "",
+      "R_review_learning_points": "**Conceptual Overview:** \n      UTI prevention is a key consideration in patient care, particularly for those at high risk.\n      | Classification | Key Finding | Immediate Pivot | Guideline |\n      |---|---|---|---|\n      | UTI Prevention | Cranberry juice effective | Recommend cranberry juice | AUA Guideline |",
+      "P_plan_for_improvement": "**The Board Pearl:** \n      * Cranberry juice is a simple and effective way to prevent UTIs, and should be considered in patient care plans."
+    },
+    "supplementary_callouts": {
+      "guideline": "AUA Guideline",
+      "takeaway": "Cranberry juice can help prevent UTIs in at-risk patients.",
+      "visualization": "The surgeon must 'see' the patient's risk factors for UTIs and consider recommending cranberry juice."
+    },
+    "specialty": "Urology",
+    "topic": "Urinary Tract Infections",
+    "id": 10750,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: C.\n\n**The Pivot:** Cranberry juice has been shown to be effective in preventing UTIs, making it a key consideration in patient care.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:** \n      * Cranberry juice works by preventing bacterial adhesion to the bladder and urinary tract walls.\n      * This is due to the presence of proanthocyanidins in the juice.\n      **Clinical Execution:** \n      * Patients at risk of UTIs can be advised to drink cranberry juice regularly.\n      * The recommended dosage and frequency of consumption should be discussed with the patient.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the patient's risk factors for UTIs and consider recommending cranberry juice.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n- **Option A (Incorrect):** Raspberry juice does not have the same properties as cranberry juice and is not typically recommended for UTI prevention.\n- **Option B (Incorrect):** Grape juice does not have the same properties as cranberry juice and is not typically recommended for UTI prevention.\n- **Option C (Incorrect):** Cranberry juice contains proanthocyanidins, which help prevent bacterial adhesion to the bladder and urinary tract walls, thereby preventing UTIs.\n- **Option D (Incorrect):** Orange juice does not have the same properties as cranberry juice and is not typically recommended for UTI prevention.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** \n      UTI prevention is a key consideration in patient care, particularly for those at high risk.\n      | Classification | Key Finding | Immediate Pivot | Guideline |\n      |---|---|---|---|\n      | UTI Prevention | Cranberry juice effective | Recommend cranberry juice | AUA Guideline |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** AUA Guideline recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** \n      * Cranberry juice is a simple and effective way to prevent UTIs, and should be considered in patient care plans.\n"
+  },
+  {
+    "question": "A 6 year old boy presents with recurrent abdominal pain and bilious vomiting. The condition was diagnosed by barium follow through. Surgery was done, including mesenteric widening, appendicectomy, and cutting the Ladd's band. What is the diagnosis?",
+    "options": {
+      "A": "Malrotation",
+      "B": "Recurrent caecal volvulus",
+      "C": "Stricture TB",
+      "D": "Recurrent appendicitis"
+    },
+    "answer": "A",
+    "explanation": {
+      "correct": "The correct answer is A because the symptoms and surgical interventions are consistent with malrotation, a condition where the intestine is abnormally rotated, causing obstruction and potentially leading to complications such as volvulus.",
+      "A": "Malrotation is a condition where the intestine is abnormally rotated, which can cause symptoms such as abdominal pain and bilious vomiting.",
+      "B": "Recurrent caecal volvulus is a possible complication of malrotation, but it is not the primary diagnosis.",
+      "C": "Stricture TB is not directly related to the symptoms and surgical interventions described.",
+      "D": "Recurrent appendicitis is not supported by the information provided, as the surgical interventions mentioned do not specifically target the appendix."
+    },
+    "sharp_debrief": {
+      "S_set_the_stage": "**Verdict:** Correct: A.\n\n**The Pivot:** The key to this question is recognizing the symptoms and surgical interventions as indicative of malrotation, a condition requiring prompt diagnosis and treatment to prevent complications.",
+      "H_highlight_excellence": "**Surgical Mechanism:**\n* The Ladd's procedure involves cutting the Ladd's band to relieve obstruction.\n* Mesenteric widening is performed to prevent further twisting.\n* Appendicectomy may be done to prevent future complications.\n\n**Clinical Execution:**\n* Barium follow-through is used to diagnose malrotation.\n* Surgical intervention is necessary to relieve obstruction and prevent complications.",
+      "A_address_the_gaps": "**Key Gap:** Failure to recognize malrotation can lead to delayed diagnosis and increased risk of complications.",
+      "R_review_learning_points": "**Conceptual Overview:** Malrotation is a congenital anomaly that can cause intestinal obstruction and requires prompt diagnosis and treatment.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Malrotation | Abdominal pain, bilious vomiting | Barium follow-through, surgical intervention | Ladd's procedure |",
+      "P_plan_for_improvement": "**The Board Pearl:** *Recognize the importance of prompt diagnosis and treatment of malrotation to prevent complications.*"
+    },
+    "supplementary_callouts": {
+      "guideline": "The American Pediatric Surgical Association (APSA) provides guidelines for the diagnosis and treatment of malrotation.",
+      "takeaway": "Malrotation is a congenital anomaly that requires prompt diagnosis and treatment to prevent complications.",
+      "visualization": "The surgeon must 'see' the abnormally rotated intestine and recognize the need for surgical intervention."
+    },
+    "specialty": "Pediatric Surgery",
+    "topic": "Gastrointestinal Anomalies",
+    "id": 10753,
+    "markdown_debrief": "### ⚡ SHARP 4.0 Cognitive & Surgical Debrief\n\n---\n\n### 📌 S – Set the Stage (The Verdict & Diagnostic Pivot)\n**Verdict:** Correct: A.\n\n**The Pivot:** The key to this question is recognizing the symptoms and surgical interventions as indicative of malrotation, a condition requiring prompt diagnosis and treatment to prevent complications.\n\n---\n\n### 🎯 H – Highlight Excellence (The Surgical \"Why\" & Pathology)\n**Surgical Mechanism:**\n* The Ladd's procedure involves cutting the Ladd's band to relieve obstruction.\n* Mesenteric widening is performed to prevent further twisting.\n* Appendicectomy may be done to prevent future complications.\n\n**Clinical Execution:**\n* Barium follow-through is used to diagnose malrotation.\n* Surgical intervention is necessary to relieve obstruction and prevent complications.\n- **👁️ Mental Operative Theatre:** The surgeon must 'see' the abnormally rotated intestine and recognize the need for surgical intervention.\n\n---\n\n### ❌ A – Address the Gaps (Systematic Distractor Demolition)\n**Key Gap:** Failure to recognize malrotation can lead to delayed diagnosis and increased risk of complications.\n\n---\n\n### 📊 R – Review Learning Points (Evidence-Based Framework)\n**Conceptual Overview:** Malrotation is a congenital anomaly that can cause intestinal obstruction and requires prompt diagnosis and treatment.\n\n| Classification | Key Finding | Immediate Pivot | Guideline |\n|---|---|---|---|\n| Malrotation | Abdominal pain, bilious vomiting | Barium follow-through, surgical intervention | Ladd's procedure |\n\n- **⚠️ Critical Guideline Updates & Textbook Conflicts:**\n  - **Standard Textbooks:** Schwartz/Sabiston/Bailey & Love emphasize standard diagnostic/management principles.\n  - **Society Guidelines:** The American Pediatric Surgical Association (APSA) provides guidelines for the diagnosis and treatment of malrotation. recommend evidence-based algorithms.\n  - **The Discrepancy:** None. Textbook teachings align with clinical society guidelines.\n\n---\n\n### 💡 P – Plan for Improvement (The Exam Heuristic)\n**The Board Pearl:** *Recognize the importance of prompt diagnosis and treatment of malrotation to prevent complications.*\n"
   }
 ]);
 }
