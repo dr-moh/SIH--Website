@@ -26,6 +26,7 @@ notes/Endocrine Surgery/*.pdf
 .env
 .env.local
 *.env.txt
+*.env*
 keys.txt
 
 # Large JSON/logs
